@@ -1,0 +1,4 @@
+# Canonical host redirect. If Cloudflare Pages does not apply host-based redirects,
+# create a Cloudflare Redirect Rule: hostname equals www.toolandcalculators.com
+# -> static redirect to https://toolandcalculators.com${1}, status 301.
+https://www.toolandcalculators.com/* https://toolandcalculators.com/:splat 301
