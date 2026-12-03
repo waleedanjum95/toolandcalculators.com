@@ -1,0 +1,10 @@
+{
+  "name": "toolandcalculators",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ToolAndCalculators - free online tools and calculators (static site for Cloudflare Pages)",
+  "homepage": "https://toolandcalculators.com",
+  "scripts": {
+    "build": "echo \"Static site - no build step required\""
+  }
+}
