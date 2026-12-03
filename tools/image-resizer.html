@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators</title>
+<meta name="description" content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/image-resizer">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/image-resizer">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators">
+<meta name="twitter:description" content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Online Image Resizer & Pixel Dimension Scaler | ToolAndCalculators">
+<meta property="og:description" content="Resize and scale your images to exact pixel dimensions instantly in your browser.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Image Tools",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Image Resizer",
+    "item": "https://toolandcalculators.com/tools/image-resizer"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Image Resizer & Pixel Dimension Scaler",
+  "url": "https://toolandcalculators.com/tools/image-resizer",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.drop-zone{border:2px dashed var(--border);background:#fff;padding:25px;border-radius:10px;text-align:center;cursor:pointer;margin-bottom:15px;transition:all 0.3s ease}
+.drop-zone:hover{border-color:var(--emerald)}
+.drop-zone p{font-size:13px;color:var(--muted);margin-top:6px}
+.form-row{display:flex;gap:15px;margin-bottom:15px;flex-wrap:wrap}
+.form-group{flex:1;min-width:200px;margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group input[type="text"], .form-group input[type="number"]{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.checkbox-label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text);cursor:pointer;font-weight:600;margin-bottom:15px}
+.checkbox-label input{accent-color:var(--emerald);width:16px;height:16px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:13px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Image Tools</a> &gt; Image Resizer
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Image Resizer &amp; Pixel Dimension Scaler</h1>
+<p class="subtitle">Resize and scale your images to exact pixel dimensions in seconds, right in your browser with aspect ratio preservation.</p>
+<div class="calc-box">
+<div class="drop-zone" onclick="document.getElementById('fileInput').click()">
+<strong>Click to browse or drop image here</strong>
+<p>Supports PNG, JPG, JPEG, WebP</p>
+<input type="file" id="fileInput" style="display:none" accept="image/*" onchange="handleFileSelect(event)">
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="widthInput">Width (Pixels)</label>
+<input type="number" id="widthInput" value="1280" placeholder="Width in px" oninput="handleWidthChange()">
+</div>
+<div class="form-group">
+<label for="heightInput">Height (Pixels)</label>
+<input type="number" id="heightInput" value="720" placeholder="Height in px" oninput="handleHeightChange()">
+</div>
+</div>
+
+<label class="checkbox-label">
+<input type="checkbox" id="aspectCheck" checked> Maintain Aspect Ratio
+</label>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="triggerResizeDownload()">Download Resized Image</button>
+<button class="calc-btn btn-secondary" onclick="resetResizer()">Reset</button>
+</div>
+</div>
+
+<div class="unique-box">
+<h3>Live Canvas Pixel Matrix &amp; Aspect Ratio Checker</h3>
+<p>These results update as you type:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Total Megapixels</span>
+<strong id="uniqueMegapixels">0.9 MP</strong>
+</div>
+<div class="unique-stat-card">
+<span>Scale Multiplier Factor</span>
+<strong id="uniqueScaleFactor">1.0x (Standard)</strong>
+</div>
+<div class="unique-stat-card">
+<span>Orientation Profile</span>
+<strong id="uniqueOrientation">Landscape (16:9)</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+Resizer Status: Ready. Enter custom dimensions or upload an image to inspect live pixel matrices.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general use. Please check important results yourself before you rely on them.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Resizing Images for the Web and Social Media</h2>
+<p>Getting the size of an image right matters on websites, apps and social media. Huge images waste data and break layouts, while scaling an image the wrong way makes it blurry or stretched. I built this Image Resizer to help designers, creators and developers set exact pixel sizes in the browser.</p>
+<p>The resizing runs on your device using your browser's canvas feature, so your image is not uploaded to any server.</p>
+
+<h2>Why Keep the Aspect Ratio?</h2>
+<p>Keeping the aspect ratio means the width and height change together. That stops people and objects in the photo from looking stretched or squashed.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Use Case</th>
+<th>Recommended Dimensions</th>
+<th>Aspect Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Instagram Square Post</td><td>1080 x 1080 px</td><td>1:1</td></tr>
+<tr><td>HD Video / Banner</td><td>1280 x 720 px</td><td>16:9</td></tr>
+<tr><td>Profile Avatar</td><td>400 x 400 px</td><td>1:1</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Image Size Guide</h2>
+<p>This table lists common ways images are scaled:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Scaling Method</th>
+<th>Processing Engine</th>
+<th>Data Privacy</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Bilinear Interpolation</td><td>HTML5 2D Canvas Context</td><td>100% Client-Side Local Execution</td></tr>
+<tr><td>Aspect Ratio Lock</td><td>Proportional Math Algorithm</td><td>Zero Server Requests</td></tr>
+<tr><td>Direct File Export</td><td>Base64 Blob Streaming</td><td>Instant Browser Download</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Image Resizer</h2>
+<p>It only takes a few steps:</p>
+<p><strong>Step 1:</strong> Upload your image with the drop zone, or leave the default size.</p>
+<p><strong>Step 2:</strong> Enter the width and height you want in pixels.</p>
+<p><strong>Step 3:</strong> Check the megapixels and orientation in the results box, then download.</p>
+
+<h2>Common Mistakes with Image Scaling</h2>
+<p>A common mistake is shrinking an image with CSS without changing the actual file. The browser still downloads the full-size image, which slows the page down.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. What is an Image Resizer?</h3>
+<p>An image resizer changes the width and height of a picture in pixels.</p>
+<h3>2. Are my uploaded images stored on an external server?</h3>
+<p>No. Your image is resized in your browser and is not uploaded.</p>
+<h3>3. Why does maintaining aspect ratio matter?</h3>
+<p>Keeping the aspect ratio stops the picture from looking stretched, because width and height change together.</p>
+<h3>4. How does the live pixel matrix auditor work?</h3>
+<p>It works out the megapixels, the scale and the orientation from the size you enter.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="jpg-pdf-converter.html" style="color:var(--emerald);">JPG / PDF Converter Suite</a>, <a href="pdf-compressor.html" style="color:var(--emerald);">PDF Compressor</a>, <a href="pdf-merge-split.html" style="color:var(--emerald);">PDF Merge &amp; Split Tool</a>, <a href="image-compressor.html" style="color:var(--emerald);">Image Compressor</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+let originalImage = null;
+let originalAspect = 1280 / 720;
+
+window.addEventListener('DOMContentLoaded', () => {
+  updateResizerMetrics();
+});
+
+function handleFileSelect(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const img = new Image();
+    img.onload = function() {
+      originalImage = img;
+      originalAspect = img.width / img.height;
+      document.getElementById('widthInput').value = img.width;
+      document.getElementById('heightInput').value = img.height;
+      
+      const alertBox = document.getElementById('syntaxAlertBox');
+      if (alertBox) {
+        alertBox.innerHTML = `🟢 <strong>Image Loaded:</strong> Original dimensions parsed (${img.width}x${img.height}px).`;
+      }
+      updateResizerMetrics();
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function handleWidthChange() {
+  const width = parseFloat(document.getElementById('widthInput').value) || 0;
+  const maintain = document.getElementById('aspectCheck').checked;
+  
+  if (maintain && originalAspect) {
+    const height = Math.round(width / originalAspect);
+    document.getElementById('heightInput').value = height;
+  }
+  updateResizerMetrics();
+}
+
+function handleHeightChange() {
+  const height = parseFloat(document.getElementById('heightInput').value) || 0;
+  const maintain = document.getElementById('aspectCheck').checked;
+  
+  if (maintain && originalAspect) {
+    const width = Math.round(height * originalAspect);
+    document.getElementById('widthInput').value = width;
+  }
+  updateResizerMetrics();
+}
+
+function updateResizerMetrics() {
+  const w = parseInt(document.getElementById('widthInput').value, 10) || 0;
+  const h = parseInt(document.getElementById('heightInput').value, 10) || 0;
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  // Megapixels calculation
+  const mp = ((w * h) / 1000000).toFixed(2);
+  document.getElementById('uniqueMegapixels').textContent = mp + " MP";
+
+  // Scale factor vs default 1280x720
+  const factor = (w / 1280).toFixed(2);
+  document.getElementById('uniqueScaleFactor').textContent = factor + "x Factor";
+
+  // Orientation
+  let orient = "Square (1:1)";
+  if (w > h) orient = "Landscape (" + (w/h).toFixed(1) + ":1)";
+  else if (h > w) orient = "Portrait (" + (h/w).toFixed(1) + ":1)";
+  document.getElementById('uniqueOrientation').textContent = orient;
+
+  if (alertBox && !originalImage) {
+    alertBox.innerHTML = `🟢 <strong>Matrix Auditor Active:</strong> Dimension set to ${w}x${h}px (${mp} MP). Upload an image to scale source assets.`;
+  }
+}
+
+function triggerResizeDownload() {
+  const w = parseInt(document.getElementById('widthInput').value, 10) || 800;
+  const h = parseInt(document.getElementById('heightInput').value, 10) || 600;
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+
+  if (originalImage) {
+    ctx.drawImage(originalImage, 0, 0, w, h);
+  } else {
+    // Draw placeholder pattern if no image uploaded
+    ctx.fillStyle = '#0F172A';
+    ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#10B981';
+    ctx.font = '24px Arial';
+    ctx.fillText(`ToolAndCalculators Resized (${w}x${h})`, 30, 50);
+  }
+
+  const dataUrl = canvas.toDataURL('image/png');
+  const link = document.createElement('a');
+  link.download = `resized-image-${w}x${h}.png`;
+  link.href = dataUrl;
+  link.click();
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>Download Success:</strong> Resized image (${w}x${h}px) generated and downloaded.`;
+  }
+}
+
+function resetResizer() {
+  originalImage = null;
+  originalAspect = 16 / 9;
+  document.getElementById('widthInput').value = 1280;
+  document.getElementById('heightInput').value = 720;
+  document.getElementById('aspectCheck').checked = true;
+  document.getElementById('fileInput').value = "";
+  updateResizerMetrics();
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (alertBox) {
+    alertBox.innerHTML = `🟡 <strong>Reset:</strong> Resizer restored to default 1280x720 dimensions.`;
+  }
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

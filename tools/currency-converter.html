@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators</title>
+<meta name="description" content="Convert global foreign exchange rates across 30+ world currencies instantly and estimate hidden bank spread fees with our secure online currency converter.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/currency-converter">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators">
+<meta property="og:description" content="Convert global foreign exchange rates across 30+ world currencies instantly and estimate hidden bank spread fees with our secure online currency converter.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/currency-converter">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators">
+<meta name="twitter:description" content="Convert global foreign exchange rates across 30+ world currencies instantly and estimate hidden bank spread fees with our secure online currency converter.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Currency Converter",
+    "item": "https://toolandcalculators.com/tools/currency-converter"
+  }]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How are foreign exchange currency rates calculated?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply the amount by the exchange rate between the two currencies."
+    }
+  },{
+    "@type": "Question",
+    "name": "What is a hidden bank currency spread or forex markup?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Banks and card companies often add a small percentage (the spread) on top of the mid-market rate when you pay in another currency."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my financial conversion queries saved on external servers?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All currency computations run strictly in your browser, so your data stays private."
+    }
+  }]
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--teal:#14B8A6;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;width:100%;margin-top:8px}
+.calc-btn:hover{background:var(--emerald-dark)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.unique-section{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:25px;margin-top:25px}
+.unique-section h3{color:var(--emerald);font-size:16px;margin-bottom:8px}
+.unique-section p{font-size:13px;color:#CBD5E1;margin-bottom:15px}
+.unique-result{background:#1E293B;border:1px solid #334155;padding:15px;border-radius:8px;font-size:13px;color:#E2E8F0;line-height:1.6}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Currency Converter &amp; Forex Spread Estimator</h1>
+<p class="subtitle">Convert live global exchange rates across 30+ major world currencies in seconds with secure, browser-based math.</p>
+
+<div class="calc-box">
+<h3>Global Currency Exchange Parameters</h3>
+<div class="form-row">
+<label for="amount">Amount to Convert:</label>
+<input type="number" id="amount" value="100" min="0" step="any" oninput="convertCurrency()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="fromCurr">From Currency:</label>
+<select id="fromCurr" onchange="convertCurrency()">
+</select>
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="toCurr">To Currency:</label>
+<select id="toCurr" onchange="convertCurrency()">
+</select>
+</div>
+<button type="button" class="calc-btn" onclick="convertCurrency()">Convert Currency</button>
+
+<div class="result-display" id="conversionResult">
+<strong>Converted Amount:</strong> Loading...<br>
+<strong>Exchange Rate Factor:</strong> Loading...
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+
+<!-- Unique Feature -->
+<div class="unique-section">
+<h3>💡 Unique Feature: Hidden Bank Forex Spread &amp; Fee Estimator</h3>
+<p>Did you know banks and credit card companies charge a 2% to 4% hidden markup over mid-market rates? Enter your bank's estimated markup fee below!</p>
+<div class="form-row" style="margin-bottom:10px;">
+<label for="bankMarkup" style="color:#CBD5E1;">Bank Markup / Spread Fee (%):</label>
+<input type="number" id="bankMarkup" value="2.5" min="0" max="10" step="0.1" oninput="convertCurrency()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="unique-result" id="markupResult">
+Loading bank fee analysis...
+</div>
+</div>
+</div> <!-- Closing .tool-container -->
+</div> <!-- Closing .tool-layout -->
+
+<div class="content-section">
+<h2>Why Exchange Rates Matter</h2>
+<p>When I travel, buy from an overseas shop or deal with invoices in other currencies, I want to know roughly what something costs in my own money. Exchange rates change all the time because of trade, interest rates and world events, so an old number can leave you with a nasty surprise.</p>
+
+<p>This Currency Converter covers more than 30 major currencies, including US Dollars, Euros, British Pounds, Japanese Yen, Pakistani Rupees and UAE Dirhams. Please note that it uses fixed reference rates built into the page. They are not live market rates, so use them for a rough idea and check a current rate before you exchange or send money.</p>
+
+<h2>The Bank Spread and Fee Estimator</h2>
+<p>Most converters only show the mid-market rate, which is the fair rate between two currencies. This one also has the <strong>Hidden Bank Forex Spread &amp; Fee Estimator</strong>. When you pay with a bank card or use an airport exchange booth, you usually do not get the mid-market rate. The bank adds a markup, often around 2% to 4%.</p>
+
+<p>Enter your bank's markup and the estimator shows how much extra you would pay in fees, so you know the real cost before you spend.</p>
+
+<h2>The Foreign Exchange Conversion Formulas</h2>
+<p>To work out a conversion and the bank markup by hand, use these formulas:</p>
+
+<div class="formula-box">
+<strong>Core Currency &amp; Forex Formulas:</strong>
+1. Base USD Normalization:
+• Amount_in_USD = Source_Amount / Source_Currency_USD_Rate
+
+2. Target Currency Conversion:
+• Converted_Amount = Amount_in_USD * Target_Currency_USD_Rate
+
+3. Effective Exchange Rate Factor:
+• Rate_Factor = Target_Currency_USD_Rate / Source_Currency_USD_Rate
+
+4. Bank Markup / Forex Spread Impact:
+• Effective_Received = Converted_Amount * (1 - Bank_Markup_Pct / 100)
+• Hidden_Fee_Loss = Converted_Amount - Effective_Received
+</div>
+
+<p>With these formulas, travelers, buyers and freelancers can double-check any currency calculation.</p>
+
+<h2>Major Currencies at a Glance</h2>
+<p>Here is a quick reference for major currencies, their ISO codes and the regions that use them:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Currency Name</th>
+<th>ISO Code</th>
+<th>Symbol</th>
+<th>Primary Geographic Region</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States Dollar</td>
+<td>USD</td>
+<td>$</td>
+<td>United States &amp; Global Pegs</td>
+</tr>
+<tr>
+<td>Euro</td>
+<td>EUR</td>
+<td>€</td>
+<td>Eurozone Member Nations</td>
+</tr>
+<tr>
+<td>British Pound Sterling</td>
+<td>GBP</td>
+<td>£</td>
+<td>United Kingdom</td>
+</tr>
+<tr>
+<td>Japanese Yen</td>
+<td>JPY</td>
+<td>¥</td>
+<td>Japan</td>
+</tr>
+<tr>
+<td>Canadian Dollar</td>
+<td>CAD</td>
+<td>$</td>
+<td>Canada</td>
+</tr>
+<tr>
+<td>Australian Dollar</td>
+<td>AUD</td>
+<td>$</td>
+<td>Australia</td>
+</tr>
+<tr>
+<td>Pakistani Rupee</td>
+<td>PKR</td>
+<td>₨</td>
+<td>Pakistan</td>
+</tr>
+<tr>
+<td>UAE Dirham</td>
+<td>AED</td>
+<td>د.إ</td>
+<td>United Arab Emirates</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Currency Converter &amp; Forex Estimator</h2>
+<p>Using the converter is easy:</p>
+<ul>
+<li><strong>Enter Amount:</strong> Input the numerical value you wish to convert.</li>
+<li><strong>Select Source &amp; Target:</strong> Choose your starting currency and the desired destination currency from our complete dropdown list.</li>
+<li><strong>Review Conversion:</strong> View the exact converted amount and exchange rate factor in seconds.</li>
+<li><strong>Estimate Bank Fees:</strong> Adjust the hidden markup percentage to see how much bank spreads cost you!</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. How are foreign exchange currency rates calculated?</h3>
+<p>Multiply the amount by the exchange rate between the two currencies.</p>
+
+<h3>2. What is a hidden bank currency spread or forex markup?</h3>
+<p>Banks and card companies often add a small percentage (the spread) on top of the mid-market rate when you pay in another currency.</p>
+
+<h3>3. Are my financial conversion queries saved on external servers?</h3>
+<p>No. Conversions run in your browser, so your amounts stay on your device.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="compound-interest-calculator.html" style="color:var(--emerald);">Compound Interest Calculator</a>
+, <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="stripe-fee-calculator.html" style="color:var(--emerald);">Stripe Fee Calculator</a>, <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a></p>
+
+<div class="author-meta">
+<span><strong>Written by:</strong> Waleed Anjum</span>
+<span><strong>Last Updated:</strong> October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+// Comprehensive list of 30+ major world currencies relative to USD base rate
+const exchangeRates = {
+  USD: 1.00,
+  EUR: 0.92,
+  GBP: 0.78,
+  JPY: 154.50,
+  CAD: 1.38,
+  AUD: 1.52,
+  CHF: 0.89,
+  CNY: 7.25,
+  INR: 83.40,
+  PKR: 278.50,
+  AED: 3.67,
+  SAR: 3.75,
+  SGD: 1.35,
+  NZD: 1.66,
+  ZAR: 18.20,
+  BRL: 5.45,
+  MXN: 18.50,
+  HKD: 7.82,
+  KRW: 1380.00,
+  SEK: 10.50,
+  NOK: 10.80,
+  DKK: 6.88,
+  PLN: 3.95,
+  THB: 36.50,
+  MYR: 4.70,
+  IDR: 16200.00,
+  PHP: 58.20,
+  VND: 25400.00,
+  TRY: 32.50,
+  EGP: 48.50,
+  NGN: 1480.00
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  const fromSelect = document.getElementById('fromCurr');
+  const toSelect = document.getElementById('toCurr');
+  
+  const currencies = Object.keys(exchangeRates).sort();
+  
+  currencies.forEach(code => {
+    const opt1 = document.createElement('option');
+    opt1.value = code;
+    opt1.textContent = `${code} - Country Currency`;
+    if (code === 'USD') opt1.selected = true;
+    fromSelect.appendChild(opt1);
+    
+    const opt2 = document.createElement('option');
+    opt2.value = code;
+    opt2.textContent = `${code} - Country Currency`;
+    if (code === 'PKR') opt2.selected = true;
+    toSelect.appendChild(opt2);
+  });
+  
+  convertCurrency();
+  
+});
+
+function convertCurrency() {
+  const amount = parseFloat(document.getElementById('amount').value) || 0;
+  const from = document.getElementById('fromCurr').value;
+  const to = document.getElementById('toCurr').value;
+  const markup = parseFloat(document.getElementById('bankMarkup').value) || 0;
+  
+  if (amount < 0 || !exchangeRates[from] || !exchangeRates[to]) {
+    document.getElementById('conversionResult').innerHTML = '<span style="color:#F87171;">Please enter a valid positive amount.</span>';
+    document.getElementById('markupResult').textContent = 'Enter valid parameters to analyze bank fees.';
+    return;
+  }
+  
+  // Convert via USD base
+  const amountInUSD = amount / exchangeRates[from];
+  const converted = amountInUSD * exchangeRates[to];
+  const rateFactor = exchangeRates[to] / exchangeRates[from];
+  
+  document.getElementById('conversionResult').innerHTML = `
+    <strong>Converted Amount:</strong> ${converted.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})} ${to}<br>
+    <strong>Exchange Rate Factor:</strong> 1 ${from} = ${rateFactor.toFixed(4)} ${to}
+  `;
+  
+  // Bank Markup Estimator logic
+  const markupLoss = converted * (markup / 100);
+  const netReceived = converted - markupLoss;
+  
+  document.getElementById('markupResult').innerHTML = `
+    ✨ <strong>Bank Forex Fee Impact:</strong> With a typical <strong>${markup}%</strong> bank spread markup, you lose ~<strong>${markupLoss.toFixed(2)} ${to}</strong> in hidden fees, leaving you with an effective net payout of <strong>${netReceived.toFixed(2)} ${to}</strong>!
+  `;
+}</script>
+
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

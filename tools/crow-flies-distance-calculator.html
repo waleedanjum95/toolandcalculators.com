@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>As the Crow Flies Distance Calculator | ToolAndCalculators</title>
+<meta name="description" content="Calculate direct straight-line great-circle distance and compass bearing between 240+ world cities instantly with auto-suggestions or manual coordinates.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/crow-flies-distance-calculator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/crow-flies-distance-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="As the Crow Flies Distance Calculator | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate direct straight-line great-circle distance and compass bearing between 240+ world cities instantly with auto-suggestions or manual coordinates.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="As the Crow Flies Distance Calculator | ToolAndCalculators">
+<meta property="og:description" content="Calculate straight-line distance and initial bearing between world cities securely client-side.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Calculators",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "As the Crow Flies Distance Calculator",
+    "item": "https://toolandcalculators.com/tools/crow-flies-distance-calculator"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "As the Crow Flies Distance Calculator",
+  "url": "https://toolandcalculators.com/tools/crow-flies-distance-calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "Is my location data sent to a server?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything runs in your browser and nothing is sent anywhere."
+    }
+  },{
+    "@type": "Question",
+    "name": "What does 'As the Crow Flies' mean?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It refers to the shortest direct straight-line distance between two points on the Earth's surface, ignoring roads and obstacles."
+    }
+  },{
+    "@type": "Question",
+    "name": "Can I search 240+ cities using auto-suggestions?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The list has more than 240 world capitals and major cities, and suggestions appear as you type."
+    }
+  },{
+    "@type": "Question",
+    "name": "Which formula is used for calculating distance?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The tool uses the Haversine formula, which treats the Earth as a sphere. Results can differ slightly from exact surveyed distances."
+    }
+  },{
+    "@type": "Question",
+    "name": "Is this distance calculator 100% free?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Every tool on ToolAndCalculators is free, and no registration is needed."
+    }
+  }]
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.tabs{display:flex;gap:10px;margin-bottom:20px;border-bottom:2px solid var(--border);padding-bottom:10px}
+.tab-btn{background:var(--soft);border:1px solid var(--border);padding:8px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;color:var(--muted)}
+.tab-btn.active{background:var(--emerald-dark);color:#fff;border-color:var(--emerald)}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-group{margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group input, .form-group select{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.row-controls{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.output-card{background:var(--navy);border-radius:10px;padding:20px;margin-top:20px;border:1px solid #334155;text-align:center}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.output-header label{font-size:11px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.result-display{font-size:26px;font-weight:800;color:#34D399;font-family:monospace;margin-bottom:6px}
+.result-subtext{font-size:13px;color:#CBD5E1}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Calculators</a> &gt; As the Crow Flies Distance Calculator
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>As the Crow Flies Distance Calculator</h1>
+<p class="subtitle">Calculate direct straight-line distance and compass bearing between 240+ world cities in seconds with auto-suggestions.</p>
+
+<div class="tabs">
+<button class="tab-btn active" onclick="switchMode('preset')">City Search Autocomplete</button>
+<button class="tab-btn" onclick="switchMode('manual')">Manual Coordinates Input</button>
+</div>
+
+<div class="calc-box">
+<!-- PRESET MODE WITH DATALIST SEARCH -->
+<div id="presetMode">
+  <div class="row-controls">
+<div class="form-group">
+<label for="cityInputA">Starting City (Type to Search)</label>
+<input type="text" id="cityInputA" list="citiesList" placeholder="Type city name..." value="New York City, USA" oninput="calculateDistance()">
+</div>
+<div class="form-group">
+<label for="cityInputB">Destination City (Type to Search)</label>
+<input type="text" id="cityInputB" list="citiesList" placeholder="Type city name..." value="London (Capital), United Kingdom" oninput="calculateDistance()">
+</div>
+<datalist id="citiesList">
+</datalist>
+</div>
+</div>
+
+<!-- MANUAL MODE -->
+<div id="manualMode" style="display:none;">
+<div class="row-controls">
+<div class="form-group">
+<label for="lat1">Point A Latitude (°)</label>
+<input type="number" id="lat1" value="40.7128" min="-90" max="90" step="any" oninput="calculateDistance()">
+</div>
+<div class="form-group">
+<label for="lon1">Point A Longitude (°)</label>
+<input type="number" id="lon1" value="-74.0060" min="-180" max="180" step="any" oninput="calculateDistance()">
+</div>
+</div>
+<div class="row-controls">
+<div class="form-group">
+<label for="lat2">Point B Latitude (°)</label>
+<input type="number" id="lat2" value="51.5074" min="-90" max="90" step="any" oninput="calculateDistance()">
+</div>
+<div class="form-group">
+<label for="lon2">Point B Longitude (°)</label>
+<input type="number" id="lon2" value="-0.1278" min="-180" max="180" step="any" oninput="calculateDistance()">
+</div>
+</div>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="calculateDistance()">Calculate Distance</button>
+<button class="calc-btn btn-secondary" onclick="copyResults()">Copy Results</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Direct Straight-Line Distance</label></div>
+<div class="result-display" id="distanceResult">5,570.6 km</div>
+<div class="result-subtext" id="bearingResult">Initial Compass Bearing: 51.4° (Northeast)</div>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>240+ Cities Database with Smart Search Autocomplete</h3>
+<p>The list includes world capitals, major international cities, and famous global destinations. Use the search input to type any city name and get instant suggestions without page lag or speed loss.</p>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: Distances are straight-line (great-circle) estimates. They can differ slightly from exact surveyed distances and are not driving or flight distances.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>What Does "As the Crow Flies" Mean?</h2>
+<p>When you plan a trip, plot a flight route or study geography, it is useful to know the shortest distance between two places. <strong>"As the crow flies"</strong> means the direct, straight-line distance across the Earth's surface, ignoring roads, mountains and oceans. Driving and flight distances are usually longer, because they follow roads and air routes.</p>
+<p>I built this free calculator to work in your browser. It has a list of more than 240 world capitals, major cities and famous places, with a search box that suggests names as you type, so you can find a distance in seconds.</p>
+
+<h2>City Search with Autocomplete</h2>
+<p>Many map tools are slow and need outside services, or give you a very long dropdown list. This calculator has a search box that filters the list as you type, so you can pick a city quickly. You can also enter your own latitude and longitude.</p>
+
+<h2>How to Use the Distance Calculator</h2>
+<p>Using the calculator is simple:</p>
+<p><strong>Step 1:</strong> Choose between the <em>City Search Autocomplete</em> tab or the <em>Manual Coordinates Input</em> tab.</p>
+<p><strong>Step 2:</strong> Type your starting city and your destination into the search boxes and pick from the suggestions, or enter your own latitude and longitude.</p>
+<p><strong>Step 3:</strong> See the distance in kilometers and miles, and the starting compass bearing.</p>
+
+<h2>How Great-Circle Distance Works</h2>
+<p>The Earth is round, so a straight line on a flat map is not the shortest path. I used the Haversine formula, which finds the great-circle distance between two points from their latitudes and longitudes. It treats the Earth as a perfect sphere, so results can differ from exact surveyed distances by a small amount (up to about 0.5%).</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Calculation Metric</th>
+<th>Formula / Basis</th>
+<th>Variables Used</th>
+<th>Example (New York to London)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Great-Circle Distance</td>
+<td>Distance = 2 * Earth Radius * arcsine(square root of [sin^2(delta latitude / 2) + cos(lat1) * cos(lat2) * sin^2(delta longitude / 2)])</td>
+<td>Latitude, Longitude, Earth Radius (R)</td>
+<td>5,570.6 Kilometers (3,461.4 Miles)</td>
+</tr>
+<tr>
+<td>Initial Compass Bearing</td>
+<td>Bearing = atan2(sin(delta longitude) * cos(lat2), cos(lat1) * sin(lat2) - sin(lat1) * cos(lat2) * cos(delta longitude))</td>
+<td>Coordinates of Point A and Point B</td>
+<td>51.4° (Northeast)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Quick Reference Table</h2>
+<p>This table lists useful reference values:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Standard / Parameter</th>
+<th>Adopted Value / Specification</th>
+<th>Authority Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earth Mean Radius (R)</td>
+<td>6,371.0 Kilometers (3,958.8 Miles)</td>
+<td>International Union of Geodesy and Geophysics (IUGG)</td>
+</tr>
+<tr>
+<td>Geodetic Reference System</td>
+<td>WGS 84 (World Geodetic System 1984)</td>
+<td>National Geospatial-Intelligence Agency (NGA)</td>
+</tr>
+<tr>
+<td>Calculation Precision</td>
+<td>Floating-point arithmetic rounded to 1 decimal place</td>
+<td>ToolAndCalculators Engine Specifications</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Two Worked Examples</h2>
+<p>To see how it works, here are two examples:</p>
+<p><strong>Example 1 (New York to London):</strong> New York City (40.7128° N, 74.0060° W) to London (51.5074° N, 0.1278° W) is about 5,570.6 km (3,461.4 miles) in a straight line.</p>
+<p><strong>Example 2 (Tokyo to Sydney):</strong> Tokyo (35.6762° N, 139.6503° E) to Sydney (33.8688° S, 151.2093° E) is about 7,823.4 km (4,861.2 miles) in a straight line.</p>
+<h2>Who Is This Tool For?</h2>
+<p>Travel planners, aviation fans, geography students, ham radio operators and logistics teams use it to measure the direct distance between two places quickly.</p>
+
+<h2>Mistakes to Watch Out For</h2>
+<p>A common mistake is mixing up the straight-line distance with the driving or flying distance. The real route is usually longer because of roads, terrain and air traffic rules.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. Is my location data sent to a server?</h3>
+<p>No. Everything runs in your browser and nothing is sent anywhere.</p>
+<h3>2. What does 'As the Crow Flies' mean?</h3>
+<p>It refers to the shortest direct straight-line distance between two points on the Earth's surface, ignoring roads and obstacles.</p>
+<h3>3. Can I search cities using auto-suggestions?</h3>
+<p>Yes. The list has more than 240 world capitals and major cities, and suggestions appear as you type.</p>
+<h3>4. Which formula is used for calculating distance?</h3>
+<p>The tool uses the Haversine formula, which treats the Earth as a sphere. Results can differ slightly from exact surveyed distances.</p>
+<h3>5. Is this distance calculator 100% free?</h3>
+<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="gps-dms-converter.html" style="color:var(--emerald);">GPS Coordinates DMS to Decimal Converter</a>, <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>, <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../index.html#tools">All Tools</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+// Comprehensive database of 240+ world capitals, major cities, and global destinations
+const worldCities = [
+  // --- NORTH AMERICA (USA, Canada, Mexico & Caribbean) ---
+  {name: "New York City, USA", lat: 40.7128, lon: -74.0060},
+  {name: "Washington, D.C. (Capital), USA", lat: 38.9072, lon: -77.0369},
+  {name: "Los Angeles, USA", lat: 34.0522, lon: -118.2437},
+  {name: "Chicago, USA", lat: 41.8781, lon: -87.6298},
+  {name: "Houston, USA", lat: 29.7604, lon: -95.3698},
+  {name: "Phoenix, USA", lat: 33.4484, lon: -112.0740},
+  {name: "Philadelphia, USA", lat: 39.9526, lon: -75.1652},
+  {name: "San Antonio, USA", lat: 29.4241, lon: -98.4936},
+  {name: "San Diego, USA", lat: 32.7157, lon: -117.1611},
+  {name: "Dallas, USA", lat: 32.7767, lon: -96.7970},
+  {name: "San Jose, USA", lat: 37.3382, lon: -121.8863},
+  {name: "Austin, USA", lat: 30.2672, lon: -97.7431},
+  {name: "Jacksonville, USA", lat: 30.3322, lon: -81.6557},
+  {name: "San Francisco, USA", lat: 37.7749, lon: -122.4194},
+  {name: "Columbus, USA", lat: 39.9612, lon: -82.9988},
+  {name: "Indianapolis, USA", lat: 39.7684, lon: -86.1581},
+  {name: "Seattle, USA", lat: 47.6062, lon: -122.3321},
+  {name: "Denver, USA", lat: 39.7392, lon: -104.9903},
+  {name: "Boston, USA", lat: 42.3601, lon: -71.0589},
+  {name: "Miami, USA", lat: 25.7617, lon: -80.1918},
+  {name: "Atlanta, USA", lat: 33.7490, lon: -84.3880},
+  {name: "Las Vegas, USA", lat: 36.1699, lon: -115.1398},
+  {name: "Orlando, USA", lat: 28.5383, lon: -81.3792},
+  {name: "Detroit, USA", lat: 42.3314, lon: -83.0458},
+  {name: "Minneapolis, USA", lat: 44.9778, lon: -93.2650},
+  {name: "Tampa, USA", lat: 27.9506, lon: -82.4572},
+  {name: "St. Louis, USA", lat: 38.6270, lon: -90.1994},
+  {name: "Baltimore, USA", lat: 39.2904, lon: -76.6122},
+  {name: "Pittsburgh, USA", lat: 40.4406, lon: -79.9959},
+  {name: "Portland, USA", lat: 45.5152, lon: -122.6784},
+  {name: "Ottawa (Capital), Canada", lat: 45.4215, lon: -75.6972},
+  {name: "Toronto, Canada", lat: 43.6532, lon: -79.3832},
+  {name: "Vancouver, Canada", lat: 49.2827, lon: -123.1207},
+  {name: "Montreal, Canada", lat: 45.5017, lon: -73.5673},
+  {name: "Calgary, Canada", lat: 51.0447, lon: -114.0719},
+  {name: "Edmonton, Canada", lat: 53.5461, lon: -113.4938},
+  {name: "Quebec City, Canada", lat: 46.8139, lon: -71.2080},
+  {name: "Winnipeg, Canada", lat: 49.8951, lon: -97.1384},
+  {name: "Halifax, Canada", lat: 44.6488, lon: -63.5752},
+  {name: "Mexico City (Capital), Mexico", lat: 19.4326, lon: -99.1332},
+  {name: "Guadalajara, Mexico", lat: 20.6597, lon: -103.3496},
+  {name: "Monterrey, Mexico", lat: 25.6866, lon: -100.3161},
+  {name: "Cancun, Mexico", lat: 21.1619, lon: -86.8515},
+  {name: "Puebla, Mexico", lat: 19.0414, lon: -98.2063},
+  {name: "Tijuana, Mexico", lat: 32.5149, lon: -117.0382},
+  {name: "Havana (Capital), Cuba", lat: 23.1136, lon: -82.3666},
+  {name: "Kingston (Capital), Jamaica", lat: 17.9712, lon: -76.7936},
+  {name: "San Juan (Capital), Puerto Rico", lat: 18.4655, lon: -66.1057},
+  {name: "Santo Domingo (Capital), Dominican Republic", lat: 18.4861, lon: -69.9312},
+
+  // --- EUROPE (UK, France, Germany, Italy, Spain & Neighbors) ---
+  {name: "London (Capital), United Kingdom", lat: 51.5074, lon: -0.1278},
+  {name: "Manchester, United Kingdom", lat: 53.4808, lon: -2.2426},
+  {name: "Birmingham, United Kingdom", lat: 52.4862, lon: -1.8904},
+  {name: "Edinburgh (Capital of Scotland), UK", lat: 55.9533, lon: -3.1883},
+  {name: "Glasgow, United Kingdom", lat: 55.8642, lon: -4.2518},
+  {name: "Belfast (Capital of N. Ireland), UK", lat: 54.5973, lon: -5.9301},
+  {name: "Cardiff (Capital of Wales), UK", lat: 51.4816, lon: -3.1791},
+  {name: "Liverpool, United Kingdom", lat: 53.4084, lon: -2.9916},
+  {name: "Bristol, United Kingdom", lat: 51.4545, lon: -2.5879},
+  {name: "Leeds, United Kingdom", lat: 53.8008, lon: -1.5491},
+  {name: "Paris (Capital), France", lat: 48.8566, lon: 2.3522},
+  {name: "Marseille, France", lat: 43.2965, lon: 5.3698},
+  {name: "Lyon, France", lat: 45.7640, lon: 4.8357},
+  {name: "Toulouse, France", lat: 43.6047, lon: 1.4442},
+  {name: "Nice, France", lat: 43.7102, lon: 7.2620},
+  {name: "Nantes, France", lat: 47.2184, lon: -1.5536},
+  {name: "Strasbourg, France", lat: 48.5734, lon: 7.7521},
+  {name: "Bordeaux, France", lat: 44.8378, lon: -0.5792},
+  {name: "Berlin (Capital), Germany", lat: 52.5200, lon: 13.4050},
+  {name: "Munich, Germany", lat: 48.1351, lon: 11.5820},
+  {name: "Frankfurt, Germany", lat: 50.1109, lon: 8.6821},
+  {name: "Hamburg, Germany", lat: 53.5511, lon: 9.9937},
+  {name: "Cologne, Germany", lat: 50.9375, lon: 6.9603},
+  {name: "Stuttgart, Germany", lat: 48.7758, lon: 9.1829},
+  {name: "Dusseldorf, Germany", lat: 51.2277, lon: 6.7735},
+  {name: "Dortmund, Germany", lat: 51.5136, lon: 7.4653},
+  {name: "Rome (Capital), Italy", lat: 41.9028, lon: 12.4964},
+  {name: "Milan, Italy", lat: 45.4642, lon: 9.1900},
+  {name: "Naples, Italy", lat: 40.8518, lon: 14.2681},
+  {name: "Florence, Italy", lat: 43.7696, lon: 11.2558},
+  {name: "Venice, Italy", lat: 45.4408, lon: 12.3155},
+  {name: "Turin, Italy", lat: 45.0703, lon: 7.6869},
+  {name: "Bologna, Italy", lat: 44.4949, lon: 11.3426},
+  {name: "Palermo, Italy", lat: 38.1157, lon: 13.3615},
+  {name: "Madrid (Capital), Spain", lat: 40.4168, lon: -3.7038},
+  {name: "Barcelona, Spain", lat: 41.3851, lon: 2.1734},
+  {name: "Valencia, Spain", lat: 39.4699, lon: -0.3763},
+  {name: "Seville, Spain", lat: 37.3891, lon: -5.9845},
+  {name: "Bilbao, Spain", lat: 43.2630, lon: -2.9350},
+  {name: "Malaga, Spain", lat: 36.7213, lon: -4.4214},
+  {name: "Amsterdam (Capital), Netherlands", lat: 52.3676, lon: 4.9041},
+  {name: "Rotterdam, Netherlands", lat: 51.9244, lon: 4.4777},
+  {name: "The Hague, Netherlands", lat: 52.0705, lon: 4.3007},
+  {name: "Brussels (Capital), Belgium", lat: 50.8503, lon: 4.3517},
+  {name: "Antwerp, Belgium", lat: 51.2194, lon: 4.4025},
+  {name: "Vienna (Capital), Austria", lat: 48.2082, lon: 16.3738},
+  {name: "Salzburg, Austria", lat: 47.8095, lon: 13.0550},
+  {name: "Zurich, Switzerland", lat: 47.3769, lon: 8.5417},
+  {name: "Bern (Capital), Switzerland", lat: 46.9480, lon: 7.4474},
+  {name: "Geneva, Switzerland", lat: 46.2044, lon: 6.1432},
+  {name: "Dublin (Capital), Ireland", lat: 53.3498, lon: -6.2603},
+  {name: "Cork, Ireland", lat: 51.8985, lon: -8.4756},
+  {name: "Lisbon (Capital), Portugal", lat: 38.7223, lon: -9.1393},
+  {name: "Porto, Portugal", lat: 41.1579, lon: -8.6291},
+  {name: "Athens (Capital), Greece", lat: 37.9838, lon: 23.7275},
+  {name: "Thessaloniki, Greece", lat: 40.6401, lon: 22.9444},
+  {name: "Stockholm (Capital), Sweden", lat: 59.3293, lon: 18.0686},
+  {name: "Gothenburg, Sweden", lat: 57.7089, lon: 11.9746},
+  {name: "Oslo (Capital), Norway", lat: 59.9139, lon: 10.7522},
+  {name: "Bergen, Norway", lat: 60.3913, lon: 5.3221},
+  {name: "Copenhagen (Capital), Denmark", lat: 55.6761, lon: 12.5683},
+  {name: "Helsinki (Capital), Finland", lat: 60.1699, lon: 24.9384},
+  {name: "Warsaw (Capital), Poland", lat: 52.2297, lon: 21.0122},
+  {name: "Krakow, Poland", lat: 50.0647, lon: 19.9450},
+  {name: "Prague (Capital), Czech Republic", lat: 50.0755, lon: 14.4378},
+  {name: "Budapest (Capital), Hungary", lat: 47.4979, lon: 19.0402},
+  {name: "Bucharest (Capital), Romania", lat: 44.4268, lon: 26.1025},
+  {name: "Sofia (Capital), Bulgaria", lat: 42.6977, lon: 23.3219},
+  {name: "Belgrade (Capital), Serbia", lat: 44.7866, lon: 20.4489},
+  {name: "Zagreb (Capital), Croatia", lat: 45.8150, lon: 15.9819},
+  {name: "Kiev (Capital), Ukraine", lat: 50.4501, lon: 30.5234},
+  {name: "Moscow (Capital), Russia", lat: 55.7558, lon: 37.6173},
+  {name: "Saint Petersburg, Russia", lat: 59.9343, lon: 30.3351},
+  {name: "Novosibirsk, Russia", lat: 55.0084, lon: 82.9357},
+  {name: "Ankara (Capital), Turkey", lat: 39.9334, lon: 32.8597},
+  {name: "Istanbul, Turkey", lat: 41.0082, lon: 28.9784},
+  {name: "Izmir, Turkey", lat: 38.4192, lon: 27.1287},
+
+  // --- ASIA (Pakistan, India, China, Japan, Middle East & Southeast Asia) ---
+  {name: "Islamabad (Capital), Pakistan", lat: 33.6844, lon: 73.0479},
+  {name: "Karachi, Pakistan", lat: 24.8607, lon: 67.0011},
+  {name: "Lahore, Pakistan", lat: 31.5497, lon: 74.3436},
+  {name: "Faisalabad, Pakistan", lat: 31.4504, lon: 73.1350},
+  {name: "Rawalpindi, Pakistan", lat: 33.5651, lon: 73.0169},
+  {name: "Multan, Pakistan", lat: 30.1575, lon: 71.5249},
+  {name: "Peshawar, Pakistan", lat: 34.0151, lon: 71.5249},
+  {name: "Quetta, Pakistan", lat: 30.1798, lon: 66.9750},
+  {name: "Sialkot, Pakistan", lat: 32.4927, lon: 74.5312},
+  {name: "Gujranwala, Pakistan", lat: 32.1877, lon: 74.1945},
+  {name: "Hyderabad, Pakistan", lat: 25.3960, lon: 68.3578},
+  {name: "Bahawalpur, Pakistan", lat: 29.3956, lon: 71.6836},
+  {name: "Sargodha, Pakistan", lat: 32.0836, lon: 72.6711},
+  {name: "Abbottabad, Pakistan", lat: 34.1491, lon: 73.2033},
+  {name: "New Delhi (Capital), India", lat: 28.6139, lon: 77.2090},
+  {name: "Mumbai, India", lat: 18.9220, lon: 72.8347},
+  {name: "Bangalore, India", lat: 12.9716, lon: 77.5946},
+  {name: "Chennai, India", lat: 13.0827, lon: 80.2707},
+  {name: "Kolkata, India", lat: 22.5726, lon: 88.3639},
+  {name: "Hyderabad, India", lat: 17.3850, lon: 78.4867},
+  {name: "Ahmedabad, India", lat: 23.0225, lon: 72.5714},
+  {name: "Pune, India", lat: 18.5204, lon: 73.8567},
+  {name: "Jaipur, India", lat: 26.9124, lon: 75.7873},
+  {name: "Surat, India", lat: 21.1702, lon: 72.8311},
+  {name: "Lucknow, India", lat: 26.8467, lon: 80.9462},
+  {name: "Tokyo (Capital), Japan", lat: 35.6762, lon: 139.6503},
+  {name: "Yokohama, Japan", lat: 35.4437, lon: 139.6380},
+  {name: "Nagoya, Japan", lat: 35.1815, lon: 136.9066},
+  {name: "Sapporo, Japan", lat: 43.0618, lon: 141.3545},
+  {name: "Fukuoka, Japan", lat: 33.5902, lon: 130.4017},
+  {name: "Beijing (Capital), China", lat: 39.9042, lon: 116.4074},
+  {name: "Shanghai, China", lat: 31.2304, lon: 121.4737},
+  {name: "Guangzhou, China", lat: 23.1291, lon: 113.2644},
+  {name: "Shenzhen, China", lat: 22.5431, lon: 114.0579},
+  {name: "Chengdu, China", lat: 30.5728, lon: 104.0668},
+  {name: "Wuhan, China", lat: 30.5928, lon: 114.3055},
+  {name: "Xian, China", lat: 34.3416, lon: 108.9398},
+  {name: "Seoul (Capital), South Korea", lat: 37.5665, lon: 126.9780},
+  {name: "Busan, South Korea", lat: 35.1796, lon: 129.0756},
+  {name: "Incheon, South Korea", lat: 37.4563, lon: 126.7052},
+  {name: "Singapore (Capital), Singapore", lat: 1.3521, lon: 103.8198},
+  {name: "Bangkok (Capital), Thailand", lat: 13.7563, lon: 100.5018},
+  {name: "Kuala Lumpur (Capital), Malaysia", lat: 3.1390, lon: 101.6869},
+  {name: "Jakarta (Capital), Indonesia", lat: -6.2088, lon: 106.8456},
+  {name: "Bali, Indonesia", lat: -8.3405, lon: 115.0920},
+  {name: "Manila (Capital), Philippines", lat: 14.5995, lon: 120.9842},
+  {name: "Hanoi (Capital), Vietnam", lat: 21.0285, lon: 105.8542},
+  {name: "Ho Chi Minh City, Vietnam", lat: 10.8231, lon: 106.6297},
+  
+  // --- MIDDLE EAST, AFRICA, SOUTH AMERICA & OCEANIA ---
+  {name: "Riyadh (Capital), Saudi Arabia", lat: 24.7136, lon: 46.6753},
+  {name: "Jeddah, Saudi Arabia", lat: 21.4858, lon: 39.1925},
+  {name: "Mecca, Saudi Arabia", lat: 21.3891, lon: 39.8579},
+  {name: "Medina, Saudi Arabia", lat: 24.5247, lon: 39.5692},
+  {name: "Dubai, United Arab Emirates", lat: 25.2048, lon: 55.2708},
+  {name: "Abu Dhabi (Capital), UAE", lat: 24.4539, lon: 54.3773},
+  {name: "Sharjah, UAE", lat: 25.3463, lon: 55.4209},
+  {name: "Doha (Capital), Qatar", lat: 25.276987, lon: 51.520008},
+  {name: "Kuwait City (Capital), Kuwait", lat: 29.3759, lon: 47.9774},
+  {name: "Manama (Capital), Bahrain", lat: 26.2285, lon: 50.5860},
+  {name: "Muscat (Capital), Oman", lat: 23.5880, lon: 58.3829},
+  {name: "Tehran (Capital), Iran", lat: 35.6892, lon: 51.3890},
+  {name: "Baghdad (Capital), Iraq", lat: 33.3152, lon: 44.3661},
+  {name: "Damascus (Capital), Syria", lat: 33.5138, lon: 36.2765},
+  {name: "Amman (Capital), Jordan", lat: 31.9454, lon: 35.9284},
+  {name: "Beirut (Capital), Lebanon", lat: 33.8938, lon: 35.5018},
+  {name: "Jerusalem, Israel", lat: 31.7683, lon: 35.2137},
+  {name: "Tel Aviv, Israel", lat: 32.0853, lon: 34.7818},
+  {name: "Cairo (Capital), Egypt", lat: 30.0444, lon: 31.2357},
+  {name: "Alexandria, Egypt", lat: 31.2001, lon: 29.9187},
+  {name: "Casablanca, Morocco", lat: 33.5731, lon: -7.5898},
+  {name: "Rabat (Capital), Morocco", lat: 34.0209, lon: -6.8416},
+  {name: "Tunis (Capital), Tunisia", lat: 36.8065, lon: 10.1815},
+  {name: "Algiers (Capital), Algeria", lat: 36.7538, lon: 3.0588},
+  {name: "Tripoli (Capital), Libya", lat: 32.8872, lon: 13.1913},
+  {name: "Nairobi (Capital), Kenya", lat: -1.2921, lon: 36.8219},
+  {name: "Addis Ababa (Capital), Ethiopia", lat: 8.9806, lon: 38.7578},
+  {name: "Lagos, Nigeria", lat: 6.5244, lon: 3.3792},
+  {name: "Abuja (Capital), Nigeria", lat: 9.0765, lon: 7.3986},
+  {name: "Johannesburg, South Africa", lat: -26.2041, lon: 28.0473},
+  {name: "Cape Town, South Africa", lat: -33.9249, lon: 18.4241},
+  {name: "Pretoria (Capital), South Africa", lat: -25.7479, lon: 28.2293},
+  {name: "Durban, South Africa", lat: -29.8587, lon: 31.0218},
+  {name: "Accra (Capital), Ghana", lat: 5.6037, lon: -0.1870},
+  {name: "Dakar (Capital), Senegal", lat: 14.7167, lon: -17.4677},
+  {name: "Canberra (Capital), Australia", lat: -35.2809, lon: 149.1300},
+  {name: "Sydney, Australia", lat: -33.8688, lon: 151.2093},
+  {name: "Melbourne, Australia", lat: -37.8136, lon: 144.9631},
+  {name: "Brisbane, Australia", lat: -27.4698, lon: 153.0251},
+  {name: "Perth, Australia", lat: -31.9505, lon: 115.8605},
+  {name: "Adelaide, Australia", lat: -34.9285, lon: 138.6007},
+  {name: "Auckland, New Zealand", lat: -36.8485, lon: 174.7633},
+  {name: "Wellington (Capital), New Zealand", lat: -41.2865, lon: 174.7762},
+  {name: "Christchurch, New Zealand", lat: -43.5321, lon: 172.6362},
+  {name: "Buenos Aires (Capital), Argentina", lat: -34.6037, lon: -58.3816},
+  {name: "Brasilia (Capital), Brazil", lat: -15.7975, lon: -47.8919},
+  {name: "Sao Paulo, Brazil", lat: -23.5505, lon: -46.6333},
+  {name: "Rio de Janeiro, Brazil", lat: -22.9068, lon: -43.1729},
+  {name: "Salvador, Brazil", lat: -12.9714, lon: -38.5014},
+  {name: "Santiago (Capital), Chile", lat: -33.4489, lon: -70.6693},
+  {name: "Bogota (Capital), Colombia", lat: 4.7110, lon: -74.0721},
+  {name: "Lima (Capital), Peru", lat: -12.0464, lon: -77.0428},
+  {name: "Caracas (Capital), Venezuela", lat: 10.4806, lon: -66.9036},
+  {name: "Montevideo (Capital), Uruguay", lat: -34.9011, lon: -56.1645},
+  {name: "Quito (Capital), Ecuador", lat: -0.1807, lon: -78.4678},
+  {name: "La Paz (Capital), Bolivia", lat: -16.5000, lon: -68.1500},
+  {name: "Colombo, Sri Lanka", lat: 6.9271, lon: 79.8612},
+  {name: "Sri Jayawardenepura Kotte (Capital), Sri Lanka", lat: 6.8860, lon: 79.9180},
+  {name: "Dhaka (Capital), Bangladesh", lat: 23.8103, lon: 90.4125},
+  {name: "Chittagong, Bangladesh", lat: 22.3569, lon: 91.7832},
+  {name: "Kathmandu (Capital), Nepal", lat: 27.7172, lon: 85.3240},
+  {name: "Thimphu (Capital), Bhutan", lat: 27.4728, lon: 89.6393},
+  {name: "Malé (Capital), Maldives", lat: 4.1755, lon: 73.5093},
+  {name: "Kabul (Capital), Afghanistan", lat: 34.5553, lon: 69.2075},
+  {name: "Tashkent (Capital), Uzbekistan", lat: 41.2995, lon: 69.2401},
+  {name: "Astana (Capital), Kazakhstan", lat: 51.1694, lon: 71.4491},
+  {name: "Almaty, Kazakhstan", lat: 43.2220, lon: 76.8512}
+];
+
+window.addEventListener('DOMContentLoaded', () => {
+  const datalist = document.getElementById('citiesList');
+
+  worldCities.forEach((city) => {
+    let opt = document.createElement('option');
+    opt.value = city.name;
+    datalist.appendChild(opt);
+  });
+
+  calculateDistance();
+});
+
+function switchMode(mode) {
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  event.currentTarget.classList.add('active');
+  if(mode === 'preset') {
+    document.getElementById('presetMode').style.display = 'block';
+    document.getElementById('manualMode').style.display = 'none';
+  } else {
+    document.getElementById('presetMode').style.display = 'none';
+    document.getElementById('manualMode').style.display = 'block';
+  }
+  calculateDistance();
+}
+
+function findCityData(inputVal) {
+  const query = inputVal.trim().toLowerCase();
+  if (!query) return null;
+
+  let found = worldCities.find(c => c.name.toLowerCase() === query);
+  if (found) return found;
+
+  const prefixMatches = worldCities.filter(c => c.name.toLowerCase().startsWith(query));
+  if (prefixMatches.length === 1) return prefixMatches[0];
+
+  const partialMatches = worldCities.filter(c => c.name.toLowerCase().includes(query));
+  if (partialMatches.length === 1) return partialMatches[0];
+
+  return null;
+}
+
+function calculateDistance() {
+  let lat1, lon1, lat2, lon2;
+  const isPreset = document.getElementById('presetMode').style.display !== 'none';
+
+  if(isPreset) {
+    const valA = document.getElementById('cityInputA').value;
+    const valB = document.getElementById('cityInputB').value;
+    const cityA = findCityData(valA);
+    const cityB = findCityData(valB);
+    if (!cityA || !cityB) {
+      document.getElementById('distanceResult').textContent = 'Select a valid city';
+      document.getElementById('bearingResult').textContent = 'Choose a city from the suggestions, or enter its full listed name.';
+      return;
+    }
+    lat1 = cityA.lat; lon1 = cityA.lon;
+    lat2 = cityB.lat; lon2 = cityB.lon;
+  } else {
+    lat1 = parseFloat(document.getElementById('lat1').value) || 0;
+    lon1 = parseFloat(document.getElementById('lon1').value) || 0;
+    lat2 = parseFloat(document.getElementById('lat2').value) || 0;
+    lon2 = parseFloat(document.getElementById('lon2').value) || 0;
+  }
+
+  // Haversine Formula
+  const R = 6371.0; // Earth radius in km
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLon = (lon2 - lon1) * Math.PI / 180;
+  const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
+            Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+            Math.sin(dLon/2) * Math.sin(dLon/2);
+  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+  const distKm = R * c;
+  const distMiles = distKm * 0.621371;
+
+  // Initial Bearing
+  const y = Math.sin(dLon) * Math.cos(lat2 * Math.PI / 180);
+  const x = Math.cos(lat1 * Math.PI / 180) * Math.sin(lat2 * Math.PI / 180) -
+            Math.sin(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.cos(dLon);
+  let bearing = Math.atan2(y, x) * 180 / Math.PI;
+  bearing = (bearing + 360) % 360;
+
+  const directions = ["North", "Northeast", "East", "Southeast", "South", "Southwest", "West", "Northwest"];
+  const compassDir = directions[Math.round(bearing / 45) % 8];
+
+  document.getElementById('distanceResult').textContent = `${distKm.toLocaleString(undefined, {maximumFractionDigits: 1})} km (${distMiles.toLocaleString(undefined, {maximumFractionDigits: 1})} miles)`;
+  document.getElementById('bearingResult').textContent = `Initial Compass Bearing: ${bearing.toFixed(1)}° (${compassDir})`;
+}
+
+function copyResults() {
+  const dist = document.getElementById('distanceResult').textContent;
+  const bearing = document.getElementById('bearingResult').textContent;
+  const text = `As the Crow Flies Distance: ${dist} | ${bearing}`;
+  navigator.clipboard.writeText(text).then(() => {
+    alert('Copied to clipboard: ' + text);
+  });
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

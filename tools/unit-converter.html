@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Universal Unit Converter &amp; Planetary Gravity Scaler</title>
+<meta name="description" content="Convert seamlessly between length, mass, temperature, data storage, and speed units instantly with our secure, client-side converter.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/unit-converter">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online Universal Unit Converter &amp; Planetary Gravity Scaler">
+<meta property="og:description" content="Convert seamlessly between length, mass, temperature, data storage, and speed units instantly with our secure, client-side converter.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/unit-converter">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Universal Unit Converter &amp; Planetary Gravity Scaler">
+<meta name="twitter:description" content="Convert seamlessly between length, mass, temperature, data storage, and speed units instantly with our secure, client-side converter.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Universal Unit Converter",
+  "url": "https://toolandcalculators.com/tools/universal-unit-converter",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How are metric and imperial units converted accurately?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The tool multiplies your value by a fixed conversion factor. For temperature, it uses the proper formula for each scale."
+    }
+  },{
+    "@type": "Question",
+    "name": "What is the Planetary Gravity Weight Scaler feature?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The gravity scaler shows roughly what you would weigh on other planets, based on each planet's surface gravity."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my conversion inputs tracked or saved externally?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All computations run in your browser, so your data stays private."
+    }
+  }]
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.btn-group{display:flex;gap:10px;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;flex:1}
+.calc-btn:hover{background:var(--emerald-dark)}
+.reset-btn{background:var(--muted);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;flex:1}
+.reset-btn:hover{background:#475569}
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:15px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-text{font-size:11px;color:var(--muted);margin-top:10px;font-style:italic;}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Converters</a> &gt; Universal Unit Converter
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Universal Unit Converter</h1>
+<p class="subtitle">Convert smoothly between length, mass, temperature, data storage, and speed units in seconds.</p>
+<div class="calc-box">
+<h3>Select Conversion Category</h3>
+<div class="form-row">
+<label for="conversionCategory">Category:</label>
+<select id="conversionCategory" onchange="updateUnits(); convertUnits();">
+<option value="length">Length &amp; Distance</option>
+<option value="mass">Mass &amp; Weight</option>
+<option value="temp">Temperature</option>
+<option value="data">Data Storage</option>
+<option value="speed">Speed &amp; Velocity</option>
+</select>
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="inputValue">Value:</label>
+<input type="number" id="inputValue" value="1" step="any" oninput="convertUnits()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="fromUnit">From Unit:</label>
+<select id="fromUnit" onchange="convertUnits()"></select>
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="toUnit">To Unit:</label>
+<select id="toUnit" onchange="convertUnits()"></select>
+</div>
+<div class="btn-group">
+<button class="calc-btn" onclick="convertUnits()">Convert Units</button>
+<button class="reset-btn" onclick="resetConverter()">Reset</button>
+</div>
+<div class="result-display" id="conversionResult">
+<strong>Converted Value:</strong> Loading...<br>
+<strong>Conversion Formula Factor:</strong> Loading...
+</div>
+</div>
+<div class="unique-box">
+<h3>Planetary Gravity Weight Scaler</h3>
+<p>Ever wondered how much you would weigh on Mars, Jupiter, or the Moon? Enter your Earth weight below to calculate your celestial weight across different planets!</p>
+<div class="form-row" style="margin-bottom:10px;">
+<label for="earthWeight" style="color:#CBD5E1;">Earth Weight (kg):</label>
+<input type="number" id="earthWeight" value="70" min="0" step="any" oninput="calculatePlanetaryWeight()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="form-row" style="margin-bottom:10px;">
+<label for="celestialBody" style="color:#CBD5E1;">Target Celestial Body:</label>
+<select id="celestialBody" onchange="calculatePlanetaryWeight()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+<option value="0.165">Moon (0.16g)</option>
+<option value="0.38">Mars (0.38g)</option>
+<option value="0.91">Venus (0.91g)</option>
+<option value="2.34">Jupiter (2.34g)</option>
+<option value="1.06">Saturn (1.06g)</option>
+<option value="27.0">Sun (27.0g)</option>
+</select>
+</div>
+<div class="unique-result" id="planetaryResult">
+Loading planetary weight...
+</div>
+</div>
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-text">
+Disclaimer: This tool gives general estimates and is not professional advice. Please check important results yourself.
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Why Unit Conversion Matters</h2>
+<p>Whenever I convert a recipe, check a product size or read an engineering spec, I want the numbers to be right. People have measured things in different ways for thousands of years, from ancient cubits to today's metric system, and we still live with a mix of them.</p>
+<p>That is why I use a reliable unit converter. This one handles length, weight, temperature, data size and speed, so you can switch between units without doing the math by hand.</p>
+<h2>The Planetary Gravity Weight Scaler</h2>
+<p>Most converters stop at units. I wanted to add something a little more fun, so I built the <strong>Planetary Gravity Weight Scaler</strong>. Your mass stays the same wherever you are, but your weight changes with the gravity of the planet you stand on.</p>
+<p>For example, gravity on Mars is about 38% of Earth's. Someone who weighs 70 kg on Earth would weigh about 26.6 kg there. On Jupiter, gravity is about 2.34 times stronger, so the same person would feel much heavier. It is a simple way to see how weight and mass are different.</p>
+<h2>The Conversion and Scaling Formulas</h2>
+<p>If you want to check a result by hand for length, mass, temperature, data or speed, these are the formulas I use:</p>
+<div class="formula-box">
+<strong>Conversion Formulas &amp; Base Factors:</strong>
+1. Length &amp; Mass (Linear Multiplicative Ratio):
+• Converted Value = Input Value * (Source Unit Base Factor / Target Unit Base Factor)
+
+2. Temperature Translations:
+• Fahrenheit to Celsius (°C) = (°F - 32) * (5 / 9)
+• Celsius to Fahrenheit (°F) = (°C * 9 / 5) + 32
+• Celsius to Kelvin (K) = °C + 273.15
+
+3. Data Storage (Binary Scale Multipliers):
+• Converted Data = Input Bytes / Target Unit Byte Multiplier (1 KB = 1,024 B, 1 MB = 1,024 KB, etc.)
+
+4. Speed &amp; Velocity (Base m/s Conversion):
+• Converted Speed = (Input Value * Source Speed Factor) / Target Speed Factor
+</div>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Category</th>
+<th>Standard Base Unit</th>
+<th>Common Multipliers / Factors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Length</td>
+<td>Meter (m)</td>
+<td>1 km = 1,000 m, 1 mi = 1,609.34 m, 1 ft = 0.3048 m</td>
+</tr>
+<tr>
+<td>Mass / Weight</td>
+<td>Kilogram (kg)</td>
+<td>1 t = 1,000 kg, 1 lb = 0.45359 kg, 1 oz = 0.02835 kg</td>
+</tr>
+<tr>
+<td>Data Storage</td>
+<td>Byte (B)</td>
+<td>1 KB = 1,024 B, 1 MB = 1,024 KB, 1 GB = 1,024 MB</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>Meters per second (m/s)</td>
+<td>1 km/h = 0.27778 m/s, 1 mph = 0.44704 m/s</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Measurement Benchmark Reference Table</h2>
+<p>Here is a quick look at which units are common in different parts of the world:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Region / Domain</th>
+<th>Primary System Used</th>
+<th>Common Standards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Global Scientific Community</td>
+<td>International System of Units (SI)</td>
+<td>Meters, Kilograms, Seconds, Kelvin</td>
+</tr>
+<tr>
+<td>United States Commerce</td>
+<td>US Customary System</td>
+<td>Inches, Feet, Pounds, Fahrenheit</td>
+</tr>
+<tr>
+<td>Aviation &amp; Maritime Navigation</td>
+<td>Mixed International Standards</td>
+<td>Nautical Miles, Knots, Feet (Altitude)</td>
+</tr>
+<tr>
+<td>Digital &amp; Computing Systems</td>
+<td>Binary / Decimal Data Units</td>
+<td>Bytes, Megabytes, Gigabytes (GB / GiB)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Who Is This Tool For?</h2>
+<p>Engineers use unit converters for specs, students use them for physics and chemistry homework, travelers use them to understand road signs and weather reports, and anyone working with files uses them to compare sizes.</p>
+<h2>Mistakes to Watch Out For</h2>
+<p>A common mistake is mixing up imperial gallons and US gallons. Another is confusing Kelvin with Celsius or Fahrenheit when working with temperatures.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>1. How are metric and imperial units converted accurately?</h3>
+<p>The tool multiplies your value by a fixed conversion factor. For temperature, it uses the proper formula for each scale.</p>
+<h3>2. What is the Planetary Gravity Weight Scaler feature?</h3>
+<p>The gravity scaler shows roughly what you would weigh on other planets, based on each planet's surface gravity.</p>
+<h3>3. Are my conversion inputs tracked or saved externally?</h3>
+<p>No. All computations run in your browser, so your data stays private.</p>
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>, <a href="crow-flies-distance-calculator.html" style="color:var(--emerald);">As the Crow Flies Distance Calculator</a>, <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+<script>
+const unitsData = {
+  length: [
+    {name: "Meters (m)", factor: 1},
+    {name: "Kilometers (km)", factor: 1000},
+    {name: "Centimeters (cm)", factor: 0.01},
+    {name: "Millimeters (mm)", factor: 0.001},
+    {name: "Miles (mi)", factor: 1609.344},
+    {name: "Yards (yd)", factor: 0.9144},
+    {name: "Feet (ft)", factor: 0.3048},
+    {name: "Inches (in)", factor: 0.0254}
+  ],
+  mass: [
+    {name: "Kilograms (kg)", factor: 1},
+    {name: "Grams (g)", factor: 0.001},
+    {name: "Milligrams (mg)", factor: 0.000001},
+    {name: "Pounds (lb)", factor: 0.45359237},
+    {name: "Ounces (oz)", factor: 0.02834952},
+    {name: "Metric Ton (t)", factor: 1000}
+  ],
+  temp: [
+    {name: "Celsius (°C)", factor: 'c'},
+    {name: "Fahrenheit (°F)", factor: 'f'},
+    {name: "Kelvin (K)", factor: 'k'}
+  ],
+  data: [
+    {name: "Bytes (B)", factor: 1},
+    {name: "Kilobytes (KB)", factor: 1024},
+    {name: "Megabytes (MB)", factor: 1024 * 1024},
+    {name: "Gigabytes (GB)", factor: 1024 * 1024 * 1024},
+    {name: "Terabytes (TB)", factor: 1024 * 1024 * 1024 * 1024}
+  ],
+  speed: [
+    {name: "Meters per second (m/s)", factor: 1},
+    {name: "Kilometers per hour (km/h)", factor: 0.27777778},
+    {name: "Miles per hour (mph)", factor: 0.44704},
+    {name: "Knots (kn)", factor: 0.514444}
+  ]
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  updateUnits();
+  calculatePlanetaryWeight();
+});
+
+function updateUnits() {
+  const category = document.getElementById('conversionCategory').value;
+  const fromSelect = document.getElementById('fromUnit');
+  const toSelect = document.getElementById('toUnit');
+  
+  fromSelect.innerHTML = '';
+  toSelect.innerHTML = '';
+  
+  const items = unitsData[category];
+  items.forEach((item, index) => {
+    const opt1 = document.createElement('option');
+    opt1.value = index;
+    opt1.textContent = item.name;
+    fromSelect.appendChild(opt1);
+    
+    const opt2 = document.createElement('option');
+    opt2.value = index;
+    opt2.textContent = item.name;
+    toSelect.appendChild(opt2);
+  });
+  
+  if (items.length > 1) {
+    toSelect.selectedIndex = 1;
+  }
+}
+
+function convertUnits() {
+  const category = document.getElementById('conversionCategory').value;
+  const val = parseFloat(document.getElementById('inputValue').value);
+  const fromIndex = parseInt(document.getElementById('fromUnit').value);
+  const toIndex = parseInt(document.getElementById('toUnit').value);
+  
+  if (isNaN(val)) {
+    document.getElementById('conversionResult').innerHTML = '<span style="color:#F87171;">Please enter a valid numeric value to convert.</span>';
+    return;
+  }
+  
+  const items = unitsData[category];
+  let result = 0;
+  let formulaText = '';
+  
+  if (category === 'temp') {
+    let tempInC = val;
+    if (fromIndex === 1) tempInC = (val - 32) * (5/9);
+    else if (fromIndex === 2) tempInC = val - 273.15;
+    
+    let targetVal = tempInC;
+    if (toIndex === 1) targetVal = (tempInC * 9/5) + 32;
+    else if (toIndex === 2) targetVal = tempInC + 273.15;
+    
+    result = targetVal;
+    formulaText = `Temperature translation between ${items[fromIndex].name} and ${items[toIndex].name}`;
+  } else {
+    const baseVal = val * items[fromIndex].factor;
+    result = baseVal / items[toIndex].factor;
+    formulaText = `Base Factor Ratio: 1 ${items[fromIndex].name} = ${(items[fromIndex].factor / items[toIndex].factor).toFixed(6)} ${items[toIndex].name}`;
+  }
+  
+  document.getElementById('conversionResult').innerHTML = `<strong>Converted Value:</strong> ${result.toLocaleString(undefined, {maximumFractionDigits:6})} ${items[toIndex].name}<br><strong>Conversion Details:</strong> ${formulaText}`;
+}
+
+function resetConverter() {
+  document.getElementById('inputValue').value = '1';
+  document.getElementById('conversionCategory').selectedIndex = 0;
+  updateUnits();
+  convertUnits();
+  document.getElementById('earthWeight').value = '70';
+  document.getElementById('celestialBody').selectedIndex = 0;
+  calculatePlanetaryWeight();
+}
+
+function calculatePlanetaryWeight() {
+  const earthWt = parseFloat(document.getElementById('earthWeight').value);
+  const gravityFactor = parseFloat(document.getElementById('celestialBody').value);
+  const bodySelect = document.getElementById('celestialBody');
+  const bodyName = bodySelect.options[bodySelect.selectedIndex].text;
+  
+  if (isNaN(earthWt) || earthWt < 0) {
+    document.getElementById('planetaryResult').innerHTML = '<span style="color:#F87171;">Please enter a valid earth weight.</span>';
+    return;
+  }
+  
+  const celestialWt = earthWt * gravityFactor;
+  document.getElementById('planetaryResult').innerHTML = `✨ <strong>Celestial Weight:</strong> An Earth weight of <strong>${earthWt} kg</strong> equals approximately <strong>${celestialWt.toFixed(2)} kg</strong> on the <strong>${bodyName}</strong>.`;
+}</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

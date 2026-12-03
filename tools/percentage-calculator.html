@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators</title>
+<meta name="description" content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/percentage-calculator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators">
+<meta property="og:description" content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/percentage-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Percentage Calculator",
+  "url": "https://toolandcalculators.com/tools/percentage-calculator",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How do you calculate a percentage of a number?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "To find a percentage of a number, multiply the number by the percentage value and divide the result by 100."
+    }
+  },{
+    "@type": "Question",
+    "name": "How is successive compound percentage calculated?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Apply the first change to the starting value, then apply the second change to the result."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my calculation inputs sent to external servers?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All calculations happen in your browser."
+    }
+  }]
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus{border-color:var(--emerald)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Calculators</a> &gt; Percentage Calculator
+</div>
+
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Percentage Calculator</h1>
+<p class="subtitle">Calculate standard percentages, track value changes, and simulate successive compound percentage chains.</p>
+
+<div class="calc-box">
+<h3>1. Find Percentage of a Number</h3>
+<div class="form-row">
+<label for="pVal">What is percentage (%)</label>
+<input type="number" id="pVal" value="20" oninput="calcP1()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="numberVal">Of Number:</label>
+<input type="number" id="numberVal" value="150" oninput="calcP1()">
+</div>
+<div class="result-display" id="res1">
+<strong>Result:</strong> 30
+</div>
+</div>
+
+<div class="calc-box">
+<h3>2. Calculate Percentage Increase / Decrease</h3>
+<div class="form-row">
+<label for="initialVal">Initial Value:</label>
+<input type="number" id="initialVal" value="100" oninput="calcP2()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="finalVal">Final Value:</label>
+<input type="number" id="finalVal" value="125" oninput="calcP2()">
+</div>
+<div class="result-display" id="res2">
+<strong>Percentage Change:</strong> +25% (Increase)
+</div>
+</div>
+
+<!-- Interactive Unique Feature -->
+<div class="unique-box">
+<h3>Two-Step Percentage Calculator</h3>
+<p>Calculate the net combined result when two percentage changes happen one after another (e.g., price markup followed by a discount).</p>
+<div class="form-row">
+<label for="baseVal" style="color:#CBD5E1;">Base Value:</label>
+<input type="number" id="baseVal" value="200" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="pct1" style="color:#CBD5E1;">First Change (+% or -%):</label>
+<input type="number" id="pct1" value="20" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="pct2" style="color:#CBD5E1;">Second Change (+% or -%):</label>
+<input type="number" id="pct2" value="-10" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="result-display" id="res3">
+<strong>Net Result:</strong> 216 (Combined Net Change: +8.00%)
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+</div>
+</div>
+
+<div class="content-section">
+<h2>Why Percentages Matter Every Day</h2>
+<p>I work with percentages all the time, whether I am checking a discount in a shop, looking at how a price has grown, or planning a budget. A small mistake with a decimal point can change the answer a lot.</p>
+
+<p>This Percentage Calculator does the work for you in your browser. Type in your numbers and get the answer straight away, with no paper and no guessing.</p>
+
+<h2>Two-Step Percentage Calculator</h2>
+<p>Most percentage calculators only do one step. Real prices often change twice, for example a price goes up and then a sale takes some of it off. With this calculator you can enter a starting value and two percentage changes. It shows the value after the first change, the final value, and the total change overall.</p>
+
+<h2>How to Use the Percentage Calculator</h2>
+<p>Using this calculator takes just a few seconds:</p>
+<ul>
+<li>For part one, enter your target percentage rate and the base number to find the fractional value.</li>
+<li>For part two, enter your initial starting value and your final ending value to see the exact percentage growth or drop.</li>
+<li>For part three, enter a starting amount and two successive percentage adjustments to track compound changes.</li>
+<li>Results update automatically as you type each digit.</li>
+</ul>
+
+<h2>Core Percentage Math Formulas</h2>
+<p>If you want to work it out by hand, these are the standard formulas:</p>
+
+<div class="formula-box">
+<strong>Standard Formulas:</strong>
+1. Finding Percentage of a Number:
+• Formula: (Number * Percentage) / 100
+
+2. Percentage Increase / Decrease:
+• Formula: ((Final Value - Initial Value) / Initial Value) * 100
+
+3. Successive Compound Percentage:
+• Step 1 Value = Base * (1 + P1 / 100)
+• Final Value = Step 1 Value * (1 + P2 / 100)
+</div>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Formula Name</th>
+<th>Math Equation</th>
+<th>Variables</th>
+<th>Example Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Percentage of Number</td>
+<td>(N * P) / 100</td>
+<td>N = Number, P = Percentage</td>
+<td>20% of 150 = 30</td>
+</tr>
+<tr>
+<td>Percentage Change</td>
+<td>((Final - Initial) / Initial) * 100</td>
+<td>Initial, Final values</td>
+<td>100 to 125 = +25%</td>
+</tr>
+<tr>
+<td>Successive Chain</td>
+<td>Base * (1 + P1/100) * (1 + P2/100)</td>
+<td>Base, P1, P2 percentages</td>
+<td>200 with +20% and -10% = 216</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Practical Worked Examples</h2>
+<p>Here are two real examples:</p>
+<ul>
+<li><strong>Example 1 (Part of a Number):</strong> When I want to find 20% of 150, I multiply 150 by 20 (150 * 20 = 3000), then divide by 100 (3000 / 100 = 30). The resulting answer is 30.</li>
+<li><strong>Example 2 (Percentage Increase):</strong> When an item's price increases from 100 to 125, I find the difference (125 - 100 = 25), divide by the initial value (25 / 100 = 0.25), and multiply by 100 to get a 25% increase.</li>
+</ul>
+
+<h2>Common Fraction to Percentage Reference Table</h2>
+<p>This table shows common fractions and their percentage values:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Fraction</th>
+<th>Decimal</th>
+<th>Percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 / 4</td>
+<td>0.25</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>1 / 2</td>
+<td>0.50</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>3 / 4</td>
+<td>0.75</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>1 / 10</td>
+<td>0.10</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>1 / 100</td>
+<td>0.01</td>
+<td>1%</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Who Is This Tool For?</h2>
+<p>Students use it for homework, shoppers use it to work out discounts, and small business owners use it for margins, tax and markups.</p>
+
+<h2>Mistakes to Watch Out For</h2>
+<p>A common mistake is dividing by the wrong base number. Another is adding two percentages together. For example, +20% and then -10% is not +10% overall, because the second change applies to the new value.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. How do you calculate a percentage of a number?</h3>
+<p>To find a percentage of a number, multiply the number by the percentage value and divide the result by 100.</p>
+
+<h3>2. How is successive compound percentage calculated?</h3>
+<p>Apply the first change to the starting value, then apply the second change to the result.</p>
+
+<h3>3. Are my calculation inputs sent to external servers?</h3>
+<p>No. All calculations happen in your browser.</p>
+
+<h3>4. Can I calculate negative percentage drops?</h3>
+<p>Yes, if the final value is less than the initial value, the calculator displays a negative percentage decrease.</p>
+
+<h3>5. Do I need to install any plugin to use this tool?</h3>
+<p>No installations are needed; the calculator runs directly in any standard web browser.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="gst-calculator.html" style="color:var(--emerald);">GST Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>
+, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="break-even-calculator.html" style="color:var(--emerald);">Break-Even Calculator</a>, <a href="car-loan-vs-lease-calculator.html" style="color:var(--emerald);">Car Loan vs Lease Calculator</a></p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  calcP1();
+  calcP2();
+  calcP3();
+});
+
+function calcP1() {
+  const p = parseFloat(document.getElementById('pVal').value);
+  const n = parseFloat(document.getElementById('numberVal').value);
+  
+  if (isNaN(p) || isNaN(n)) {
+    document.getElementById('res1').innerHTML = `<strong>Result:</strong> Please enter valid numbers.`;
+    return;
+  }
+  
+  const res = (n * p) / 100;
+  document.getElementById('res1').innerHTML = `<strong>Result:</strong> ${res.toLocaleString(undefined, {maximumFractionDigits:4})}`;
+}
+
+function calcP2() {
+  const init = parseFloat(document.getElementById('initialVal').value);
+  const final = parseFloat(document.getElementById('finalVal').value);
+  
+  if (isNaN(init) || isNaN(final)) {
+    document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> Please enter valid numbers.`;
+    return;
+  }
+  
+  if (init === 0) {
+    document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> Initial value cannot be zero.`;
+    return;
+  }
+  
+  const diff = final - init;
+  const pct = (diff / init) * 100;
+  const type = pct >= 0 ? 'Increase' : 'Decrease';
+  document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> ${pct > 0 ? '+' : ''}${pct.toFixed(2)}% (${type})`;
+}
+
+function calcP3() {
+  const base = parseFloat(document.getElementById('baseVal').value);
+  const p1 = parseFloat(document.getElementById('pct1').value);
+  const p2 = parseFloat(document.getElementById('pct2').value);
+  
+  if (isNaN(base) || isNaN(p1) || isNaN(p2)) {
+    document.getElementById('res3').innerHTML = `<strong>Net Result:</strong> Please enter valid numbers.`;
+    return;
+  }
+  
+  const step1 = base * (1 + p1 / 100);
+  const final = step1 * (1 + p2 / 100);
+  const netPct = ((final - base) / base) * 100;
+  
+  document.getElementById('res3').innerHTML = `<strong>Net Result:</strong> ${final.toLocaleString(undefined, {maximumFractionDigits:2})} (Combined Net Change: ${netPct > 0 ? '+' : ''}${netPct.toFixed(2)}%)`;
+}</script>
+
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

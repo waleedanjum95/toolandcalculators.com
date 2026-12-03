@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Age Calculator &amp; Lived Time Breakdown | ToolAndCalculators</title>
+<meta name="description" content="Calculate your exact age in years, months, and days, and view total lived hours and milestone countdowns instantly with our secure browser tool.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/age-calculator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online Age Calculator &amp; Lived Time Breakdown | ToolAndCalculators">
+<meta property="og:description" content="Calculate your exact age in years, months, and days, and view total lived hours and milestone countdowns instantly with our secure browser tool.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/age-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Age Calculator &amp; Lived Time Breakdown | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate your exact age in years, months, and days, and view total lived hours and milestone countdowns instantly with our secure browser tool.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Age Calculator",
+  "url": "https://toolandcalculators.com/tools/age-calculator",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How is exact age calculated from date of birth?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The calculator finds the gap between today and your birth date and shows it as full years, months and days."
+    }
+  },{
+    "@type": "Question",
+    "name": "How do you calculate total hours lived?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply the number of days you have lived by 24."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my birth date and personal inputs stored or tracked externally?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All calculations happen in your browser."
+    }
+  },{
+    "@type": "Question",
+    "name": "Does this calculator account for leap years?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Leap years are counted automatically."
+    }
+  },{
+    "@type": "Question",
+    "name": "Can I calculate age between two past dates?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The calculator works out your age up to today's date."
+    }
+  }]
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus{border-color:var(--emerald)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Calculators</a> &gt; Age Calculator
+</div>
+
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Age Calculator</h1>
+<p class="subtitle">Calculate your exact age in years, months, and days, and view total lived hours in seconds.</p>
+
+<div class="calc-box">
+<h3>Date of Birth Parameters</h3>
+<div class="form-row">
+<label for="dob">Select Your Date of Birth:</label>
+<input type="date" id="dob" value="1995-06-15" oninput="calculateAge()">
+</div>
+<div class="result-display" id="ageResult">
+<strong>Exact Age:</strong> Loading...
+</div>
+</div>
+
+<!-- Interactive Unique Feature -->
+<div class="unique-box">
+<h3>Total Lived Hours &amp; Milestone Breakdown</h3>
+<p>Ever wondered how many hours you have spent on Earth? This simulator breaks down your age into total days, weeks, and hours lived.</p>
+<div class="unique-result" id="milestoneResult">
+Loading milestone analysis...
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+</div>
+</div>
+
+<div class="content-section">
+<h2>Why Exact Age Is Harder Than It Looks</h2>
+<p>When I fill in official forms, apply for a job or plan a milestone birthday, I sometimes need my exact age in years, months and days. Just subtracting birth years does not work, because months have different lengths and leap years add an extra day.</p>
+
+<p>This Age Calculator does the counting for you in your browser. Pick your birth date and you get the exact result right away, with no counting of days or leap years by hand.</p>
+
+<h2>Days, Weeks and Hours Lived</h2>
+<p>Most age tools only show years. I thought it would be fun to see more, so this one also shows how many days, weeks and hours you have lived, and when your next birthday milestone is.</p>
+
+<h2>How to Use the Age Calculator</h2>
+<p>Using this tool takes just a few seconds:</p>
+<ul>
+<li>Select your exact date of birth using the date picker input.</li>
+<li>View your exact age in years, months, and days immediately.</li>
+<li>Check the unique milestone breakdown box for total hours and weeks lived.</li>
+</ul>
+
+<h2>Core Age Math Formulas</h2>
+<p>To work out age and time gaps by hand, these are the standard formulas:</p>
+
+<div class="formula-box">
+<strong>Standard Formulas:</strong>
+1. Year Difference:
+• Years = Current Year - Birth Year (adjusted if current month/day precedes birth month/day)
+
+2. Total Days Lived:
+• Total Days = (Current Date - Birth Date) / (1000 * 60 * 60 * 24)
+
+3. Total Lived Hours:
+• Total Hours = Total Days * 24
+</div>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Calculation Metric</th>
+<th>Formula</th>
+<th>Variables</th>
+<th>Example Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calendar Age</td>
+<td>(Today - DOB) in Gregorian units</td>
+<td>DOB, Current Date</td>
+<td>1995-06-15 to 2026-10-14 = 31 Y, 3 M, 29 D</td>
+</tr>
+<tr>
+<td>Total Days</td>
+<td>DiffTime / Milliseconds per Day</td>
+<td>Time difference</td>
+<td>11,443 Days</td>
+</tr>
+<tr>
+<td>Total Hours</td>
+<td>Total Days * 24</td>
+<td>Total Days count</td>
+<td>274,632 Hours</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Practical Worked Examples</h2>
+<p>Here are two real examples:</p>
+<ul>
+<li><strong>Example 1 (Exact Age):</strong> When I calculate the age for someone born on June 15, 1995, up to October 14, 2026, the tool subtracts years (2026 - 1995 = 31) and adjusts months/days to give exactly 31 years, 3 months, and 29 days.</li>
+<li><strong>Example 2 (Total Hours):</strong> If someone has lived for 10,000 total days, multiplying by 24 hours gives exactly 240,000 total hours lived.</li>
+</ul>
+
+<h2>Calendar Facts</h2>
+<p>This table lists standard calendar numbers used in date calculations:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Time Unit</th>
+<th>Standard Conversion Value</th>
+<th>Source Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Day</td>
+<td>24 Hours / 1,440 Minutes</td>
+<td>NIST Standard Time</td>
+</tr>
+<tr>
+<td>1 Week</td>
+<td>7 Days / 168 Hours</td>
+<td>Gregorian Calendar</td>
+</tr>
+<tr>
+<td>1 Common Year</td>
+<td>365 Days / 8,760 Hours</td>
+<td>ISO 8601 Standard</td>
+</tr>
+<tr>
+<td>1 Leap Year</td>
+<td>366 Days / 8,784 Hours</td>
+<td>ISO 8601 Standard</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Who Is This Tool For?</h2>
+<p>HR teams use it to check age requirements for a job, advisers use it to work out exact time spans for contracts or insurance, and many people simply use it to track life milestones.</p>
+
+<h2>Mistakes to Watch Out For</h2>
+<p>A common mistake is assuming every month has 30 days, or forgetting leap years when counting days by hand. A calendar-based calculator avoids both.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. How is exact age calculated from date of birth?</h3>
+<p>The calculator finds the gap between today and your birth date and shows it as full years, months and days.</p>
+
+<h3>2. How do you calculate total hours lived?</h3>
+<p>Multiply the number of days you have lived by 24.</p>
+
+<h3>3. Are my birth date and personal inputs stored or tracked externally?</h3>
+<p>No. All calculations happen in your browser.</p>
+
+<h3>4. Does this calculator account for leap years?</h3>
+<p>Yes. Leap years are counted automatically.</p>
+
+<h3>5. Can I calculate age between two past dates?</h3>
+<p>The calculator works out your age up to today's date.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="gst-calculator.html" style="color:var(--emerald);">GST Calculator</a>, <a href="sales-tax-calculator.html" style="color:var(--emerald);">Sales Tax Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  calculateAge();
+});
+
+function calculateAge() {
+  const dobInput = document.getElementById('dob').value;
+  if (!dobInput) {
+    document.getElementById('ageResult').innerHTML = '<span style="color:#F87171;">Please select a valid date of birth.</span>';
+    document.getElementById('milestoneResult').textContent = 'Enter birth date to view milestone breakdown.';
+    return;
+  }
+  
+  const dob = new Date(dobInput);
+  const today = new Date();
+  
+  if (dob > today) {
+    document.getElementById('ageResult').innerHTML = '<span style="color:#F87171;">Birth date cannot be in the future.</span>';
+    document.getElementById('milestoneResult').textContent = 'Invalid date selected.';
+    return;
+  }
+  
+  let years = today.getFullYear() - dob.getFullYear();
+  let months = today.getMonth() - dob.getMonth();
+  let days = today.getDate() - dob.getDate();
+  
+  if (days < 0) {
+    months--;
+    const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+    days += prevMonth.getDate();
+  }
+  
+  if (months < 0) {
+    years--;
+    months += 12;
+  }
+  
+  const diffTime = Math.abs(today - dob);
+  const totalDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+  const totalHours = totalDays * 24;
+  const totalWeeks = Math.floor(totalDays / 7);
+  const nextMilestoneYears = years + 1;
+  
+  document.getElementById('ageResult').innerHTML = `
+    <strong>Exact Age:</strong> ${years} Years, ${months} Months, ${days} Days<br>
+    <strong>Total Duration:</strong> ${totalDays.toLocaleString()} Days (${totalWeeks.toLocaleString()} Weeks)
+  `;
+  
+  document.getElementById('milestoneResult').innerHTML = `
+    ✨ <strong>Lived Time Breakdown:</strong> You have lived approximately <strong>${totalHours.toLocaleString()} hours</strong>! Your next milestone is turning <strong>${nextMilestoneYears}</strong> years old.
+  `;
+}</script>
+
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

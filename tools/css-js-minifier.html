@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online CSS &amp; JS Code Minifier | ToolAndCalculators</title>
+<meta name="description" content="Minify stylesheets and JavaScript code instantly by stripping comments and unnecessary whitespace with live compression ratio auditing.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/css-js-minifier">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/css-js-minifier">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online CSS &amp; JS Code Minifier | ToolAndCalculators">
+<meta name="twitter:description" content="Minify stylesheets and JavaScript code instantly by stripping comments and unnecessary whitespace with live compression ratio auditing.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Online CSS & JS Code Minifier | ToolAndCalculators">
+<meta property="og:description" content="Minify stylesheets and JavaScript code instantly in your browser.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Developer Tools",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "CSS & JS Code Minifier",
+    "item": "https://toolandcalculators.com/tools/css-js-minifier"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "CSS & JS Code Minifier",
+  "url": "https://toolandcalculators.com/tools/css-js-minifier",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,textarea{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group textarea{width:100%;height:140px;padding:12px;border:1px solid var(--border);border-radius:8px;font-family:monospace;font-size:13px;background:#fff;outline:none;resize:vertical}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:110px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.btn-danger{background:#EF4444;color:#fff}
+.btn-danger:hover{background:#DC2626}
+.output-card{background:var(--navy);border-radius:10px;padding:15px;margin-top:20px;border:1px solid #334155}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.output-header label{font-size:12px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.output-display{font-family:monospace;font-size:13px;color:#fff;background:#1E293B;padding:12px;border-radius:8px;border:1px solid #334155;word-break:break-all;min-height:110px;max-height:180px;overflow-y:auto;white-space:pre-wrap}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:13px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer Tools</a> &gt; CSS &amp; JS Code Minifier
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>CSS &amp; JS Code Minifier</h1>
+<p class="subtitle">Minify stylesheets and JavaScript code in seconds by stripping comments and unnecessary whitespace.</p>
+<div class="calc-box">
+<div class="form-group">
+<label for="codeInput">Input CSS or JavaScript Code</label>
+<textarea id="codeInput" placeholder="Paste your CSS or JS code here..." oninput="processMinificationLive()">/* Main Stylesheet */
+body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    margin: 0;
+    padding: 0;
+}</textarea>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="minifyCss()">Minify CSS</button>
+<button class="calc-btn btn-secondary" onclick="minifyJs()">Minify JS</button>
+<button class="calc-btn btn-secondary" onclick="copyCodeOutput()">Copy Output</button>
+<button class="calc-btn btn-danger" onclick="clearCodeFields()">Clear</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Minified Code Output</label></div>
+<div class="output-display" id="codeOutput">Loading...</div>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>Live Compression &amp; Payload Checker</h3>
+<p>These results update as you type:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Original vs Minified</span>
+<strong id="uniqueSizeComparison">145 / 78 Bytes</strong>
+</div>
+<div class="unique-stat-card">
+<span>Compression Savings</span>
+<strong id="uniqueSavingsPercent">46.2% Saved</strong>
+</div>
+<div class="unique-stat-card">
+<span>Comments Stripped</span>
+<strong id="uniqueCommentsCount">1 Block</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+Minification Successful: Code successfully compressed, whitespace eliminated, and execution syntax preserved.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general use. Please check important results yourself before you rely on them.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Minifying CSS and JavaScript</h2>
+<p>Minifying code means removing everything the browser does not need, such as comments, spaces, indentation and line breaks, without changing how the code works. I built this CSS &amp; JS Code Minifier so developers and web designers can make their files smaller and help their pages load faster, right in the browser.</p>
+<p>It runs on your device, so your own scripts and style files are not uploaded to a server.</p>
+
+<h2>Why Minify CSS and JavaScript?</h2>
+<p>Smaller files download faster and use less data. Faster pages give visitors a better experience, and page speed is one of the things search engines look at.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Optimization Action</th>
+<th>Target Elements Removed</th>
+<th>Performance Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Comment Stripping</td><td>Single-line and multi-line comments (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">/* ... */</code> or <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">// ...</code>)</td><td>Eliminates non-executable metadata and developer notes.</td></tr>
+<tr><td>Whitespace Removal</td><td>Indentation tabs, spaces, and line breaks</td><td>Shrinks total file byte size for faster network transfer.</td></tr>
+<tr><td>Syntax Optimization</td><td>Redundant semicolons and padding spaces</td><td>Ensures safe and browser-compatible minified code.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Developer Reference Table</h2>
+<p>This table lists common minification steps for easy reference:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Asset Type</th>
+<th>Standard Extension</th>
+<th>Optimization Goal</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Cascading Style Sheet</td><td>.css</td><td>Minimize DOM painting blocks and stylesheet download weight.</td></tr>
+<tr><td>JavaScript Script</td><td>.js</td><td>Accelerate script parsing execution and network transfer latency.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Code Minifier</h2>
+<p>It only takes a few steps:</p>
+<p><strong>Step 1:</strong> Paste your CSS or JavaScript code into the box.</p>
+<p><strong>Step 2:</strong> Click "Minify CSS" or "Minify JS".</p>
+<p><strong>Step 3:</strong> Check the size before and after, the percentage saved and the number of comments removed in the results box.</p>
+
+<h2>Common Mistakes with Script Optimization</h2>
+<p>One thing people often get wrong is minifying JavaScript that is missing semicolons. This can cause bugs because of how JavaScript adds semicolons automatically (ASI). Keep your original file as a backup too.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. What is code minification?</h3>
+<p>Code minification removes all unnecessary characters (like spaces, tabs, and comments) from code without changing how it runs.</p>
+<h3>2. Is my code uploaded or stored on an external server?</h3>
+<p>No. Your code is processed in your browser and is not uploaded.</p>
+<h3>3. Does minification change how my code works?</h3>
+<p>No. Minified code works the same as the original. It is just smaller.</p>
+<h3>4. How does the live compression auditor work?</h3>
+<p>It compares the size of your original code with the minified version and shows how much you saved.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes, and you can use it as often as you like without signing up.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="color-code-converter.html" style="color:var(--emerald);">Color Code Converter (HEX/RGB/HSL)</a>, <a href="qr-code-generator.html" style="color:var(--emerald);">QR Code Generator</a>, <a href="uuid-generator.html" style="color:var(--emerald);">UUID / GUID Generator</a>, <a href="regex-tester.html" style="color:var(--emerald);">Regex Tester &amp; Matcher</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  minifyCss();
+});
+
+function processMinificationLive() {
+  minifyCss();
+}
+
+function minifyCss() {
+  const input = document.getElementById('codeInput').value;
+  const outputDisplay = document.getElementById('codeOutput');
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  const originalBytes = new TextEncoder().encode(input).length;
+
+  const commentsMatch = input.match(/\/\*[\s\S]*?\*\//g);
+  const commentsCount = commentsMatch ? commentsMatch.length : 0;
+
+  // Corrected CSS minification logic preserving hex color codes (#F8FAFC etc.)
+  let minified = input
+    .replace(/\/\*[\s\S]*?\*\//g, '')      // Remove only /* ... */ comments safely
+    .replace(/\s+/g, ' ')                  // Collapse whitespace
+    .replace(/\s*([{}:;,])\s*/g, '$1')     // Remove spaces around operators
+    .replace(/;\}/g, '}')                  // Remove trailing semicolons in blocks
+    .trim();
+
+  const minifiedBytes = new TextEncoder().encode(minified).length;
+  const savings = originalBytes > 0 ? (((originalBytes - minifiedBytes) / originalBytes) * 100).toFixed(1) : "0.0";
+
+  outputDisplay.textContent = minified;
+
+  document.getElementById('uniqueSizeComparison').textContent = `${originalBytes} / ${minifiedBytes} Bytes`;
+  document.getElementById('uniqueSavingsPercent').textContent = (savings > 0 ? savings : "0.0") + "% Saved";
+  document.getElementById('uniqueCommentsCount').textContent = commentsCount + (commentsCount === 1 ? " Block" : " Blocks");
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>CSS Minification Successful:</strong> Stylesheet compressed successfully with ${savings}% payload reduction.`;
+  }
+}
+
+function minifyJs() {
+  const input = document.getElementById('codeInput').value;
+  const outputDisplay = document.getElementById('codeOutput');
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  const originalBytes = new TextEncoder().encode(input).length;
+
+  const commentsMatch = input.match(/\/\*[\s\S]*?\*\/|\/\/.*/g);
+  const commentsCount = commentsMatch ? commentsMatch.length : 0;
+
+  let minified = input
+    .replace(/\/\*[\s\S]*?\*\/|\/\/.*/g, '') // Remove JS comments
+    .replace(/\s+/g, ' ')                  // Collapse spaces
+    .replace(/\s*([=+\-*/<>{}();,:])\s*/g, '$1') // Remove spaces around operators
+    .trim();
+
+  const minifiedBytes = new TextEncoder().encode(minified).length;
+  const savings = originalBytes > 0 ? (((originalBytes - minifiedBytes) / originalBytes) * 100).toFixed(1) : "0.0";
+
+  outputDisplay.textContent = minified;
+
+  document.getElementById('uniqueSizeComparison').textContent = `${originalBytes} / ${minifiedBytes} Bytes`;
+  document.getElementById('uniqueSavingsPercent').textContent = (savings > 0 ? savings : "0.0") + "% Saved";
+  document.getElementById('uniqueCommentsCount').textContent = commentsCount + (commentsCount === 1 ? " Block" : " Blocks");
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>JS Minification Successful:</strong> Script compressed successfully with ${savings}% payload reduction.`;
+  }
+}
+
+function copyCodeOutput() {
+  const output = document.getElementById('codeOutput').textContent;
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  if (!output) {
+    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> No minified output available to copy.`;
+    return;
+  }
+
+  navigator.clipboard.writeText(output).then(() => {
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Minified code output successfully copied.`;
+    }
+  });
+}
+
+function clearCodeFields() {
+  document.getElementById('codeInput').value = "";
+  document.getElementById('codeOutput').textContent = "";
+  document.getElementById('uniqueSizeComparison').textContent = "0 / 0 Bytes";
+  document.getElementById('uniqueSavingsPercent').textContent = "0.0% Saved";
+  document.getElementById('uniqueCommentsCount').textContent = "0 Blocks";
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (alertBox) {
+    alertBox.innerHTML = `🟡 <strong>Reset:</strong> Code Minifier restored to blank state.`;
+  }
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

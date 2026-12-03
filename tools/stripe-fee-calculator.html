@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators</title>
+<meta name="description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/stripe-fee-calculator">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:title" content="Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators">
+<meta property="og:description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/stripe-fee-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://toolandcalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Stripe Fee Calculator",
+      "item": "https://toolandcalculators.com/tools/stripe-fee-calculator"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Stripe charge per transaction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe commonly charges a percentage plus a fixed fee per successful card charge, and the exact rates depend on your country, card type and plan. Enter your own rates in the calculator to get an accurate result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stripe refund its fee when I refund a customer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe generally keeps the original processing fee on refunds, so a refund costs you the fee as well. Check Stripe current policy for your account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my payment amounts stored anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All calculations run in your browser and nothing is sent to our servers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my effective Stripe rate higher than 2.9%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The fixed fee per charge, international card fees and currency conversion all add to the percentage. The effective rate shown in the calculator includes all of them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stripe charge fees on tax and shipping too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The fee is normally calculated on the full amount charged to the card, which includes any tax and shipping you add to the payment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate what to charge to receive exactly $100?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add the fixed fee to your target and divide by one minus the total fee percentage. With 2.9% and $0.30 that is ($100 + $0.30) ÷ 0.971, about $103.30."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--teal:#14B8A6;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;width:100%;margin-top:8px}
+.calc-btn:hover{background:var(--emerald-dark)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.unique-section{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:25px;margin-top:25px}
+.unique-section h3{color:var(--emerald);font-size:16px;margin-bottom:8px}
+.unique-section p{font-size:13px;color:#CBD5E1;margin-bottom:15px}
+.unique-result{background:#1E293B;border:1px solid #334155;padding:15px;border-radius:8px;font-size:13px;color:#E2E8F0;line-height:1.6}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Stripe Fee Calculator &amp; Pass-Through Price Finder</h1>
+<p class="subtitle">See what Stripe keeps from each payment, what lands in your bank account, and what to charge to receive an exact amount.</p>
+<div class="calc-box">
+<h3>Payment Details</h3>
+<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount ($):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">Card Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Charge ($):</label><input type="number" class="calc-in" id="fixed" value="0.3" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Extra International Card Fee (%):</label><input type="number" class="calc-in" id="intl" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div>
+<button type="button" class="calc-btn" onclick="run()">Calculate Stripe Fee</button>
+<div class="result-display" id="mainResult">Calculating...</div>
+</div>
+<div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers. Rates change, so confirm current fees with the provider.</div>
+<div class="unique-section">
+<h3>💡 Unique Feature: Fee Pass-Through Pricing</h3>
+<p>Want to receive a round number after Stripe takes its cut? Enter the amount you need to net, and this works out the price to charge the customer.</p>
+<div class="form-row" style="margin-top:10px;"><label for="target" style="color:#CBD5E1;">Amount I Want to Receive ($):</label><input type="number" class="calc-in" id="target" value="100" min="0" step="1" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div>
+<div class="unique-result" id="uniqueResult">Loading...</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>How Much Does Stripe Really Take?</h2><p>Stripe looks cheap until you add up the extras. The headline rate is a percentage plus a small fixed fee on every charge, but international cards and currency conversion can add more on top. On a small payment the fixed fee hurts most: a few cents on a $10 sale is a much bigger share than on a $500 one.</p><p>This calculator lets you change every rate, so it keeps working when Stripe updates its pricing or when you have a custom deal. Default values are the commonly published US online card rates, so always check your own Stripe dashboard for the rates that apply to you.</p><h2>Passing the Fee to the Customer</h2><p>The Fee Pass-Through Pricing section solves the tricky part. If you want to net exactly $100, charging $102.90 is not enough, because Stripe takes its percentage from the larger total. The correct price is a little higher, and the tool calculates it for you.</p><p>Some regions and card networks restrict surcharging, so check the rules where you sell before adding a fee line. Building the cost into your normal price is usually the safer route.</p>
+<h2>A Worked Example: One $100 Payment</h2><p>Take a $100 payment at 2.9% + $0.30. The fee is $3.20, so $96.80 reaches you. Now suppose the card is from another country and your account adds 1.5% for international cards and 1% for currency conversion. The rate becomes 5.4%, the fee becomes $5.70 and you receive only $94.30. These extra rates are examples, but the lesson is real: the same sale can cost nearly twice as much.</p><p>That is why this calculator has separate fields for each fee. Check your own Stripe dashboard to see which extras apply to your customers.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Forgetting the fixed fee.</strong> On a $10 sale it is the largest part of the cost.</li><li><strong>Assuming refunds return the fee.</strong> Stripe generally keeps the processing fee, so refunds cost you.</li><li><strong>Adding the percentage to your price.</strong> Adding 2.9% to $100 does not net $100. Use the pass-through box.</li><li><strong>Ignoring dispute fees.</strong> A chargeback can carry its own fee on top of the lost sale.</li></ul><h2>The Formulas Behind the Numbers</h2>
+<div class="formula-box"><strong>Stripe Fee Formulas:</strong>1. Fee = Amount × (Card % + International % + Conversion %) + Fixed Fee
+2. Net Payout = Amount − Fee
+3. Price to Charge = (Target Net + Fixed Fee) ÷ (1 − Total Fee %)</div>
+<h2>Example Fees at Common Payment Sizes (2.9% + $0.30)</h2>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>Stripe Fee</th><th>You Receive</th><th>Effective Rate</th></tr></thead><tbody><tr><td>$10.00</td><td>$0.59</td><td>$9.41</td><td>5.90%</td></tr><tr><td>$25.00</td><td>$1.03</td><td>$23.98</td><td>4.10%</td></tr><tr><td>$50.00</td><td>$1.75</td><td>$48.25</td><td>3.50%</td></tr><tr><td>$100.00</td><td>$3.20</td><td>$96.80</td><td>3.20%</td></tr><tr><td>$500.00</td><td>$14.80</td><td>$485.20</td><td>2.96%</td></tr></tbody></table></div>
+<h2>How to Use This Calculator</h2>
+<ul><li><strong>Enter the payment amount</strong> the customer pays.</li><li><strong>Check the rates:</strong> change the percentage and fixed fee to match your Stripe account.</li><li><strong>Add extras</strong> for international cards or currency conversion if they apply.</li><li><strong>Use the pass-through box</strong> to find the price that nets you an exact amount.</li></ul>
+<h2>Frequently Asked Questions</h2>
+<h3>1. How much does Stripe charge per transaction?</h3><p>Stripe commonly charges a percentage plus a fixed fee per successful card charge, and the exact rates depend on your country, card type and plan. Enter your own rates in the calculator to get an accurate result.</p><h3>2. Does Stripe refund its fee when I refund a customer?</h3><p>Stripe generally keeps the original processing fee on refunds, so a refund costs you the fee as well. Check Stripe current policy for your account.</p><h3>3. Are my payment amounts stored anywhere?</h3><p>No. All calculations run in your browser and nothing is sent to our servers.</p>
+<h3>4. Why is my effective Stripe rate higher than 2.9%?</h3><p>The fixed fee per charge, international card fees and currency conversion all add to the percentage. The effective rate shown in the calculator includes all of them.</p><h3>5. Does Stripe charge fees on tax and shipping too?</h3><p>The fee is normally calculated on the full amount charged to the card, which includes any tax and shipping you add to the payment.</p><h3>6. How do I calculate what to charge to receive exactly $100?</h3><p>Add the fixed fee to your target and divide by one minus the total fee percentage. With 2.9% and $0.30 that is ($100 + $0.30) ÷ 0.971, about $103.30.</p><p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="sales-tax-calculator.html" style="color:var(--emerald);">Sales Tax Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a>, <a href="stripe-fee-calculator-canada.html" style="color:var(--emerald);">Stripe Fee Calculator Canada</a>, <a href="stripe-fee-calculator-australia.html" style="color:var(--emerald);">Stripe Fee Calculator Australia</a></p>
+<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
+</div>
+</main>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+<script>
+const $=i=>document.getElementById(i);const m=x=>'$'+(isFinite(x)?x:0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const p=x=>(isFinite(x)?x:0).toFixed(2)+'%';
+function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
+const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
+const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
+document.addEventListener('DOMContentLoaded',()=>{run();});
+function calc(v){const r=(v.pct+v.intl+v.fx)/100;const fee=v.amount*r+v.fixed;const net=v.amount-fee;
+const a=`<strong>Total Fee:</strong> ${m(fee)}<br><strong>You Receive:</strong> ${m(net)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?fee/v.amount*100:0)}`;
+if(r>=1)return[a,'Fee rate must be below 100%.'];const ch=(v.target+v.fixed)/(1-r);
+const b=`✨ To receive <strong>${m(v.target)}</strong>, charge <strong>${m(ch)}</strong>. Stripe keeps ${m(ch-v.target)}, which is a ${p(v.target?(ch/v.target-1)*100:0)} markup on your price.`;return[a,b]}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

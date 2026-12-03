@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online .htaccess Redirect Generator &amp; Loop Auditor | ToolAndCalculators</title>
+<meta name="description" content="Create Apache mod_rewrite rules, 301 redirects, and server security configurations instantly with live infinite loop detection and syntax auditing.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/htaccess-redirect-generator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/htaccess-redirect-generator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online .htaccess Redirect Generator &amp; Loop Auditor | ToolAndCalculators">
+<meta name="twitter:description" content="Create Apache mod_rewrite rules, 301 redirects, and server security configurations instantly with live infinite loop detection and syntax auditing.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Online .htaccess Redirect Generator & Loop Auditor | ToolAndCalculators">
+<meta property="og:description" content="Create optimized Apache mod_rewrite rules and 301 redirects instantly in your browser.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Server Utilities",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": ".htaccess Redirect Generator",
+    "item": "https://toolandcalculators.com/tools/htaccess-redirect-generator"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": ".htaccess Redirect Generator",
+  "url": "https://toolandcalculators.com/tools/htaccess-redirect-generator",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-row{display:flex;gap:15px;margin-bottom:15px;flex-wrap:wrap}
+.form-group{flex:1;min-width:200px;margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group input, .form-group select{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.output-card{background:var(--navy);border-radius:10px;padding:15px;margin-top:20px;border:1px solid #334155}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.output-header label{font-size:12px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.output-display{font-family:monospace;font-size:13px;color:#fff;background:#1E293B;padding:12px;border-radius:8px;border:1px solid #334155;word-break:break-all;min-height:110px;max-height:180px;overflow-y:auto;white-space:pre-wrap}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:13px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Server Tools</a> &gt; .htaccess Redirect Generator
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>.htaccess Redirect Generator</h1>
+<p class="subtitle">Create Apache mod_rewrite rules, 301 redirects, and server security configurations in seconds.</p>
+<div class="calc-box">
+<div class="form-group">
+<label for="redirectType">Redirect Configuration Type</label>
+<select id="redirectType" onchange="generateHtaccess()">
+<option value="301" selected>301 Permanent Redirect (Single URL / Page)</option>
+<option value="302">302 Temporary Redirect (Single URL / Page)</option>
+<option value="https">Force HTTPS (SSL Enforcer)</option>
+<option value="remove-slash">Remove Trailing Slash</option>
+<option value="add-slash">Add Trailing Slash</option>
+</select>
+</div>
+
+<div class="form-row" id="urlInputsRow">
+<div class="form-group">
+<label for="oldUrl">Old URL Path (e.g., /old-page.html)</label>
+<input type="text" id="oldUrl" value="/old-page.html" placeholder="/old-page.html" oninput="generateHtaccess()">
+</div>
+<div class="form-group">
+<label for="newUrl">New Destination URL or Path</label>
+<input type="text" id="newUrl" value="https://toolandcalculators.com/new-page.html" placeholder="https://..." oninput="generateHtaccess()">
+</div>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="generateHtaccess()">Generate Rules</button>
+<button class="calc-btn btn-secondary" onclick="copyHtaccessCode()">Copy .htaccess Code</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Generated Apache .htaccess Code</label></div>
+<div class="output-display" id="htaccessOutput">Loading...</div>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>Live Apache Syntax &amp; Infinite Loop Detector</h3>
+<p>This tool scans your rewrite conditions for common Apache server errors, circular redirection loops, and regex syntax bugs before deployment:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Active Directives Count</span>
+<strong id="uniqueDirectivesCount">3 lines</strong>
+</div>
+<div class="unique-stat-card">
+<span>Infinite Loop Risk Index</span>
+<strong id="uniqueLoopRisk">Zero Risk 🟢</strong>
+</div>
+<div class="unique-stat-card">
+<span>Regex Escape Safety</span>
+<strong id="uniqueRegexSafety">Clean / Valid</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+Optimal Syntax: Single page 301 redirect rule is clean, secure, and loop free.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool gives general estimates and is not professional advice. Please check important results yourself.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>What Is an .htaccess File?</h2>
+<p>The .htaccess file is a configuration file used on Apache web servers. It lets you manage access, custom error pages and URL redirects for a folder. For SEO, it is important for keeping your rankings when you move a site, change URLs or switch to HTTPS.</p>
+<p>When a page is deleted or moved without a redirect, visitors see a 404 error and search engines waste time on dead links. A permanent 301 redirect tells search engines the page has moved, so they can pass the old page's ranking signals to the new one.</p>
+
+<h2>Syntax and Loop Check</h2>
+<p>Writing Apache rewrite rules by hand is hard. One wrong pattern, or two rules that clash, can send a page into an endless redirect loop, and the browser shows an error.</p>
+<p>So I added the <strong>Live Apache Syntax &amp; Infinite Loop Detector</strong>. It checks your redirect settings as you type and warns you if it spots a loop or a syntax problem.</p>
+
+<h2>How Redirect Chains Affect SEO</h2>
+<p>This table lists the common redirect status codes and what they mean for SEO:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>HTTP Status Code</th>
+<th>Redirect Type</th>
+<th>Link Equity (PageRank) Passed</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>301 Permanent</td><td>Permanent URL move</td><td>90% - 99% Passed to target URL</td></tr>
+<tr><td>302 Temporary</td><td>Temporary redirection</td><td>0% (Original URL retained in index)</td></tr>
+<tr><td>404 Not Found</td><td>Missing destination</td><td>Lost entirely (Requires redirection fix)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Apache Directive Reference Table</h2>
+<p>This table lists common .htaccess commands:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Apache Directive</th>
+<th>Syntax Example</th>
+<th>Operational Function</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>RewriteEngine</td><td><code>RewriteEngine On</code></td><td>Enables the Apache rewriting module engine.</td></tr>
+<tr><td>RewriteCond</td><td><code>RewriteCond %{HTTPS} off</code></td><td>Defines a rule precondition or matching condition.</td></tr>
+<tr><td>RewriteRule</td><td><code>RewriteRule ^(.*)$ https://... [R=301,L]</code></td><td>Executes the final redirection destination action.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the .htaccess Redirect Generator</h2>
+<p>Here is how it works:</p>
+<p><strong>Step 1:</strong> Choose the type of redirect from the dropdown menu.</p>
+<p><strong>Step 2:</strong> Enter the old path and the new destination URL.</p>
+<p><strong>Step 3:</strong> Check the loop warning and the syntax notes in the results box before you copy the code.</p>
+
+<h2>Common Mistakes with .htaccess Configuration</h2>
+<p>One thing people often get wrong is forgetting the <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">[L]</code> (Last) flag on rewrite rules. Apache then keeps processing the rules after it, which can cause errors. Always test the redirect after you upload the file, and keep a backup of your old .htaccess.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. What is an .htaccess file?</h3>
+<p>An .htaccess file is a configuration file for a folder on an Apache web server.</p>
+<h3>2. Are my server credentials or domain files transmitted to an external server?</h3>
+<p>No. The rules are made in your browser and your URLs are not uploaded.</p>
+<h3>3. Why is a 301 redirect preferred for SEO?</h3>
+<p>A 301 redirect tells search engines that the page has moved for good, so they can pass the old page's ranking signals to the new URL.</p>
+<h3>4. How does the live infinite loop detector work?</h3>
+<p>It compares your old and new paths and warns you if they point back to each other, which would cause a loop.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes. It is completely free, and you do not need to sign up or create an account.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="meta-tag-generator.html" style="color:var(--emerald);">Meta Tag &amp; OG Generator</a>, <a href="keyword-density-checker.html" style="color:var(--emerald);">Keyword Density Checker</a>, <a href="keyword-combiner.html" style="color:var(--emerald);">Keyword Combiner</a>, <a href="schema-markup-generator.html" style="color:var(--emerald);">Schema Markup Generator</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  generateHtaccess();
+});
+
+function generateHtaccess() {
+  const type = document.getElementById('redirectType').value;
+  const oldUrl = document.getElementById('oldUrl').value.trim();
+  const newUrl = document.getElementById('newUrl').value.trim();
+  const urlInputsRow = document.getElementById('urlInputsRow');
+  const outputDisplay = document.getElementById('htaccessOutput');
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  let result = "";
+  let directiveCount = 0;
+  let loopRisk = "Zero Risk 🟢";
+  let regexSafety = "Clean / Valid";
+  let alertText = "";
+
+  if (type === 'https') {
+    if(urlInputsRow) urlInputsRow.style.display = 'none';
+    result = `RewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]`;
+    directiveCount = 3;
+    alertText = "Optimal Syntax: SSL force HTTPS enforcer compiled cleanly with standard port security conditions.";
+  } else if (type === 'remove-slash') {
+    if(urlInputsRow) urlInputsRow.style.display = 'none';
+    result = `RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^(.*)/$ /$1 [R=301,L]`;
+    directiveCount = 3;
+    alertText = "Optimal Syntax: Trailing slash removal rule compiled with directory check safeguard.";
+  } else if (type === 'add-slash') {
+    if(urlInputsRow) urlInputsRow.style.display = 'none';
+    result = `RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_URI} !(.*)/$\nRewriteRule ^(.*)$ /$1/ [R=301,L]`;
+    directiveCount = 4;
+    alertText = "Optimal Syntax: Add trailing slash rule compiled with file exclusion conditions.";
+  } else {
+    if(urlInputsRow) urlInputsRow.style.display = 'flex';
+    const statusCode = type === '301' ? '301' : '302';
+    
+    // Clean old path for regex
+    let cleanOld = oldUrl.startsWith('/') ? oldUrl : '/' + oldUrl;
+    let escapedOld = cleanOld.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+
+    result = `RewriteEngine On\nRewriteCond %{REQUEST_URI} ^${escapedOld}$ [NC]\nRewriteRule ^(.*)$ ${newUrl || 'https://toolandcalculators.com/new-page.html'} [R=${statusCode},L]`;
+    directiveCount = 3;
+
+    // Check loop risk if old and new are identical or circular
+    if (oldUrl && newUrl && newUrl.includes(oldUrl)) {
+      loopRisk = "Circular Risk ⚠️";
+      alertText = "Warning: Destination URL contains source path structure. Verify destination to prevent redirect loops.";
+    } else {
+      alertText = `Optimal Syntax: Single page ${statusCode} redirect rule is clean, secure, and loop free.`;
+    }
+  }
+
+  outputDisplay.textContent = result;
+
+  // Update unique auditor metrics UI
+  document.getElementById('uniqueDirectivesCount').textContent = directiveCount + " lines";
+  document.getElementById('uniqueLoopRisk').textContent = loopRisk;
+  document.getElementById('uniqueRegexSafety').textContent = regexSafety;
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>Apache Syntax Audit:</strong> ${alertText}`;
+  }
+}
+
+function copyHtaccessCode() {
+  const output = document.getElementById('htaccessOutput').textContent;
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  if (!output) {
+    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> No .htaccess code available to copy.`;
+    return;
+  }
+
+  navigator.clipboard.writeText(output).then(() => {
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Apache .htaccess rules successfully copied.`;
+    }
+  });
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

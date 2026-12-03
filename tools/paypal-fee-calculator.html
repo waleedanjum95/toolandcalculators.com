@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free PayPal Fee Calculator &amp; Stripe Comparison | ToolAndCalculators</title>
+<meta name="description" content="Calculate PayPal fees on any payment, see what you receive, and compare the cost against Stripe for your monthly order volume. Free and private.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/paypal-fee-calculator">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:title" content="Free PayPal Fee Calculator &amp; Stripe Comparison | ToolAndCalculators">
+<meta property="og:description" content="Calculate PayPal fees on any payment, see what you receive, and compare the cost against Stripe for your monthly order volume. Free and private.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/paypal-fee-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free PayPal Fee Calculator &amp; Stripe Comparison | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate PayPal fees on any payment, see what you receive, and compare the cost against Stripe for your monthly order volume. Free and private.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://toolandcalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "PayPal Fee Calculator",
+      "item": "https://toolandcalculators.com/tools/paypal-fee-calculator"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does PayPal charge to receive money?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your country and the payment type. Most business payments use a percentage plus a fixed fee. Enter the rates from your own fee schedule for an accurate result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are small payments so expensive on PayPal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The fixed fee is charged on every transaction, so it takes a larger share of a small payment. On a $10 sale it can be several times the percentage on a $500 sale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator save my numbers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is calculated in your browser and nothing is stored or sent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PayPal more expensive than Stripe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At the example rates in this tool, yes, by a small amount per sale. Your own rates may differ, so enter them in the comparison box to see your real gap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I work out the price so I receive exactly $100?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add the fixed fee to the amount you want and divide by one minus the fee rate. At 3.49% + $0.49 that is about $104.12."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pass PayPal fees on to my customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rules on surcharging differ by provider, country and region. Check the PayPal user agreement and local law before adding a fee line."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--teal:#14B8A6;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;width:100%;margin-top:8px}
+.calc-btn:hover{background:var(--emerald-dark)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.unique-section{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:25px;margin-top:25px}
+.unique-section h3{color:var(--emerald);font-size:16px;margin-bottom:8px}
+.unique-section p{font-size:13px;color:#CBD5E1;margin-bottom:15px}
+.unique-result{background:#1E293B;border:1px solid #334155;padding:15px;border-radius:8px;font-size:13px;color:#E2E8F0;line-height:1.6}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div class="tool-layout">
+<div class="tool-container">
+<h1>PayPal Fee Calculator &amp; Stripe Comparison</h1>
+<p class="subtitle">Find out what PayPal keeps from each sale and whether another processor would cost you less over a month.</p>
+<div class="calc-box">
+<h3>Payment Details</h3>
+<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount ($):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">PayPal Fee (%):</label><input type="number" class="calc-in" id="pct" value="3.49" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Transaction ($):</label><input type="number" class="calc-in" id="fixed" value="0.49" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Extra Cross-Border Fee (%):</label><input type="number" class="calc-in" id="intl" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div>
+<button type="button" class="calc-btn" onclick="run()">Calculate PayPal Fee</button>
+<div class="result-display" id="mainResult">Calculating...</div>
+</div>
+<div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers. Rates change, so confirm current fees with the provider.</div>
+<div class="unique-section">
+<h3>💡 Unique Feature: PayPal vs Stripe Monthly Cost</h3>
+<p>Enter the Stripe rates you would pay and your monthly order count. The tool compares both processors on the same sale and shows the difference per month.</p>
+<div class="form-row" style="margin-top:10px;"><label for="sp" style="color:#CBD5E1;">Stripe Card Fee (%):</label><input type="number" class="calc-in" id="sp" value="2.9" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="sf" style="color:#CBD5E1;">Stripe Fixed Fee ($):</label><input type="number" class="calc-in" id="sf" value="0.3" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="orders" style="color:#CBD5E1;">Orders per Month:</label><input type="number" class="calc-in" id="orders" value="50" min="0" step="1" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div>
+<div class="unique-result" id="uniqueResult">Loading...</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>What PayPal Takes From Every Sale</h2><p>PayPal charges a percentage of each payment plus a fixed fee, and the fixed part matters a lot on small orders. Cross-border payments and currency conversion add more, which is why a sale from another country can cost noticeably more than a local one.</p><p>Enter your own rates because they differ by country, account type and payment method. The defaults are a common US standard checkout rate, so confirm yours in your PayPal fee schedule.</p><h2>Is PayPal Worth It Compared With Stripe?</h2><p>Many shops offer both because some customers trust PayPal and prefer to pay with it. That convenience has a price, and the comparison box shows exactly how much extra you pay per month if most customers choose PayPal.</p><p>If the gap is large, you can nudge customers toward the cheaper option by making it the default at checkout.</p>
+<h2>A Worked Example: PayPal vs Stripe on $100</h2><p>On a $100 sale at 3.49% + $0.49, PayPal keeps $3.98. Stripe at 2.9% + $0.30 keeps $3.20. The gap is only $0.78 per sale, but with 50 orders a month it adds up to $39 a month, or $468 a year.</p><p>Now add a 1.5% cross-border fee. The PayPal fee on the same $100 becomes $5.48. If a third of your buyers are international, the real cost is higher than the headline rate suggests.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Looking only at the percentage.</strong> The fixed fee changes the cost a lot on small orders.</li><li><strong>Ignoring currency conversion.</strong> Receiving money in another currency can carry an extra charge.</li><li><strong>Never comparing providers.</strong> A small gap per sale becomes a big number over a year.</li><li><strong>Forgetting disputes.</strong> Held funds and disputes can cost time and money beyond the fee.</li></ul><h2>The Formulas Behind the Numbers</h2>
+<div class="formula-box"><strong>PayPal Fee Formulas:</strong>1. Fee = Amount × (PayPal % + Cross-Border % + Conversion %) + Fixed Fee
+2. You Receive = Amount − Fee
+3. Monthly Difference = (PayPal Fee − Stripe Fee) × Orders per Month</div>
+<h2>Example Fees at Common Payment Sizes (3.49% + $0.49)</h2>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>PayPal Fee</th><th>You Receive</th><th>Effective Rate</th></tr></thead><tbody><tr><td>$10.00</td><td>$0.84</td><td>$9.16</td><td>8.39%</td></tr><tr><td>$25.00</td><td>$1.36</td><td>$23.64</td><td>5.45%</td></tr><tr><td>$50.00</td><td>$2.24</td><td>$47.76</td><td>4.47%</td></tr><tr><td>$100.00</td><td>$3.98</td><td>$96.02</td><td>3.98%</td></tr><tr><td>$500.00</td><td>$17.94</td><td>$482.06</td><td>3.59%</td></tr></tbody></table></div>
+<h2>How to Use This Calculator</h2>
+<ul><li><strong>Enter the sale amount</strong> and your PayPal rates.</li><li><strong>Add cross-border or conversion fees</strong> if the buyer is abroad.</li><li><strong>Fill in the Stripe rates</strong> you could use instead.</li><li><strong>Enter your monthly orders</strong> to see the yearly cost of the gap.</li></ul>
+<h2>Frequently Asked Questions</h2>
+<h3>1. How much does PayPal charge to receive money?</h3><p>It depends on your country and the payment type. Most business payments use a percentage plus a fixed fee. Enter the rates from your own fee schedule for an accurate result.</p><h3>2. Why are small payments so expensive on PayPal?</h3><p>The fixed fee is charged on every transaction, so it takes a larger share of a small payment. On a $10 sale it can be several times the percentage on a $500 sale.</p><h3>3. Does this calculator save my numbers?</h3><p>No. Everything is calculated in your browser and nothing is stored or sent.</p>
+<h3>4. Is PayPal more expensive than Stripe?</h3><p>At the example rates in this tool, yes, by a small amount per sale. Your own rates may differ, so enter them in the comparison box to see your real gap.</p><h3>5. How do I work out the price so I receive exactly $100?</h3><p>Add the fixed fee to the amount you want and divide by one minus the fee rate. At 3.49% + $0.49 that is about $104.12.</p><h3>6. Can I pass PayPal fees on to my customers?</h3><p>Rules on surcharging differ by provider, country and region. Check the PayPal user agreement and local law before adding a fee line.</p><p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="stripe-fee-calculator.html" style="color:var(--emerald);">Stripe Fee Calculator</a>, <a href="etsy-fee-calculator.html" style="color:var(--emerald);">Etsy Fee Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>, <a href="paypal-fee-calculator-uk.html" style="color:var(--emerald);">PayPal Fee Calculator UK</a></p>
+<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
+</div>
+</main>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+<script>
+const $=i=>document.getElementById(i);const m=x=>'$'+(isFinite(x)?x:0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const p=x=>(isFinite(x)?x:0).toFixed(2)+'%';
+function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
+const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
+const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
+document.addEventListener('DOMContentLoaded',()=>{run();});
+function calc(v){const ex=v.intl+v.fx;const f1=v.amount*(v.pct+ex)/100+v.fixed;const f2=v.amount*(v.sp+ex)/100+v.sf;
+const a=`<strong>PayPal Fee:</strong> ${m(f1)}<br><strong>You Receive:</strong> ${m(v.amount-f1)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?f1/v.amount*100:0)}`;
+const d=f1-f2;const w=d>0?'Stripe':d<0?'PayPal':'Both';
+const b=`✨ On a ${m(v.amount)} sale, <strong>${w==='Both'?'both cost the same':w+' is cheaper by '+m(Math.abs(d))}</strong>. Stripe fee: ${m(f2)}. Over ${v.orders} orders a month that is <strong>${m(Math.abs(d)*v.orders)}</strong> ${d>0?'saved by using Stripe':d<0?'saved by using PayPal':''}.`;return[a,b]}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

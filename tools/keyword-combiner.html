@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Advanced Keyword Combiner &amp; PPC Intent Auditor | ToolAndCalculators</title>
+<meta name="description" content="Merge keyword lists across columns to generate targeted SEO and PPC variations instantly with live search intent classification, match-type formatting, and CSV export.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/keyword-combiner">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/keyword-combiner">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Advanced Keyword Combiner &amp; PPC Intent Auditor | ToolAndCalculators">
+<meta name="twitter:description" content="Merge keyword lists across columns to generate targeted SEO and PPC variations instantly with live search intent classification, match-type formatting, and CSV export.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Advanced Keyword Combiner & PPC Intent Auditor | ToolAndCalculators">
+<meta property="og:description" content="Generate high-intent PPC keyword permutations and audit search intent client-side.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "SEO Utilities",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Keyword Combiner",
+    "item": "https://toolandcalculators.com/tools/keyword-combiner"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Keyword Combiner & Permutation Tool",
+  "url": "https://toolandcalculators.com/tools/keyword-combiner",
+  "applicationCategory": "SEOApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-group{margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group textarea{width:100%;height:85px;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:#fff;outline:none;resize:vertical}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
+.checkbox-row{display:flex;gap:15px;flex-wrap:wrap;margin:15px 0;font-size:13px;color:var(--navy);font-weight:600}
+.checkbox-row label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.output-card{background:var(--navy);border-radius:10px;padding:15px;margin-top:20px;border:1px solid #334155}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.output-header label{font-size:11px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.output-display{font-family:monospace;font-size:13px;color:#fff;background:#1E293B;padding:12px;border-radius:8px;border:1px solid #334155;word-break:break-all;min-height:100px;max-height:180px;overflow-y:auto;white-space:pre-wrap}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:12px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">SEO Tools</a> &gt; Keyword Combiner
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Keyword Combiner &amp; Intent Auditor</h1>
+<p class="subtitle">Merge keyword lists across columns to generate targeted SEO/PPC variations in seconds with live intent classification and CSV export.</p>
+<div class="calc-box">
+<div class="grid-3">
+<div class="form-group">
+<label for="list1">List 1 (Modifiers)</label>
+<textarea id="list1" placeholder="cheap&#10;best&#10;buy" oninput="generateKeywords()">cheap
+best
+buy</textarea>
+</div>
+<div class="form-group">
+<label for="list2">List 2 (Core Terms)</label>
+<textarea id="list2" placeholder="shoes&#10;boots&#10;sneakers" oninput="generateKeywords()">shoes
+boots
+sneakers</textarea>
+</div>
+<div class="form-group">
+<label for="list3">List 3 (Locations / Extras)</label>
+<textarea id="list3" placeholder="online&#10;near me" oninput="generateKeywords()">online
+near me</textarea>
+</div>
+</div>
+
+<div class="checkbox-row">
+<label><input type="checkbox" id="chkBroad" checked onchange="generateKeywords()"> Broad Match</label>
+<label><input type="checkbox" id="chkPhrase" onchange="generateKeywords()"> Phrase Match (" ")</label>
+<label><input type="checkbox" id="chkExact" onchange="generateKeywords()"> Exact Match ([ ])</label>
+<label><input type="checkbox" id="chkModified" onchange="generateKeywords()"> Modified Broad (+)</label>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="generateKeywords()">Generate Permutations</button>
+<button class="calc-btn btn-secondary" onclick="copyKeywords()">Copy Keywords</button>
+<button class="calc-btn btn-secondary" onclick="downloadCsv()">Download CSV</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Generated Keyword Permutations</label></div>
+<div class="output-display" id="keywordOutput">Ready...</div>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>Live Search Intent &amp; Cannibalization Checker</h3>
+<p>These results update as you type:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Primary Search Intent</span>
+<strong id="uniqueIntent">Transactional (High)</strong>
+</div>
+<div class="unique-stat-card">
+<span>Cannibalization Risk</span>
+<strong id="uniqueRisk">Low (Clean Matrix)</strong>
+</div>
+<div class="unique-stat-card">
+<span>Total Variations Compiled</span>
+<strong id="uniqueCount">0 Keywords</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+SEO Studio Active: Columns merged successfully with active match-type formatting.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general guidance. It does not guarantee any search ranking or result.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Combining Keywords for SEO and PPC</h2>
+<p>To run SEO or pay-per-click (PPC) campaigns, you often need hundreds of long-tail keyword variations. Thinking up every mix of product words, main terms and locations by hand takes a long time and it is easy to miss some. I built this Keyword Combiner to do it for you. Enter several word lists and it joins every combination in seconds.</p>
+<p>Long-tail keywords usually have lower search volume on their own, but together they can bring in a lot of visitors who know what they want. A simple way to build them is to use three lists: modifiers (such as "best" or "affordable"), core products (such as "running shoes") and extras (such as "online" or "price"). The result is a keyword list you can use for landing pages and Google Ads.</p>
+
+<h2>Search Intent and Match Types in PPC</h2>
+<p>When you understand what searchers want, you can aim your ad budget at people who are ready to buy rather than just browse. Using exact and phrase match also helps you avoid wasting money.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Match Type / Format</th>
+<th>Syntax Example</th>
+<th>Primary PPC Advertising Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Broad Match</td><td>running shoes online</td><td>Maximum reach and discovery of new search queries.</td></tr>
+<tr><td>Phrase Match</td><td>"running shoes online"</td><td>Targeting precise search intent while maintaining word order.</td></tr>
+<tr><td>Exact Match</td><td>[running shoes online]</td><td>Highest conversion precision for high-intent traffic.</td></tr>
+<tr><td>Modified Broad</td><td>+running +shoes +online</td><td>Capturing broad variations while making sure important terms are present.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Search Intent Reference Table</h2>
+<p>This table shows the main types of search intent:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Intent Category</th>
+<th>Common Modifiers</th>
+<th>Audience Funnel Stage</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Transactional</td><td>buy, cheap, price, order</td><td>Bottom of Funnel (Ready to purchase)</td></tr>
+<tr><td>Commercial</td><td>best, top, review, vs</td><td>Middle of Funnel (Comparison &amp; research)</td></tr>
+<tr><td>Informational</td><td>how to, what is, guide</td><td>Top of Funnel (Initial discovery)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Keyword Combiner</h2>
+<p>Here is how it works:</p>
+<p><strong>Step 1:</strong> Enter your word lists in column 1 (modifiers), column 2 (core terms) and column 3 (extras or locations).</p>
+<p><strong>Step 2:</strong> Choose your match types (Broad, Phrase, Exact or Modified Broad).</p>
+<p><strong>Step 3:</strong> Check the search intent and keyword count in the results box, then copy your list or download the CSV file.</p>
+
+<h2>Common Mistakes with Keyword Permutation</h2>
+<p>A common mistake is using broad match keywords without negative keywords. This can show your ads to the wrong people and use up your budget.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. Are my keyword lists sent to an external server?</h3>
+<p>No. Everything runs in your browser and nothing is sent anywhere.</p>
+<h3>2. How does the live search intent auditor work?</h3>
+<p>The tool looks for words that show buying intent, such as "buy" or "price", to sort keywords by stage.</p>
+<h3>3. Can I export keywords for Google Ads Editor?</h3>
+<p>Yes. You can copy the list or download a clean CSV file that is ready to import.</p>
+<h3>4. What is keyword cannibalization risk?</h3>
+<p>It happens when similar broad match keywords compete against each other in the same ad group.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes. It is completely free, and you do not need to sign up or create an account.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="canonical-url-generator.html" style="color:var(--emerald);">Canonical URL Generator</a>, <a href="robots-txt-generator.html" style="color:var(--emerald);">Robots.txt Generator</a>, <a href="xml-sitemap-generator.html" style="color:var(--emerald);">XML Sitemap Generator</a>, <a href="keyword-density-checker.html" style="color:var(--emerald);">Keyword Density Checker</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+let lastGeneratedKeywords = [];
+
+window.addEventListener('DOMContentLoaded', () => {
+  generateKeywords();
+});
+
+function parseLines(text) {
+  return text.split('\n').map(l => l.trim()).filter(l => l.length > 0);
+}
+
+function generateKeywords() {
+  const l1 = parseLines(document.getElementById('list1').value);
+  const l2 = parseLines(document.getElementById('list2').value);
+  const l3 = parseLines(document.getElementById('list3').value);
+
+  const useBroad = document.getElementById('chkBroad').checked;
+  const usePhrase = document.getElementById('chkPhrase').checked;
+  const useExact = document.getElementById('chkExact').checked;
+  const useModified = document.getElementById('chkModified').checked;
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  let rawCombinations = [];
+
+  // Cartesian product calculation
+  if (l1.length > 0 && l2.length > 0 && l3.length > 0) {
+    for (let a of l1) {
+      for (let b of l2) {
+        for (let c of l3) {
+          rawCombinations.push(`${a} ${b} ${c}`);
+        }
+      }
+    }
+  } else if (l1.length > 0 && l2.length > 0) {
+    for (let a of l1) {
+      for (let b of l2) {
+        rawCombinations.push(`${a} ${b}`);
+      }
+    }
+  } else if (l2.length > 0 && l3.length > 0) {
+    for (let b of l2) {
+      for (let c of l3) {
+        rawCombinations.push(`${b} ${c}`);
+      }
+    }
+  } else if (l1.length > 0) {
+    rawCombinations = [...l1];
+  } else if (l2.length > 0) {
+    rawCombinations = [...l2];
+  }
+
+  // Apply match types
+  let finalKeywords = [];
+  let uniqueSet = new Set();
+
+  rawCombinations.forEach(kw => {
+    if (useBroad && !uniqueSet.has(kw)) { uniqueSet.add(kw); finalKeywords.push(kw); }
+    if (usePhrase) { const p = `"${kw}"`; if (!uniqueSet.has(p)) { uniqueSet.add(p); finalKeywords.push(p); } }
+    if (useExact) { const e = `[${kw}]`; if (!uniqueSet.has(e)) { uniqueSet.add(e); finalKeywords.push(e); } }
+    if (useModified) { const m = kw.split(' ').map(w => '+' + w).join(' '); if (!uniqueSet.has(m)) { uniqueSet.add(m); finalKeywords.push(m); } }
+  });
+
+  lastGeneratedKeywords = finalKeywords;
+  document.getElementById('keywordOutput').textContent = finalKeywords.length > 0 ? finalKeywords.join('\n') : "No keyword combinations generated. Please populate lists.";
+
+  // Unique Auditor Metrics
+  const totalCount = finalKeywords.length;
+  document.getElementById('uniqueCount').textContent = totalCount + (totalCount === 1 ? " Keyword" : " Keywords");
+
+  // Intent classification check
+  const combinedText = (l1.join(' ') + ' ' + l2.join(' ') + ' ' + l3.join(' ')).toLowerCase();
+  let intent = "Informational (General)";
+  if (/buy|cheap|price|order|sale|discount|shop/.test(combinedText)) {
+    intent = "Transactional (High Intent)";
+  } else if (/best|top|review|vs|compare/.test(combinedText)) {
+    intent = "Commercial (Research)";
+  }
+  document.getElementById('uniqueIntent').textContent = intent;
+
+  const risk = totalCount > 500 ? "⚠️ High Overlap Risk" : "Low (Clean Matrix)";
+  document.getElementById('uniqueRisk').textContent = risk;
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>SEO Studio Active:</strong> Successfully compiled ${totalCount} target variations with live intent auditing.`;
+  }
+}
+
+function copyKeywords() {
+  const text = lastGeneratedKeywords.join('\n');
+  const alertBox = document.getElementById('syntaxAlertBox');
+  navigator.clipboard.writeText(text).then(() => {
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> All generated permutations successfully copied.`;
+    }
+  });
+}
+
+function downloadCsv() {
+  if (lastGeneratedKeywords.length === 0) return;
+  let csvContent = "data:text/csv;charset=utf-8,Keyword Variation\n" + lastGeneratedKeywords.map(e => `"${e}"`).join("\n");
+  const encodedUri = encodeURI(csvContent);
+  const link = document.createElement("a");
+  link.setAttribute("href", encodedUri);
+  link.setAttribute("download", "toolandcalculators-keywords.csv");
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>CSV Exported:</strong> Keyword matrix downloaded successfully for PPC/SEO import.`;
+  }
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

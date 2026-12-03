@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Compound Interest Calculator &amp; Wealth Growth Simulator</title>
+<meta name="description" content="Calculate compound interest, investment growth, periodic contributions, and inflation-adjusted purchasing power instantly with our secure, client-side calculator.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/compound-interest-calculator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online Compound Interest Calculator &amp; Wealth Growth Simulator">
+<meta property="og:description" content="Calculate compound interest, investment growth, periodic contributions, and inflation-adjusted purchasing power instantly with our secure, client-side calculator.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/compound-interest-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Compound Interest Calculator &amp; Wealth Growth Simulator">
+<meta name="twitter:description" content="Calculate compound interest, investment growth, periodic contributions, and inflation-adjusted purchasing power instantly with our secure, client-side calculator.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Compound Interest Calculator",
+  "url": "https://toolandcalculators.com/tools/compound-interest-calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How does compound interest differ from simple interest?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Compound interest is worked out on your starting amount and on the interest already added. Simple interest is worked out only on the starting amount."
+    }
+  },{
+    "@type": "Question",
+    "name": "How do regular periodic contributions affect my final balance?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Regular deposits help a lot because each new deposit starts earning interest straight away."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my financial projections saved or tracked externally?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All calculations run strictly in your browser, so your data stays private."
+    }
+  }]
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;width:100%;margin-top:10px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-text{font-size:11px;color:var(--muted);margin-top:10px;font-style:italic;}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Calculators</a> &gt; Compound Interest Calculator
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Compound Interest Calculator &amp; Growth Simulator</h1>
+<p class="subtitle">Calculate future investment value, compound interest returns, and periodic contributions in seconds.</p>
+<div class="calc-box">
+<h3>Investment Parameters</h3>
+<div class="form-row">
+<label for="principalAmt">Initial Principal ($):</label>
+<input type="number" id="principalAmt" value="5000" min="0" step="any" oninput="calculateCompound()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="interestRate">Annual Interest Rate (%):</label>
+<input type="number" id="interestRate" value="8" min="0" step="any" oninput="calculateCompound()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="compoundFreq">Compound Frequency:</label>
+<select id="compoundFreq" onchange="calculateCompound()">
+<option value="1">Annually (1/yr)</option>
+<option value="2">Semi-Annually (2/yr)</option>
+<option value="4">Quarterly (4/yr)</option>
+<option value="12" selected>Monthly (12/yr)</option>
+<option value="365">Daily (365/yr)</option>
+</select>
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="timeYears">Investment Tenure (Years):</label>
+<input type="number" id="timeYears" value="10" min="1" max="100" step="1" oninput="calculateCompound()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="monthlyDep">Monthly Deposit / Contribution ($ optional):</label>
+<input type="number" id="monthlyDep" value="200" min="0" step="any" oninput="calculateCompound()">
+</div>
+<div class="result-display" id="compoundResultMain">
+<strong>Total Future Balance:</strong> Loading...<br>
+<strong>Total Interest Earned:</strong> Loading...
+</div>
+</div>
+<div class="unique-box">
+<h3>Inflation-Adjusted Purchasing Power Simulator</h3>
+<p>Inflation erodes the real value of future money over time. Enter your estimated annual inflation rate below to compute your inflation-adjusted real wealth growth.</p>
+<div class="form-row" style="margin-bottom:10px;">
+<label for="inflationRate" style="color:#CBD5E1;">Annual Inflation Rate (% optional):</label>
+<input type="number" id="inflationRate" value="3" min="0" step="any" oninput="calculateCompound()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="unique-result" id="inflationResult">
+Loading inflation impact...
+</div>
+</div>
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-text">
+Disclaimer: This calculator gives estimates only and is not financial, tax or legal advice. Please check with a professional before you make big decisions.
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>How Compound Interest Works</h2>
+<p>When I plan my savings or look at how an investment might grow, compound interest is the idea that matters most. With compound interest, your earnings start earning their own interest, so growth speeds up over time. That is why it is often called the eighth wonder of the world, a line people usually credit to Einstein.</p>
+<p>This Compound Interest Calculator makes the planning easy. Enter your starting amount, yearly return, how often interest is added, how many years you will save, and any regular deposits. It shows what your money could grow to.</p>
+<h2>The Inflation-Adjusted Calculator</h2>
+<p>Most basic calculators only show the future balance in plain numbers, without counting how much prices will rise. This one has an <strong>Inflation-Adjusted Purchasing Power Simulator</strong>.</p>
+<p>Enter the inflation rate you expect each year and the calculator adjusts your future balance. You see what that money would really be worth in today's dollars.</p>
+<h2>The Compound Interest Formulas</h2>
+<p>To work out compound interest, regular deposits and real value by hand, use these formulas:</p>
+<div class="formula-box">
+<strong>Core Compound Interest Formulas:</strong>
+1. Future Value of Principal:
+• A = P * (1 + r / n)^(n * t)
+2. Future Value of Periodic Contributions (Annuity):
+• FV_annuity = PMT * [((1 + r / n)^(n * t) - 1) / (r / n)]
+3. Total Future Balance:
+• Total Balance = A + FV_annuity
+4. Inflation-Adjusted Real Purchasing Power:
+• Real Value = Total Balance / (1 + Inflation Rate)^t
+</div>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Name</th>
+<th>Formula</th>
+<th>Variables</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compound Growth</td>
+<td>A = P * (1 + r/n)^(n*t)</td>
+<td>P = Principal, r = Rate, t = Years</td>
+<td>$5,000 at 8% for 10 yrs = $11,102.61</td>
+</tr>
+<tr>
+<td>Annuity Growth</td>
+<td>PMT * [((1 + r/n)^(n*t) - 1) / (r/n)]</td>
+<td>PMT = Periodic Deposit, n = Freq</td>
+<td>$200/mo at 8% for 10 yrs = $36,785.59</td>
+</tr>
+<tr>
+<td>Real Purchasing Power</td>
+<td>Real Value = Total / (1 + i)^t</td>
+<td>Total = Balance, i = Inflation Rate</td>
+<td>$47,888 / (1.03^10) = $35,595.20</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Investment Benchmark Reference Table</h2>
+<p>This table lists long-term average returns and risk levels for common types of investment. Past returns do not guarantee future results:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Asset Class / Instrument</th>
+<th>Historical Average Return</th>
+<th>Risk Profile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High-Yield Savings Accounts</td>
+<td>3% – 5%</td>
+<td>Low Risk / Fully Liquid</td>
+</tr>
+<tr>
+<td>Government Bonds (Treasuries)</td>
+<td>4% – 6%</td>
+<td>Low to Moderate Risk</td>
+</tr>
+<tr>
+<td>Broad Market Index Funds (S&amp;P 500)</td>
+<td>8% – 10% (Nominal)</td>
+<td>Moderate to High Risk</td>
+</tr>
+<tr>
+<td>Real Estate Investment Trusts (REITs)</td>
+<td>7% – 11%</td>
+<td>Moderate Risk</td>
+</tr>
+<tr>
+<td>Corporate Bond Portfolios</td>
+<td>5% – 7%</td>
+<td>Moderate Risk</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Who Is This Tool For?</h2>
+<p>Savers use it to plan for retirement, investors use it to estimate how a portfolio might grow, and planners use it to show clients why starting early pays off.</p>
+<h2>Mistakes to Watch Out For</h2>
+<p>A common mistake is ignoring inflation when planning for the long term. Another is underestimating how much the compounding schedule (monthly or yearly) changes the result over many years.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>1. How does compound interest differ from simple interest?</h3>
+<p>Compound interest is worked out on your starting amount and on the interest already added. Simple interest is worked out only on the starting amount.</p>
+<h3>2. How do regular periodic contributions affect my final balance?</h3>
+<p>Regular deposits help a lot because each new deposit starts earning interest straight away.</p>
+<h3>3. Are my financial projections saved or tracked externally?</h3>
+<p>No. All calculations run strictly in your browser, so your data stays private.</p>
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="mortgage-calculator.html" style="color:var(--emerald);">Mortgage Calculator</a>
+, <a href="freelance-hourly-rate-calculator.html" style="color:var(--emerald);">Freelance Hourly Rate Calculator</a>, <a href="credit-card-payoff-calculator.html" style="color:var(--emerald);">Credit Card Payoff Calculator</a></p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  calculateCompound();
+});
+function calculateCompound() {
+  const P = parseFloat(document.getElementById('principalAmt').value) || 0;
+  const annualRate = parseFloat(document.getElementById('interestRate').value) || 0;
+  const n = parseInt(document.getElementById('compoundFreq').value) || 12;
+  const t = parseFloat(document.getElementById('timeYears').value) || 0;
+  const PMT = parseFloat(document.getElementById('monthlyDep').value) || 0;
+  const inflationRate = parseFloat(document.getElementById('inflationRate').value) || 0;
+  
+  if (P < 0 || annualRate < 0 || t < 0 || PMT < 0) {
+    document.getElementById('compoundResultMain').innerHTML = '<span style="color:#F87171;">Please enter valid positive numbers for your investment parameters.</span>';
+    document.getElementById('inflationResult').textContent = 'Enter valid parameters for inflation analysis.';
+    return;
+  }
+  
+  const r = annualRate / 100;
+  // Future Value of Principal: A = P * (1 + r/n)^(n*t)
+  const A = P * Math.pow((1 + (r / n)), (n * t));
+  
+  // Future Value of Periodic Contributions (Monthly assumed as PMT frequency matching deposit input):
+  // FV_annuity = PMT * [((1 + r/n)^(n*t) - 1) / (r/n)] assuming monthly deposits (12 times a year)
+  let FV_annuity = 0;
+  if (PMT > 0) {
+    const pmtsPerYear = 12; 
+    const periodicRate = r / pmtsPerYear;
+    const totalPeriods = pmtsPerYear * t;
+    FV_annuity = PMT * ((Math.pow((1 + periodicRate), totalPeriods) - 1) / periodicRate);
+  }
+  
+  const totalBalance = A + FV_annuity;
+  const totalDeposits = P + (PMT * 12 * t);
+  const totalInterest = totalBalance - totalDeposits;
+  
+  document.getElementById('compoundResultMain').innerHTML = `<strong>Total Future Balance:</strong> $${totalBalance.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}<br><strong>Total Interest Earned:</strong> $${totalInterest.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}`;
+  
+  if (inflationRate > 0 && t > 0) {
+    const i = inflationRate / 100;
+    const realPurchasingPower = totalBalance / Math.pow((1 + i), t);
+    document.getElementById('inflationResult').innerHTML = `✨ <strong>Inflation Impact:</strong> At <strong>${inflationRate}%</strong> annual inflation over <strong>${t} years</strong>, your real purchasing power adjusted for today's dollars is <strong>$${realPurchasingPower.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}</strong>.`;
+  } else {
+    document.getElementById('inflationResult').textContent = 'Enter an inflation rate above to simulate real purchasing power adjustments.';
+  }
+}</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

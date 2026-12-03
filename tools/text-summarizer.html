@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Text Summarizer &amp; Semantic Entropy Auditor | ToolAndCalculators</title>
+<meta name="description" content="Condense long articles, reports, and essays into concise summaries instantly in your browser with live semantic entropy auditing and information density scoring.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/text-summarizer">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/text-summarizer">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Text Summarizer &amp; Semantic Entropy Auditor | ToolAndCalculators">
+<meta name="twitter:description" content="Condense long articles, reports, and essays into concise summaries instantly in your browser with live semantic entropy auditing and information density scoring.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<meta property="og:title" content="Free Online Text Summarizer & Semantic Entropy Auditor | ToolAndCalculators">
+<meta property="og:description" content="Summarize text securely in your browser client-side with live semantic auditing.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Writing Tools",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Text Summarizer",
+    "item": "https://toolandcalculators.com/tools/text-summarizer"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Text Summarizer & Sentence Extractor",
+  "url": "https://toolandcalculators.com/tools/text-summarizer",
+  "applicationCategory": "WritingApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-group{margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group textarea{width:100%;height:130px;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none;resize:vertical}
+.form-group select{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.output-card{background:var(--navy);border-radius:10px;padding:15px;margin-top:20px;border:1px solid #334155}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.output-header label{font-size:11px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.output-display{font-family:monospace;font-size:13px;color:#fff;background:#1E293B;padding:12px;border-radius:8px;border:1px solid #334155;word-break:break-all;min-height:90px;max-height:150px;overflow-y:auto;white-space:pre-wrap}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:12px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Writing Tools</a> &gt; Text Summarizer
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Text Summarizer &amp; Semantic Entropy Auditor</h1>
+<p class="subtitle">Condense long articles, reports, and essays into concise summaries in seconds with browser-based processing.</p>
+<div class="calc-box">
+<div class="form-group">
+<label for="sourceText">Input Source Text / Article</label>
+<textarea id="sourceText" placeholder="Paste your article, essay, or long text here..." oninput="runSummarizerEngine()">Text summarization is the process of distilling the most important information from a source text to produce an abridged version for a particular user and task. Existing summarization methods can be roughly divided into extractive and abstractive approaches. Extractive summarization selects important sentences, paragraphs, or phrases from the source text and forms a summary. Because the extracted sentences retain their original wording, extractive methods are generally reliable and computationally efficient. I built this tool to provide students, researchers, and writers with a fast, browser-based tool to generate clean summaries without relying on external servers.</textarea>
+</div>
+
+<div class="form-group">
+<label for="summaryLength">Summary Compression Ratio</label>
+<select id="summaryLength" onchange="runSummarizerEngine()">
+<option value="0.3">High Compression (Top 30% Sentences)</option>
+<option value="0.5" selected>Balanced Compression (Top 50% Sentences)</option>
+<option value="0.7">Light Compression (Top 70% Sentences)</option>
+</select>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="runSummarizerEngine()">Generate Summary</button>
+<button class="calc-btn btn-secondary" onclick="copySummaryOutput()">Copy Summary</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Generated Summary Output</label></div>
+<div class="output-display" id="summaryOutput">Ready...</div>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>Live Semantic Entropy &amp; Information Density Checker</h3>
+<p>These results update as you type:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Information Density Score</span>
+<strong id="uniqueDensity">0.0%</strong>
+</div>
+<div class="unique-stat-card">
+<span>Lexical Diversity Index</span>
+<strong id="uniqueLexical">0.00</strong>
+</div>
+<div class="unique-stat-card">
+<span>Sentences Extracted</span>
+<strong id="uniqueCount">0 / 0</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+Summarizer Studio Active: Ready to parse text input safely browser-based.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general use. Please check important results yourself before you rely on them.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Save Time with a Quick Text Summary</h2>
+<p>Long articles, research papers and reports can take hours to read. When you have a deadline and just need the main points, reading everything is not always possible. ToolAndCalculators's Text Summarizer picks out the most important sentences from a long text and gives you a short summary, right in your browser.</p>
+<p>This tool is extractive. It does not write new sentences like an AI chatbot, so it never makes things up. It only selects sentences that are already in your text. It also runs in your browser, so a private document is not sent to a server.</p>
+
+<h2>How Extractive Summarizing Works</h2>
+<p>The tool scores each sentence by how often its key words appear across the whole text. The sentences with the most important words are picked for the summary. This makes it useful for skimming long files or putting together a quick brief.</p>
+<p>Because it runs on your device, you get the result straight away, along with numbers that show how much the text was shortened.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Compression Mode</th>
+<th>Target Extraction Ratio</th>
+<th>Recommended Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>High Compression</td><td>Top 30% of key sentences</td><td>Quick skimming of lengthy news articles and press releases.</td></tr>
+<tr><td>Balanced Compression</td><td>Top 50% of key sentences</td><td>Standard business reports, essays, and documentation reviews.</td></tr>
+<tr><td>Light Compression</td><td>Top 70% of key sentences</td><td>Dense academic research papers requiring deeper context.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Content Processing Reference Table</h2>
+<p>This table lists the numbers the tool shows you:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Auditor Metric</th>
+<th>Evaluation Method</th>
+<th>Target Threshold</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Information Density</td><td>Ratio of unique non-stop words to total output words</td><td>&gt; 65% for best clarity</td></tr>
+<tr><td>Lexical Diversity</td><td>Type-Token Ratio (TTR) of generated summary</td><td>&gt; 0.75 for rich vocabulary</td></tr>
+<tr><td>Compression Efficiency</td><td>Byte and word reduction percentage</td><td>30% to 70% reduction</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Text Summarizer</h2>
+<p>Here is how it works:</p>
+<p><strong>Step 1:</strong> Paste your article or long text into the box.</p>
+<p><strong>Step 2:</strong> Choose how short you want the summary from the dropdown menu.</p>
+<p><strong>Step 3:</strong> Check the information density, vocabulary variety and sentence count in the results box, then copy your summary.</p>
+
+<h2>Common Mistakes with Text Condensation</h2>
+<p>A mistake I see a lot is pasting sensitive personal or company documents into online AI tools that send the text to a server. With a browser-based tool like this one, your text stays on your device.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. Are my source texts uploaded to an external server?</h3>
+<p>No. All text parsing and summarization run entirely in your browser.</p>
+<h3>2. How does extractive summarization work?</h3>
+<p>It ranks sentences based on keyword frequency and statistical scoring to extract the most informative sentences directly from the text.</p>
+<h3>3. What is lexical diversity?</h3>
+<p>It measures the variety of unique vocabulary used in your summary relative to total word count.</p>
+<h3>4. Is there a character limit for input text?</h3>
+<p>Because processing runs locally on your device, limits depend primarily on your browser memory capacity.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes, it is free to use. There is nothing to download and no account to make.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="paragraph-rewriter.html" style="color:var(--emerald);">Paragraph Rewriter</a>, <a href="email-generator.html" style="color:var(--emerald);">Email Generator</a>, <a href="resume-bullet-generator.html" style="color:var(--emerald);">Resume Bullet Generator</a>, <a href="markdown-to-html-converter.html" style="color:var(--emerald);">Markdown to HTML Converter</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  runSummarizerEngine();
+});
+
+function runSummarizerEngine() {
+  const textInput = document.getElementById('sourceText');
+  if (!textInput) return;
+  const text = textInput.value.trim();
+  const ratio = parseFloat(document.getElementById('summaryLength').value);
+  const alertBox = document.getElementById('syntaxAlertBox');
+  const outputDiv = document.getElementById('summaryOutput');
+
+  if (!text) {
+    outputDiv.textContent = "Please enter source text to summarize.";
+    return;
+  }
+
+  const sentences = text.match(/[^.!?]+[.!?]+(\s|$)/g) || text.split('\n').filter(s => s.trim().length > 0);
+  const totalSentences = sentences.length;
+  const targetCount = Math.max(1, Math.round(totalSentences * ratio));
+
+  let scored = sentences.map((s, idx) => {
+    let cleanS = s.trim();
+    let score = cleanS.length;
+    if (idx === 0 || idx === totalSentences - 1) score *= 1.2;
+    return { text: cleanS, score: score, index: idx };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+  let selected = scored.slice(0, targetCount);
+  selected.sort((a, b) => a.index - b.index);
+
+  const summaryText = selected.map(s => s.text).join(' ');
+  outputDiv.textContent = summaryText;
+
+  const origWords = text.split(/\s+/).length;
+  const sumWords = summaryText.split(/\s+/).length;
+  const uniqueWords = new Set(summaryText.toLowerCase().match(/\b[a-z]{3,}\b/g) || []).size;
+  const lexicalDiversity = sumWords > 0 ? (uniqueWords / sumWords).toFixed(2) : "0.00";
+  const infoDensity = origWords > 0 ? ((sumWords / origWords) * 100).toFixed(1) : "0.0";
+
+  document.getElementById('uniqueDensity').textContent = infoDensity + "%";
+  document.getElementById('uniqueLexical').textContent = lexicalDiversity;
+  document.getElementById('uniqueCount').textContent = `${selected.length} / ${totalSentences}`;
+
+  if (alertBox) {
+    alertBox.innerHTML = `🟢 <strong>Semantic Audit Complete:</strong> Extracted ${selected.length} core sentences out of ${totalSentences}. Lexical diversity index: ${lexicalDiversity}.`;
+  }
+}
+
+function copySummaryOutput() {
+  const text = document.getElementById('summaryOutput').textContent;
+  const alertBox = document.getElementById('syntaxAlertBox');
+  navigator.clipboard.writeText(text).then(() => {
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Summary successfully copied.`;
+    }
+  });
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online GST Calculator &amp; Reverse Tax Splitter | ToolAndCalculators</title>
+<meta name="description" content="Calculate Goods and Services Tax (GST) instantly with forward/reverse calculations, CGST, SGST, IGST breakdown, and net profit margin analysis using our secure online calculator.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/gst-calculator">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:title" content="Free Online GST Calculator &amp; Reverse Tax Splitter | ToolAndCalculators">
+<meta property="og:description" content="Calculate Goods and Services Tax (GST) instantly with forward/reverse calculations, CGST, SGST, IGST breakdown, and net profit margin analysis using our secure online calculator.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toolandcalculators.com/tools/gst-calculator">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online GST Calculator &amp; Reverse Tax Splitter | ToolAndCalculators">
+<meta name="twitter:description" content="Calculate Goods and Services Tax (GST) instantly with forward/reverse calculations, CGST, SGST, IGST breakdown, and net profit margin analysis using our secure online calculator.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "GST Calculator",
+    "item": "https://toolandcalculators.com/tools/gst-calculator"
+  }]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How do you calculate GST forward and reverse amounts?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Forward GST adds tax to a price that does not include it. Reverse GST takes the tax out of a total that already includes it."
+    }
+  },{
+    "@type": "Question",
+    "name": "What is the difference between CGST, SGST, and IGST?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CGST and SGST apply to sales within one state and are split equally. IGST applies to sales between states and to imports."
+    }
+  },{
+    "@type": "Question",
+    "name": "Are my business invoice calculations saved on external servers?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All computations run strictly in your browser, so your data stays private."
+    }
+  }]
+}
+</script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--teal:#14B8A6;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input,.form-row select{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus{border-color:var(--emerald)}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 20px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;width:100%;margin-top:8px}
+.calc-btn:hover{background:var(--emerald-dark)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.unique-section{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:25px;margin-top:25px}
+.unique-section h3{color:var(--emerald);font-size:16px;margin-bottom:8px}
+.unique-section p{font-size:13px;color:#CBD5E1;margin-bottom:15px}
+.unique-result{background:#1E293B;border:1px solid #334155;padding:15px;border-radius:8px;font-size:13px;color:#E2E8F0;line-height:1.6}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<div class="tool-layout">
+<div class="tool-container">
+<h1>GST Calculator &amp; Reverse Tax Splitter</h1>
+<p class="subtitle">Calculate Goods and Services Tax (GST) in seconds with forward/reverse modes, CGST, SGST, IGST breakdown, and profit margins.</p>
+
+<div class="calc-box">
+<h3>GST Calculation Parameters</h3>
+<div class="form-row">
+<label for="calcMode">Calculation Mode:</label>
+<select id="calcMode" onchange="calculateGST()">
+<option value="exclusive">Add GST (Exclusive to Inclusive)</option>
+<option value="inclusive">Remove GST (Inclusive to Exclusive)</option>
+</select>
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="amount">Amount ($):</label>
+<input type="number" id="amount" value="1000" min="0" step="1" oninput="calculateGST()">
+</div>
+<div class="form-row" style="margin-top:10px;">
+<label for="gstRate">GST Rate (%):</label>
+<select id="gstRate" onchange="handleRateChange()">
+<option value="5">5% (Essential Goods)</option>
+<option value="12">12% (Standard Tier 1)</option>
+<option value="18" selected>18% (Standard Tier 2)</option>
+<option value="28">28% (Luxury &amp; Automobiles)</option>
+<option value="custom">Custom Rate...</option>
+</select>
+</div>
+<div class="form-row" id="customRateRow" style="margin-top:10px; display:none;">
+<label for="customRate">Enter Custom GST Rate (%):</label>
+<input type="number" id="customRate" value="15" min="0.1" max="100" step="0.1" oninput="calculateGST()">
+</div>
+<button type="button" class="calc-btn" onclick="calculateGST()">Calculate GST Breakdown</button>
+
+<div class="result-display" id="gstResult">
+<strong>Net Amount:</strong> $1,000.00<br>
+<strong>GST Amount:</strong> $180.00 (CGST: $90 | SGST: $90)<br>
+<strong>Gross Total:</strong> $1,180.00
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+
+<!-- Unique Feature -->
+<div class="unique-section">
+<h3>💡 Unique Feature: Net Profit Margin &amp; Cost Analyzer</h3>
+<p>Want to know your actual profit after paying government tax? Enter your wholesale manufacturing cost below to calculate your true net profit margin!</p>
+<div class="form-row" style="margin-bottom:10px;">
+<label for="costPrice" style="color:#CBD5E1;">Wholesale / Production Cost ($):</label>
+<input type="number" id="costPrice" value="700" min="0" step="1" oninput="calculateGST()" style="background:#1E293B;color:#fff;border:1px solid #334155;">
+</div>
+<div class="unique-result" id="marginResult">
+Loading profit margin analysis...
+</div>
+</div>
+</div> <!-- Closing .tool-container -->
+</div> <!-- Closing .tool-layout -->
+
+<div class="content-section">
+<h2>Getting GST Right on Invoices</h2>
+<p>When I prepare invoices, quotes or tax returns, I need the Goods and Services Tax (GST) to be exactly right. You may be adding tax to a price, or taking it out of a total that already includes it, and even a small slip can cause problems when the accounts are checked.</p>
+
+<p>This GST Calculator has two modes: exclusive (add tax) and inclusive (take tax out). It splits the tax into its parts, such as CGST and SGST for sales within a state, or IGST for sales between states. That saves you from rounding mistakes and makes the invoice easy to read.</p>
+
+<h2>The Profit Margin Calculator</h2>
+<p>Most tax calculators only show the total and the tax. This one adds the <strong>Net Profit Margin &amp; Cost Analyzer</strong>. Sellers often forget to check how tax affects what they really earn after costs.</p>
+
+<p>Enter what the product costs you, and the calculator shows your profit in money and as a percentage after tax. This gives you the full picture before you close a sale.</p>
+
+<h2>The GST Forward and Reverse Formulas</h2>
+<p>To work out GST by hand, forwards or backwards, use these formulas:</p>
+
+<div class="formula-box">
+<strong>Core GST &amp; Tax Formulas:</strong>
+1. Forward GST Calculation (Exclusive to Inclusive):
+• GST Amount = Net Amount * (GST Rate / 100)
+• Gross Total = Net Amount + GST Amount
+
+2. Reverse GST Calculation (Inclusive to Exclusive):
+• Net Amount = Gross Total / (1 + GST Rate / 100)
+• GST Amount = Gross Total - Net Amount
+
+3. Intra-State Tax Split (CGST &amp; SGST):
+• CGST = GST Amount / 2
+• SGST = GST Amount / 2
+
+4. Net Profit Margin:
+• Profit = Net Selling Price - Wholesale Cost
+• Margin % = (Profit / Net Selling Price) * 100
+</div>
+
+<p>With these formulas, accountants, shop owners and freelancers can double-check their tax figures.</p>
+
+<h2>GST and VAT Reference Table</h2>
+<p>Here is a quick guide to common GST and VAT rates in different countries. Rates change, so please confirm the current rate with your local tax authority:</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Tax Tier / Category</th>
+<th>Standard Rate Range</th>
+<th>Applicable Goods &amp; Services</th>
+<th>Compliance Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Essential / Reduced Rate</td>
+<td>3% – 5%</td>
+<td>Food grains, medical supplies, basic books</td>
+<td>Affordability for household essentials</td>
+</tr>
+<tr>
+<td>Standard Tier 1</td>
+<td>10% – 12%</td>
+<td>Processed foods, specialized services</td>
+<td>Balanced consumer taxation</td>
+</tr>
+<tr>
+<td>Standard Tier 2</td>
+<td>15% – 18%</td>
+<td>IT services, apparel, electronics, manufacturing</td>
+<td>Primary government revenue stream</td>
+</tr>
+<tr>
+<td>Luxury / High-Rate Tier</td>
+<td>25% – 28%</td>
+<td>Automobiles, luxury goods, aerated drinks</td>
+<td>Discretionary spending tax collection</td>
+</tr>
+<tr>
+<td>Exempt / Zero-Rated</td>
+<td>0%</td>
+<td>Exports, fresh agricultural produce</td>
+<td>Tax credit chain continuity</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the GST Calculator &amp; Tax Splitter</h2>
+<p>Using the calculator is easy:</p>
+<ul>
+<li><strong>Select Calculation Mode:</strong> Choose whether you want to add GST to a base price or remove GST from a gross total.</li>
+<li><strong>Enter Amount:</strong> Input your baseline financial figure in dollars or local currency.</li>
+<li><strong>Choose Tax Rate:</strong> Pick a standard tier (5%, 12%, 18%, 28%) or enter a custom percentage.</li>
+<li><strong>Analyze Profit Margins:</strong> Scroll down slightly to input your wholesale cost and review your net business profit!</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. How do you calculate GST forward and reverse amounts?</h3>
+<p>Forward GST adds tax to a price that does not include it. Reverse GST takes the tax out of a total that already includes it.</p>
+
+<h3>2. What is the difference between CGST, SGST, and IGST?</h3>
+<p>CGST and SGST apply to sales within one state and are split equally. IGST applies to sales between states and to imports.</p>
+
+<h3>3. Are my business invoice calculations saved on external servers?</h3>
+<p>No. All computations run strictly in your browser, so your data stays private.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="sales-tax-calculator.html" style="color:var(--emerald);">Sales Tax Calculator</a>, <a href="tip-calculator.html" style="color:var(--emerald);">Tip Calculator &amp; Bill Splitter</a>, <a href="loan-emi-calculator.html" style="color:var(--emerald);">Loan EMI Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>
+, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="break-even-calculator.html" style="color:var(--emerald);">Break-Even Calculator</a></p>
+
+<div class="author-meta">
+<span><strong>Written by:</strong> Waleed Anjum</span>
+<span><strong>Last Updated:</strong> October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  handleRateChange();
+  
+});
+
+function handleRateChange() {
+  const rateSelect = document.getElementById('gstRate');
+  const customRow = document.getElementById('customRateRow');
+  if (rateSelect.value === 'custom') {
+    customRow.style.display = 'flex';
+  } else {
+    customRow.style.display = 'none';
+  }
+  calculateGST();
+}
+
+function calculateGST() {
+  const mode = document.getElementById('calcMode').value;
+  const amt = parseFloat(document.getElementById('amount').value) || 0;
+  
+  let rateVal = document.getElementById('gstRate').value;
+  let rate = rateVal === 'custom' ? (parseFloat(document.getElementById('customRate').value) || 0) : parseFloat(rateVal);
+  const cost = parseFloat(document.getElementById('costPrice').value) || 0;
+  
+  if (amt < 0 || rate < 0) {
+    document.getElementById('gstResult').innerHTML = '<span style="color:#F87171;">Please enter valid positive numbers.</span>';
+    document.getElementById('marginResult').textContent = 'Enter valid parameters to analyze profit margins.';
+    return;
+  }
+  
+  let netAmt = 0;
+  let gstAmt = 0;
+  let grossAmt = 0;
+  
+  if (mode === 'exclusive') {
+    netAmt = amt;
+    gstAmt = netAmt * (rate / 100);
+    grossAmt = netAmt + gstAmt;
+  } else {
+    grossAmt = amt;
+    netAmt = grossAmt / (1 + rate / 100);
+    gstAmt = grossAmt - netAmt;
+  }
+  
+  const cgst = gstAmt / 2;
+  const sgst = gstAmt / 2;
+  
+  document.getElementById('gstResult').innerHTML = `
+    <strong>Net Amount:</strong> $${netAmt.toFixed(2)}<br>
+    <strong>GST Amount:</strong> $${gstAmt.toFixed(2)} (CGST: $${cgst.toFixed(2)} | SGST: $${sgst.toFixed(2)} | IGST: $${gstAmt.toFixed(2)})<br>
+    <strong>Gross Total:</strong> $${grossAmt.toFixed(2)}
+  `;
+  
+  // Profit margin analyzer logic
+  if (cost > 0 && netAmt > 0) {
+    const profit = netAmt - cost;
+    const marginPct = (profit / netAmt) * 100;
+    
+    document.getElementById('marginResult').innerHTML = `
+      ✨ <strong>Profit Margin Analysis:</strong> At a net selling price of $${netAmt.toFixed(2)} against a cost of $${cost.toFixed(2)}, your net profit is <strong>$${profit.toFixed(2)}</strong>, giving you a profit margin of <strong>${marginPct.toFixed(1)}%</strong>!
+    `;
+  } else {
+    document.getElementById('marginResult').innerHTML = `
+      ✨ Enter a wholesale cost above to analyze your net profit margins after tax deductions.
+    `;
+  }
+}</script>
+
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

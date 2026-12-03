@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Regex Tester &amp; Matcher | ToolAndCalculators</title>
+<meta name="description" content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/regex-tester">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/regex-tester">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online Regex Tester &amp; Matcher | ToolAndCalculators">
+<meta name="twitter:description" content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Online Regex Tester & Matcher | ToolAndCalculators">
+<meta property="og:description" content="Test regular expressions and match patterns instantly in your browser.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Developer Tools",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Regex Tester & Matcher",
+    "item": "https://toolandcalculators.com/tools/regex-tester-matcher"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Regex Tester & Matcher",
+  "url": "https://toolandcalculators.com/tools/regex-tester-matcher",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "All"
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-row{display:flex;gap:15px;margin-bottom:15px;flex-wrap:wrap}
+.form-group{flex:1;min-width:200px;margin-bottom:15px}
+.form-group.full{flex:100%}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.form-group input,.form-group textarea{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-family:monospace;font-size:13px;background:#fff;outline:none}
+.form-group textarea{min-height:120px;resize:vertical}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff;}
+.btn-secondary:hover{background:var(--navy-light);}
+.output-card{background:var(--navy);border-radius:10px;padding:15px;margin-top:15px;border:1px solid #334155;}
+.output-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+.output-header label{font-size:12px;color:#34D399;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+.output-textarea{width:100%;padding:12px;border:1px solid #334155;border-radius:8px;font-family:monospace;font-size:13px;background:#1E293B;color:#fff;outline:none;min-height:140px;resize:vertical;}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:10px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px;}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic;}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer Tools</a> &gt; Regex Tester &amp; Matcher
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Regex Tester &amp; Matcher</h1>
+<p class="subtitle">Test regular expression patterns against sample text, inspect captured groups, and validate strings in seconds.</p>
+<div class="calc-box">
+<div class="form-row">
+<div class="form-group" style="flex:3;">
+<label for="regexPattern">Regular Expression Pattern</label>
+<input type="text" id="regexPattern" placeholder="e.g., [a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}">
+</div>
+<div class="form-group" style="flex:1;min-width:100px;">
+<label for="regexFlags">Flags</label>
+<input type="text" id="regexFlags" placeholder="g, i, m" value="g">
+</div>
+</div>
+<div class="form-group full">
+<label for="testString">Test String / Sample Content</label>
+<textarea id="testString" placeholder="Enter sample text to search matches...">Contact us via contact@toolandcalculators.com or contact@toolandcalculators.com for technical inquiries.</textarea>
+</div>
+<div class="btn-row">
+<button class="calc-btn" onclick="testRegex()">Test Regular Expression</button>
+<button class="calc-btn btn-secondary" onclick="copyOutput()">Copy Results</button>
+<button class="calc-btn" style="background:#EF4444;" onclick="clearFields()">Clear</button>
+</div>
+
+<div class="output-card">
+<div class="output-header"><label>Matched Results &amp; Capture Groups</label></div>
+<textarea id="matchOutput" class="output-textarea" readonly placeholder="Matched occurrences will appear here..."></textarea>
+</div>
+
+</div>
+<div class="unique-box">
+<h3>Runs in Your Browser</h3>
+<p>Your patterns are tested in your browser. Nothing is sent to a server.</p>
+<div class="syntax-alert" id="syntaxAlertBox">
+Regex Status: Ready for pattern evaluation. Enter your pattern and test string above.
+</div>
+</div>
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general use. Please check important results yourself before you rely on them.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Testing Regular Expressions</h2>
+<p>A regular expression (regex) is a pattern that describes the text you want to find. Developers use regex to check input, search text and pull out data such as email addresses, URLs and phone numbers. I built this Regex Tester &amp; Matcher so you can try out patterns and see the matches straight away, in your browser.</p>
+<p>It runs on your device, so log files, code snippets and form data you paste in are not sent to a server.</p>
+
+<h2>Why Test Regex Live?</h2>
+<p>Regex usually takes a lot of trial and error. Testing in the browser gives you instant feedback with no waiting and no data leaving your device.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Regex Component</th>
+<th>Common Syntax</th>
+<th>Description &amp; Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Character Classes</td><td><code>[a-z]</code>, <code>\d</code>, <code>\w</code></td><td>Matches specific sets of characters, digits, or word characters.</td></tr>
+<tr><td>Quantifiers</td><td><code>*</code>, <code>+</code>, <code>?</code>, <code>{n,m}</code></td><td>Specifies how many times a preceding character or group can repeat.</td></tr>
+<tr><td>Anchors</td><td><code>^</code>, <code>$</code></td><td>Asserts positions at the start or end of lines and strings.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Developer Reference Table</h2>
+<p>Use this table as a quick guide to common regex flags:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Regex Flag</th>
+<th>Modifier Name</th>
+<th>How It Works</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>g</code></td><td>Global Match</td><td>Finds all matches rather than stopping after the first match occurrence.</td></tr>
+<tr><td><code>i</code></td><td>Case-Insensitive</td><td>Ignores uppercase and lowercase differences during pattern matching.</td></tr>
+<tr><td><code>m</code></td><td>Multiline Mode</td><td>Treats start (<code>^</code>) and end (<code>$</code>) anchors as working across line breaks.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the Regex Tester</h2>
+<p>Using it is simple:</p>
+<p><strong>Step 1:</strong> Type your regular expression into the pattern box.</p>
+<p><strong>Step 2:</strong> Add any flags (such as <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">g</code> or <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">i</code>) in the flags box.</p>
+<p><strong>Step 3:</strong> Paste your sample text into the test box and click "Test Regular Expression" to see the matches.</p>
+
+<h2>Common Mistakes with Regex Patterns</h2>
+<p>A common mistake is forgetting the global flag (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">g</code>) when you want every match. Without it, you only get the first one.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. What is a Regex Tester &amp; Matcher?</h3>
+<p>A regex tester lets you try a regular expression on some text and see what it matches.</p>
+<h3>2. Is my test data transmitted or stored on an external server?</h3>
+<p>No. Matching runs in your browser and your text is not uploaded.</p>
+<h3>3. Why is my regex pattern returning no matches?</h3>
+<p>Check for escaping backslashes, incorrect quantifier bounds, or strict anchor constraints (like <code>^</code> and <code>$</code>) that might restrict matching.</p>
+<h3>4. Can this tool handle capture groups?</h3>
+<p>Yes. It lists the capture groups (the parts in brackets) along with the full matches.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="css-js-minifier.html" style="color:var(--emerald);">CSS &amp; JS Code Minifier</a>, <a href="color-code-converter.html" style="color:var(--emerald);">Color Code Converter (HEX/RGB/HSL)</a>, <a href="qr-code-generator.html" style="color:var(--emerald);">QR Code Generator</a>, <a href="csv-json-converter.html" style="color:var(--emerald);">CSV / JSON Data Converter</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('DOMContentLoaded', function() {
+  testRegex();
+});
+
+function testRegex() {
+  const pattern = document.getElementById('regexPattern').value;
+  let flags = document.getElementById('regexFlags').value;
+  const text = document.getElementById('testString').value;
+  const output = document.getElementById('matchOutput');
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  if (!pattern) {
+    output.value = "";
+    if (alertBox) alertBox.innerHTML = `🟡 <strong>Empty Pattern:</strong> Please enter a regular expression pattern.`;
+    return;
+  }
+
+  try {
+    // Automatically ensure 'g' flag for safe matchAll processing
+    if (!flags.includes('g')) {
+      flags += 'g';
+    }
+    const regex = new RegExp(pattern, flags);
+    const matches = [...text.matchAll(regex)];
+    
+    if (matches.length > 0) {
+      let results = [];
+      matches.forEach((m, index) => {
+        results.push(`Match ${index + 1}: "${m[0]}" at index ${m.index}`);
+        if (m.length > 1) {
+          for (let i = 1; i < m.length; i++) {
+            results.push(`  Group ${i}: "${m[i] || ''}"`);
+          }
+        }
+      });
+      output.value = `Total Matches Found: ${matches.length}\n\n` + results.join('\n');
+      if (alertBox) {
+        alertBox.innerHTML = `🟢 <strong>Regex Match Success:</strong> Found ${matches.length} matching pattern occurrences.`;
+      }
+    } else {
+      output.value = "No matches found.";
+      if (alertBox) {
+        alertBox.innerHTML = `🟡 <strong>No Matches:</strong> The pattern did not match any section of the test string.`;
+      }
+    }
+  } catch (err) {
+    output.value = "";
+    if (alertBox) {
+      alertBox.innerHTML = `🔴 <strong>Regex Syntax Error:</strong> ${err.message}`;
+    }
+  }
+}
+
+function copyOutput() {
+  const output = document.getElementById('matchOutput');
+  const alertBox = document.getElementById('syntaxAlertBox');
+
+  if (!output.value) {
+    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> No output results available to copy.`;
+    return;
+  }
+
+  navigator.clipboard.writeText(output.value).then(() => {
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Regex match results successfully copied.`;
+    }
+  });
+}
+
+function clearFields() {
+  document.getElementById('regexPattern').value = "";
+  document.getElementById('testString').value = "";
+  document.getElementById('matchOutput').value = "";
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (alertBox) {
+    alertBox.innerHTML = `🟡 <strong>Cleared:</strong> Input and result fields reset successfully.`;
+  }
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>

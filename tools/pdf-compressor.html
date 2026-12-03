@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online PDF Compressor &amp; Size Reducer | ToolAndCalculators</title>
+<meta name="description" content="Compress and optimize PDF document file sizes instantly in your browser with complete data privacy and live compression ratio auditing.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolandcalculators.com/tools/pdf-compressor">
+<meta name="theme-color" content="#0F172A">
+<!-- Social & Icons -->
+<meta property="og:url" content="https://toolandcalculators.com/tools/pdf-compressor">
+<meta property="og:site_name" content="ToolAndCalculators">
+<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Online PDF Compressor &amp; Size Reducer | ToolAndCalculators">
+<meta name="twitter:description" content="Compress and optimize PDF document file sizes instantly in your browser with complete data privacy and live compression ratio auditing.">
+<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
+<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
+<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
+
+
+<!-- Open Graph / Social Meta Tags -->
+<meta property="og:title" content="Free Online PDF Compressor & Size Reducer | ToolAndCalculators">
+<meta property="og:description" content="Compress PDF document file sizes securely in your browser client-side.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://toolandcalculators.com/"
+  },{
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Document Tools",
+    "item": "https://toolandcalculators.com/#categories"
+  },{
+    "@type": "ListItem",
+    "position": 3,
+    "name": "PDF Compressor",
+    "item": "https://toolandcalculators.com/tools/pdf-compressor"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PDF Compressor",
+  "url": "https://toolandcalculators.com/tools/pdf-compressor",
+  "applicationCategory": "OfficeApplication",
+  "operatingSystem": "All"
+}
+</script>
+
+<!-- PDF.js Library for client-side PDF rendering & compression -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<!-- jsPDF Library for rebuilding compressed PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.form-group{margin-bottom:15px}
+.form-group label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}
+.drop-zone{border:2px dashed var(--border);padding:25px;text-align:center;border-radius:10px;background:#fff;cursor:pointer;transition:all .2s}
+.drop-zone:hover{border-color:var(--emerald)}
+.drop-zone p{font-size:13px;color:var(--muted)}
+.drop-zone span{display:block;font-size:11px;color:#94A3B8;margin-top:4px}
+.row-controls{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}
+.form-group select, .form-group input[type="range"]{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;background:#fff;font-size:13px;outline:none}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.calc-btn{background:var(--emerald-dark);color:#fff;border:none;padding:11px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:13px;flex:1;min-width:130px}
+.calc-btn:hover{background:var(--emerald-dark)}
+.btn-secondary{background:var(--navy);color:#fff}
+.btn-secondary:hover{background:var(--navy-light)}
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-top:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+.unique-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}
+.unique-stat-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:10px 12px;border-radius:8px}
+.unique-stat-card span{display:block;font-size:10px;color:#94A3B8;text-transform:uppercase;margin-bottom:2px}
+.unique-stat-card strong{font-family:monospace;font-size:13px;color:#34D399}
+.syntax-alert{background:rgba(16, 185, 129, 0.15);border:1px solid rgba(16, 185, 129, 0.4);padding:10px 14px;border-radius:8px;font-size:12px;color:#A7F3D0;margin-top:12px;line-height:1.5}
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+.disclaimer-container{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;margin-top:15px}
+.disclaimer-text{font-size:12px;color:var(--muted);font-style:italic}
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:28px;margin-bottom:12px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:500px}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a href="../contact.html" class="nav-button">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Document Tools</a> &gt; PDF Compressor
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>PDF Compressor &amp; Size Reducer</h1>
+<p class="subtitle">Compress and optimize PDF document file sizes in seconds, right in your browser with complete data privacy.</p>
+<div class="calc-box">
+<div class="form-group">
+<label>Upload PDF Document</label>
+<div class="drop-zone" onclick="document.getElementById('fileInput').click()">
+<p>Click to browse or drop PDF file here</p>
+<span id="fileNameDisplay">Supports single .pdf files</span>
+</div>
+<input type="file" id="fileInput" accept="application/pdf" style="display:none" onchange="handlePdfUpload(event)">
+</div>
+
+<div class="row-controls">
+<div class="form-group">
+<label for="qualityRange">Compression Quality: <span id="qualityVal">75</span>%</label>
+<input type="range" id="qualityRange" min="20" max="95" value="75" oninput="document.getElementById('qualityVal').textContent=this.value">
+</div>
+<div class="form-group">
+<label for="optLevel">Optimization Level</label>
+<select id="optLevel">
+<option value="balanced">Balanced Compression</option>
+<option value="maximum">Maximum Size Reduction</option>
+<option value="light">Light Web Optimization</option>
+</select>
+</div>
+</div>
+
+<div class="btn-row">
+<button class="calc-btn" onclick="compressPdf()">Compress &amp; Download PDF</button>
+<button class="calc-btn btn-secondary" onclick="resetPdfTool()">Reset</button>
+</div>
+
+</div>
+
+<div class="unique-box">
+<h3>Live PDF Compression &amp; Page Checker</h3>
+<p>These results update as you type:</p>
+<div class="unique-stats-grid">
+<div class="unique-stat-card">
+<span>Original vs Compressed Size</span>
+<strong id="uniqueSizeComp">0 KB / 0 KB</strong>
+</div>
+<div class="unique-stat-card">
+<span>Total PDF Pages</span>
+<strong id="uniquePages">0 Pages</strong>
+</div>
+<div class="unique-stat-card">
+<span>Payload Saved</span>
+<strong id="uniqueRatio">0.0% Saved</strong>
+</div>
+</div>
+<div class="syntax-alert" id="syntaxAlertBox">
+Compressor Status: Ready. Upload a PDF document to begin compression.
+</div>
+</div>
+
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+<div class="disclaimer-container">
+<div class="disclaimer-text">
+Disclaimer: This tool is for general use. Please check important results yourself before you rely on them.
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Making PDF Files Smaller</h2>
+<p>Big PDF files are a pain when you want to email them, upload them to a portal or stay under a size limit. I built this PDF Compressor so you can make a PDF smaller quickly, right in your browser.</p>
+<p>Some tools only clean up a PDF's structure, which often saves very little. This one redraws each page and compresses it as a JPEG image, which can shrink scanned and image-heavy PDFs a lot. Everything happens on your device. Because the pages are turned into images, the text in the new file may no longer be selectable or searchable, so keep your original.</p>
+
+<h2>Why Redrawing the Pages Works</h2>
+<p>Many compressors either do not make the file much smaller, or ask you to upload it to a cloud server. This tool redraws each page in your browser, so your file stays on your device while the size drops.</p>
+
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Comparison Metric</th>
+<th>Basic Structure Cleaners</th>
+<th>ToolAndCalculators PDF Compressor</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>File Size Reduction</td><td>Minimal or zero on scanned PDFs</td><td>Significant reduction via page re-rendering</td></tr>
+<tr><td>Data Privacy</td><td>Risky cloud storage</td><td>100% Secure local browser execution</td></tr>
+<tr><td>Internet Dependency</td><td>Requires constant connectivity</td><td>Runs completely browser-based</td></tr>
+<tr><td>Cost &amp; Limits</td><td>Paywalls and subscriptions</td><td>Completely Free with no registration</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Compression Targets</h2>
+<p>Use this table as a quick guide to compression levels and what to expect:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Optimization Level</th>
+<th>Target Quality</th>
+<th>Recommended Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Light</td><td>85% - 95%</td><td>Vector documents and academic papers requiring high clarity</td></tr>
+<tr><td>Balanced</td><td>65% - 80%</td><td>Standard reports, invoices, and business documentation</td></tr>
+<tr><td>Maximum</td><td>30% - 60%</td><td>Scanned books and archive files requiring aggressive shrinking</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Use the PDF Compressor</h2>
+<p>It only takes a few steps:</p>
+<p><strong>Step 1:</strong> Click the drop zone, or browse, to choose your PDF.</p>
+<p><strong>Step 2:</strong> Set the compression quality with the slider.</p>
+<p><strong>Step 3:</strong> Check the page count and the size saved in the results box, then download your smaller file.</p>
+
+<h2>Common Mistakes with PDF Optimization</h2>
+<p>One thing people often get wrong is uploading private contracts to websites they do not trust. A browser-based tool like this one keeps your file on your device.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>1. Are my PDF files uploaded to an external server?</h3>
+<p>No. Your PDF is processed in your browser and is not uploaded.</p>
+<h3>2. Can I compress scanned image-based PDFs?</h3>
+<p>Yes. The tool redraws each page as a compressed image, which is what makes the file smaller.</p>
+<h3>3. Is there a file size limit?</h3>
+<p>There is no limit set by us. The limit is your device's memory, because the work happens in your browser.</p>
+<h3>4. How does the live auditor work?</h3>
+<p>It shows the number of pages, the original size and how much smaller the new file is.</p>
+<h3>5. Is this tool 100% free?</h3>
+<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Tools: <a href="pdf-merge-split.html" style="color:var(--emerald);">PDF Merge &amp; Split Tool</a>, <a href="pdf-word-converter.html" style="color:var(--emerald);">PDF / Word Document Converter</a>, <a href="heic-to-jpg.html" style="color:var(--emerald);">HEIC to JPG Converter</a>, <a href="jpg-pdf-converter.html" style="color:var(--emerald);">JPG / PDF Converter Suite</a>
+</p>
+
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: October 2026</span>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+let loadedPdfFile = null;
+let originalPdfBytes = 0;
+let originalPdfName = "compressed-document";
+let pdfTotalPages = 0;
+
+// Configure PDF.js worker
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+function handlePdfUpload(event) {
+  const file = event.target.files[0];
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (!file) return;
+
+  originalPdfBytes = file.size;
+  originalPdfName = file.name.substring(0, file.name.lastIndexOf('.')) || 'compressed';
+  document.getElementById('fileNameDisplay').textContent = file.name + ` (${(originalPdfBytes / 1024).toFixed(1)} KB)`;
+
+  const fileReader = new FileReader();
+  fileReader.onload = async function() {
+    const typedarray = new Uint8Array(this.result);
+    try {
+      const loadingTask = pdfjsLib.getDocument(typedarray);
+      loadedPdfFile = await loadingTask.promise;
+      pdfTotalPages = loadedPdfFile.numPages;
+
+      const originalKB = (originalPdfBytes / 1024).toFixed(1);
+      document.getElementById('uniquePages').textContent = pdfTotalPages + (pdfTotalPages === 1 ? " Page" : " Pages");
+      document.getElementById('uniqueSizeComp').textContent = `${originalKB} KB / -- KB`;
+      document.getElementById('uniqueRatio').textContent = "0.0% Saved";
+
+      if (alertBox) {
+        alertBox.innerHTML = `🟢 <strong>PDF Loaded Successfully:</strong> ${pdfTotalPages} page(s) detected. Ready for compression.`;
+      }
+    } catch (err) {
+      if (alertBox) {
+        alertBox.innerHTML = `🔴 <strong>Error:</strong> Failed to parse PDF document structure.`;
+      }
+    }
+  };
+  fileReader.readAsArrayBuffer(file);
+}
+
+async function compressPdf() {
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (!loadedPdfFile) {
+    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> Please upload a PDF document first.`;
+    return;
+  }
+
+  if (alertBox) {
+    alertBox.innerHTML = `⏳ <strong>Compressing:</strong> Rendering and optimizing PDF pages client-side...`;
+  }
+
+  const qualityVal = parseInt(document.getElementById('qualityRange').value) / 100;
+  const { jsPDF } = window.jspdf;
+  let compressedPdf = null;
+
+  try {
+    for (let i = 1; i <= pdfTotalPages; i++) {
+      const page = await loadedPdfFile.getPage(i);
+      const viewport = page.getViewport({ scale: 1.2 });
+      const canvas = document.createElement('canvas');
+      const context = canvas.getContext('2d');
+      canvas.height = viewport.height;
+      canvas.width = viewport.width;
+
+      await page.render({ canvasContext: context, viewport: viewport }).promise;
+      const imgData = canvas.toDataURL('image/jpeg', qualityVal);
+
+      if (i === 1) {
+        compressedPdf = new jsPDF({
+          orientation: viewport.width > viewport.height ? 'l' : 'p',
+          unit: 'px',
+          format: [viewport.width, viewport.height]
+        });
+      } else {
+        compressedPdf.addPage([viewport.width, viewport.height], viewport.width > viewport.height ? 'l' : 'p');
+      }
+      compressedPdf.addImage(imgData, 'JPEG', 0, 0, viewport.width, viewport.height);
+    }
+
+    const pdfOutputData = compressedPdf.output('arraybuffer');
+    const compressedBytes = pdfOutputData.byteLength;
+    const originalKB = (originalPdfBytes / 1024).toFixed(1);
+    const compressedKB = (compressedBytes / 1024).toFixed(1);
+    const savings = originalPdfBytes > 0 ? (((originalPdfBytes - compressedBytes) / originalPdfBytes) * 100).toFixed(1) : "0.0";
+
+    document.getElementById('uniqueSizeComp').textContent = `${originalKB} KB / ${compressedKB} KB`;
+    document.getElementById('uniqueRatio').textContent = (savings > 0 ? savings : "0.0") + "% Saved";
+
+    if (alertBox) {
+      alertBox.innerHTML = `🟢 <strong>Compression Successful:</strong> PDF optimized with ${savings}% size reduction.`;
+    }
+
+    // Trigger download
+    compressedPdf.save(`${originalPdfName}-compressed.pdf`);
+
+  } catch (err) {
+    if (alertBox) {
+      alertBox.innerHTML = `🔴 <strong>Error:</strong> Error occurred during canvas rendering and compression.`;
+    }
+  }
+}
+
+function resetPdfTool() {
+  loadedPdfFile = null;
+  originalPdfBytes = 0;
+  pdfTotalPages = 0;
+  document.getElementById('fileInput').value = "";
+  document.getElementById('fileNameDisplay').textContent = "Supports single .pdf files";
+  document.getElementById('uniquePages').textContent = "0 Pages";
+  document.getElementById('uniqueSizeComp').textContent = "0 KB / 0 KB";
+  document.getElementById('uniqueRatio').textContent = "0.0% Saved";
+  const alertBox = document.getElementById('syntaxAlertBox');
+  if (alertBox) {
+    alertBox.innerHTML = `🟡 <strong>Reset:</strong> PDF Compressor restored to blank state.`;
+  }
+}
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+  </html>
+  
