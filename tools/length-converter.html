@@ -42,28 +42,40 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How are metric and imperial length units converted accurately?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The tool converts your value to meters first, then to the unit you picked."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How are metric and imperial length units converted accurately?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The tool converts your value to meters first, then to the unit you picked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Cosmic Light-Speed & Earth Laps Simulator feature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The simulator shows how long light takes to travel your distance and how many times that distance wraps around Earth's equator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my distance inputs tracked or saved externally?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All computations run in your browser, so your data stays private."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a nautical mile the same as a mile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A nautical mile is 1,852 metres, about 1.15 statute miles."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the Cosmic Light-Speed & Earth Laps Simulator feature?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The simulator shows how long light takes to travel your distance and how many times that distance wraps around Earth's equator."
-    }
-  },{
-    "@type": "Question",
-    "name": "Are my distance inputs tracked or saved externally?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. All computations run in your browser, so your data stays private."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -223,13 +235,13 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <div class="content-section">
 <h2>Metric and Imperial: Two Ways to Measure Length</h2>
 <p>People have measured lengths for thousands of years to build homes, draw maps and trade goods. Today most of the world uses the metric system, with meters and kilometers. The United States mostly uses the imperial system, with feet, inches, yards and miles.</p>
-<p>Because both systems are still in everyday use, I built this Length &amp; Distance Converter. It runs in your browser, so there is nothing to download, and the answer appears as you type.</p>
+<p>Because both systems are still in everyday use, this Length &amp; Distance Converter moves between them. It runs in your browser, so there is nothing to download, and the answer appears as you type.</p>
 <h2>The Light-Speed and Earth Laps Simulator</h2>
 <p>I also added a small educational extra: the <strong>Cosmic Light-Speed &amp; Earth Laps Simulator</strong>. On Earth, kilometers and miles already feel big. In space, distances are often described by how long light takes to cross them. Light travels about 299,792,458 meters per second.</p>
 <p>For example, 40,000 kilometers is roughly the distance around Earth at the equator. Enter any distance and the simulator shows how many times it would wrap around the equator, and how long a beam of light would take to travel it.</p>
 
 <h2>The Length Conversion Formulas</h2>
-<p>To check a conversion by hand, these are the formulas I use:</p>
+<p>To check a conversion by hand, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Standard Length Conversion Formula:</strong>
 1. Converted Value = Input Value * (Source Unit Base Factor / Target Unit Base Factor)
@@ -289,6 +301,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is confusing international inches with historical survey inches, or failing to account for decimal scaling when converting between millimeters and meters.</p>
 
+<h2>Everyday Conversions</h2>
+<p>One mile is 1.609344 kilometres, so a marathon of 42.195 km is 26.2 miles. A height of 5 feet 9 inches is 69 inches × 2.54 = 175.26 cm. A 10 km run is 6.21 miles. To convert, find the exact factor, multiply, then round only at the end, since rounding early compounds the error.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How are metric and imperial length units converted accurately?</h3>
 <p>The tool converts your value to meters first, then to the unit you picked.</p>
@@ -296,6 +311,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The simulator shows how long light takes to travel your distance and how many times that distance wraps around Earth's equator.</p>
 <h3>3. Are my distance inputs tracked or saved externally?</h3>
 <p>No. All computations run in your browser, so your data stays private.</p>
+
+<h3>4. Is a nautical mile the same as a mile?</h3>
+<p>No. A nautical mile is 1,852 metres, about 1.15 statute miles.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>, <a href="gps-dms-converter.html" style="color:var(--emerald);">GPS Coordinates DMS to Decimal Converter</a>

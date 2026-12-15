@@ -97,6 +97,22 @@
         "@type": "Answer",
         "text": "Rules on surcharging differ by provider, country and region. Check the PayPal user agreement and local law before adding a fee line."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How much are PayPal fees on a $20 payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At the default 3.49% plus $0.49, the fee is $1.19, so you keep $18.81. That is an effective rate of 5.94%, well above the headline percentage because of the fixed fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do two PayPal fee calculators give different answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The rate fields are different. This tool starts at 3.49% plus $0.49, but your own rate depends on your country, account type and payment method. Match the fields to your PayPal fee schedule and the results will agree."
+      }
     }
   ]
 }
@@ -216,9 +232,18 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>PayPal Fee</th><th>You Receive</th><th>Effective Rate</th></tr></thead><tbody><tr><td>$10.00</td><td>$0.84</td><td>$9.16</td><td>8.39%</td></tr><tr><td>$25.00</td><td>$1.36</td><td>$23.64</td><td>5.45%</td></tr><tr><td>$50.00</td><td>$2.24</td><td>$47.76</td><td>4.47%</td></tr><tr><td>$100.00</td><td>$3.98</td><td>$96.02</td><td>3.98%</td></tr><tr><td>$500.00</td><td>$17.94</td><td>$482.06</td><td>3.59%</td></tr></tbody></table></div>
 <h2>How to Use This Calculator</h2>
 <ul><li><strong>Enter the sale amount</strong> and your PayPal rates.</li><li><strong>Add cross-border or conversion fees</strong> if the buyer is abroad.</li><li><strong>Fill in the Stripe rates</strong> you could use instead.</li><li><strong>Enter your monthly orders</strong> to see the yearly cost of the gap.</li></ul>
+<h2>PayPal Calculator Fees Over a Month of Sales</h2>
+<p>Per-sale fees look small until you multiply them. Say you take 200 orders a month with an average value of $35. At 3.49% plus $0.49, each order costs $1.71 in PayPal fees, which is $342.30 a month and $4,107.60 a year. The same orders through Stripe at 2.9% plus $0.30 cost $1.32 each, or $263.00 a month. The difference is $79.30 a month, about $951.60 over twelve months. Change the order count and average sale in the calculator to match your own shop.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How much does PayPal charge to receive money?</h3><p>It depends on your country and the payment type. Most business payments use a percentage plus a fixed fee. Enter the rates from your own fee schedule for an accurate result.</p><h3>2. Why are small payments so expensive on PayPal?</h3><p>The fixed fee is charged on every transaction, so it takes a larger share of a small payment. On a $10 sale it can be several times the percentage on a $500 sale.</p><h3>3. Does this calculator save my numbers?</h3><p>No. Everything is calculated in your browser and nothing is stored or sent.</p>
-<h3>4. Is PayPal more expensive than Stripe?</h3><p>At the example rates in this tool, yes, by a small amount per sale. Your own rates may differ, so enter them in the comparison box to see your real gap.</p><h3>5. How do I work out the price so I receive exactly $100?</h3><p>Add the fixed fee to the amount you want and divide by one minus the fee rate. At 3.49% + $0.49 that is about $104.12.</p><h3>6. Can I pass PayPal fees on to my customers?</h3><p>Rules on surcharging differ by provider, country and region. Check the PayPal user agreement and local law before adding a fee line.</p><p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="stripe-fee-calculator.html" style="color:var(--emerald);">Stripe Fee Calculator</a>, <a href="etsy-fee-calculator.html" style="color:var(--emerald);">Etsy Fee Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>, <a href="paypal-fee-calculator-uk.html" style="color:var(--emerald);">PayPal Fee Calculator UK</a></p>
+<h3>4. Is PayPal more expensive than Stripe?</h3><p>At the example rates in this tool, yes, by a small amount per sale. Your own rates may differ, so enter them in the comparison box to see your real gap.</p><h3>5. How do I work out the price so I receive exactly $100?</h3><p>Add the fixed fee to the amount you want and divide by one minus the fee rate. At 3.49% + $0.49 that is about $104.12.</p><h3>6. Can I pass PayPal fees on to my customers?</h3><p>Rules on surcharging differ by provider, country and region. Check the PayPal user agreement and local law before adding a fee line.</p><h3>7. How much are PayPal fees on a $20 payment?</h3>
+<p>At the default 3.49% plus $0.49, the fee is $1.19, so you keep $18.81. That is an effective rate of 5.94%, well above the headline percentage because of the fixed fee.</p>
+
+<h3>8. Why do two PayPal fee calculators give different answers?</h3>
+<p>The rate fields are different. This tool starts at 3.49% plus $0.49, but your own rate depends on your country, account type and payment method. Match the fields to your PayPal fee schedule and the results will agree.</p>
+
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="stripe-fee-calculator.html" style="color:var(--emerald);">Stripe Fee Calculator</a>, <a href="etsy-fee-calculator.html" style="color:var(--emerald);">Etsy Fee Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>, <a href="paypal-fee-calculator-uk.html" style="color:var(--emerald);">PayPal Fee Calculator UK</a></p>
 <div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
 </div>
 </main>

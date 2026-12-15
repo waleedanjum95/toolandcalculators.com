@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Regex Tester &amp; Matcher | ToolAndCalculators</title>
-<meta name="description" content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/regex-tester">
-<meta name="theme-color" content="#0F172A">
+<meta content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/regex-tester" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/regex-tester">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Regex Tester &amp; Matcher | ToolAndCalculators">
-<meta name="twitter:description" content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/regex-tester" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Regex Tester &amp; Matcher | ToolAndCalculators" name="twitter:title"/>
+<meta content="Test regular expressions, match patterns, capture groups, and validate strings instantly with our free online browser-based regex tester utility." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Regex Tester & Matcher | ToolAndCalculators">
-<meta property="og:description" content="Test regular expressions and match patterns instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Regex Tester &amp; Matcher | ToolAndCalculators" property="og:title"/>
+<meta content="Test regular expressions and match patterns instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -130,12 +128,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -151,11 +149,11 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="form-row">
 <div class="form-group" style="flex:3;">
 <label for="regexPattern">Regular Expression Pattern</label>
-<input type="text" id="regexPattern" placeholder="e.g., [a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}">
+<input id="regexPattern" placeholder="e.g., [a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" type="text" value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
 </div>
 <div class="form-group" style="flex:1;min-width:100px;">
 <label for="regexFlags">Flags</label>
-<input type="text" id="regexFlags" placeholder="g, i, m" value="g">
+<input id="regexFlags" placeholder="g, i, m" type="text" value="g"/>
 </div>
 </div>
 <div class="form-group full">
@@ -165,14 +163,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="btn-row">
 <button class="calc-btn" onclick="testRegex()">Test Regular Expression</button>
 <button class="calc-btn btn-secondary" onclick="copyOutput()">Copy Results</button>
-<button class="calc-btn" style="background:#EF4444;" onclick="clearFields()">Clear</button>
+<button class="calc-btn" onclick="clearFields()" style="background:#EF4444;">Clear</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Matched Results &amp; Capture Groups</label></div>
-<textarea id="matchOutput" class="output-textarea" readonly placeholder="Matched occurrences will appear here..."></textarea>
+<textarea class="output-textarea" id="matchOutput" placeholder="Matched occurrences will appear here..." readonly=""></textarea>
 </div>
-
 </div>
 <div class="unique-box">
 <h3>Runs in Your Browser</h3>
@@ -193,12 +189,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Testing Regular Expressions</h2>
-<p>A regular expression (regex) is a pattern that describes the text you want to find. Developers use regex to check input, search text and pull out data such as email addresses, URLs and phone numbers. I built this Regex Tester &amp; Matcher so you can try out patterns and see the matches straight away, in your browser.</p>
+<p>A regular expression (regex) is a pattern that describes the text you want to find. Developers use regex to check input, search text and pull out data such as email addresses, URLs and phone numbers. Write a pattern, paste some text and see every match straight away. Nothing is sent anywhere, so you can test against real data.</p>
 <p>It runs on your device, so log files, code snippets and form data you paste in are not sent to a server.</p>
-
 <h2>Why Test Regex Live?</h2>
 <p>Regex usually takes a lot of trial and error. Testing in the browser gives you instant feedback with no waiting and no data leaving your device.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -215,7 +209,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Developer Reference Table</h2>
 <p>Use this table as a quick guide to common regex flags:</p>
 <div class="table-responsive">
@@ -234,16 +227,15 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Regex Tester</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Type your regular expression into the pattern box.</p>
 <p><strong>Step 2:</strong> Add any flags (such as <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">g</code> or <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">i</code>) in the flags box.</p>
 <p><strong>Step 3:</strong> Paste your sample text into the test box and click "Test Regular Expression" to see the matches.</p>
-
 <h2>Common Mistakes with Regex Patterns</h2>
 <p>A common mistake is forgetting the global flag (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">g</code>) when you want every match. Without it, you only get the first one.</p>
-
+<h2>A Worked Pattern</h2>
+<p>Take the pattern below, which finds order codes made of two capital letters followed by four digits:</p><div class="formula-box">\b[A-Z]{2}\d{4}\b</div><p>Run against this text:</p><div class="formula-box">Order AB1234 shipped, CD5678 pending, ab1234 and X99 are not valid</div><p>It matches 2 codes: AB1234 and CD5678. It skips ab1234 because the letters are lowercase, and X99 because it is too short. The \b at each end stops it matching inside longer words. Add the i flag if lowercase codes should match too.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is a Regex Tester &amp; Matcher?</h3>
 <p>A regex tester lets you try a regular expression on some text and see what it matches.</p>
@@ -253,20 +245,19 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <p>Check for escaping backslashes, incorrect quantifier bounds, or strict anchor constraints (like <code>^</code> and <code>$</code>) that might restrict matching.</p>
 <h3>4. Can this tool handle capture groups?</h3>
 <p>Yes. It lists the capture groups (the parts in brackets) along with the full matches.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Which regular-expression flavor does this tester use?</h3>
+<p>It uses JavaScript regular-expression syntax. Patterns written for PCRE, Python, .NET or grep may use features or escaping rules that behave differently, so test them in the same runtime that will execute your code.</p>
+<h3>6. Why does my regex work here but not in my code?</h3>
+<p>Regex flavours differ. This tester uses JavaScript syntax, so lookbehind, named groups and escaping rules can differ from Python, PHP or grep.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="css-js-minifier.html" style="color:var(--emerald);">CSS &amp; JS Code Minifier</a>, <a href="color-code-converter.html" style="color:var(--emerald);">Color Code Converter (HEX/RGB/HSL)</a>, <a href="qr-code-generator.html" style="color:var(--emerald);">QR Code Generator</a>, <a href="csv-json-converter.html" style="color:var(--emerald);">CSV / JSON Data Converter</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -291,10 +282,9 @@ Other Free Tools: <a href="css-js-minifier.html" style="color:var(--emerald);">C
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', function() {
   testRegex();
@@ -375,6 +365,6 @@ function clearFields() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

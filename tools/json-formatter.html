@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online JSON Formatter &amp; Minifier | ToolAndCalculators</title>
-<meta name="description" content="Format, beautify, minify, and validate JSON syntax instantly in your browser with live node depth analysis and payload compression metrics.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/json-formatter">
-<meta name="theme-color" content="#0F172A">
+<meta content="Format, beautify, minify, and validate JSON syntax instantly in your browser with live node depth analysis and payload compression metrics." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/json-formatter" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/json-formatter">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online JSON Formatter &amp; Minifier | ToolAndCalculators">
-<meta name="twitter:description" content="Format, beautify, minify, and validate JSON syntax instantly in your browser with live node depth analysis and payload compression metrics.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/json-formatter" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online JSON Formatter &amp; Minifier | ToolAndCalculators" name="twitter:title"/>
+<meta content="Format, beautify, minify, and validate JSON syntax instantly in your browser with live node depth analysis and payload compression metrics." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online JSON Formatter & Minifier | ToolAndCalculators">
-<meta property="og:description" content="Format, beautify, minify, and validate JSON syntax instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online JSON Formatter &amp; Minifier | ToolAndCalculators" property="og:title"/>
+<meta content="Format, beautify, minify, and validate JSON syntax instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -154,28 +151,24 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-box">
 <div class="form-group">
 <label for="jsonInput">Input Raw JSON Data</label>
-<textarea id="jsonInput" placeholder="Paste your raw JSON payload here..." oninput="processJsonLive()">{
+<textarea id="jsonInput" oninput="processJsonLive()" placeholder="Paste your raw JSON payload here...">{
   "name": "ToolAndCalculators",
   "version": 1.0,
   "features": ["formatter", "minifier", "validator"],
   "active": true
 }</textarea>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="formatJson()">Format / Beautify</button>
 <button class="calc-btn btn-secondary" onclick="minifyJson()">Minify JSON</button>
 <button class="calc-btn btn-secondary" onclick="copyJsonOutput()">Copy Output</button>
 <button class="calc-btn btn-danger" onclick="clearJsonFields()">Clear</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Formatted / Minified Output</label></div>
 <div class="output-display" id="jsonOutput">Loading...</div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Syntax Checker &amp; Node Depth Analyzer</h3>
 <p>These results update as you type:</p>
@@ -197,7 +190,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Auditor Status: Ready. Valid JSON payload structured successfully with clean indentation.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -210,12 +202,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Formatting and Minifying JSON</h2>
-<p>JSON (JavaScript Object Notation) is the standard format for sending data between web apps, APIs and config files. But JSON often arrives squashed onto one line or full of errors, which makes it hard to read when you are debugging. I built this JSON Formatter &amp; Minifier so developers and analysts can beautify, check and shrink JSON right in the browser.</p>
-<p>Whether you are reading an API response or shrinking a config file for production, clean JSON saves time.</p>
-
+<p>JSON (JavaScript Object Notation) is the standard format for sending data between web apps, APIs and config files. But JSON often arrives squashed onto one line or full of errors, which makes it hard to read when you are debugging. The JSON Formatter &amp; Minifier below runs entirely in your browser.</p>
+<p>When you are reading an API response or shrinking a config file for production, clean JSON saves time.</p>
 <h2>Why Validate and Beautify JSON?</h2>
 <p>A missing quote, an extra comma or an unclosed bracket can break an app. A quick validator catches these mistakes before you deploy.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -232,7 +222,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Developer Reference Table</h2>
 <p>Here is a quick reference for the basic JSON data types:</p>
 <div class="table-responsive">
@@ -251,16 +240,19 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the JSON Tool</h2>
 <p>Here is how it works:</p>
 <p><strong>Step 1:</strong> Paste your JSON (formatted or minified) into the box above.</p>
 <p><strong>Step 2:</strong> Click "Format / Beautify" or "Minify JSON".</p>
 <p><strong>Step 3:</strong> Check the key count, nesting depth and the size saved in the results box.</p>
-
 <h2>Common Mistakes with JSON Datasets</h2>
 <p>A common mistake is using single quotes (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">'</code>) instead of double quotes (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">"</code>) for keys and strings. Valid JSON (RFC 8259) only allows double quotes.</p>
-
+<h2>The Mistakes That Break JSON</h2>
+<p>Most JSON errors come from habits carried over from JavaScript. This is invalid:</p>
+<div class="formula-box">{'name': 'Ayesha', 'age': 29,}</div>
+<p>Two problems: JSON needs double quotes around keys and strings, and the trailing comma after 29 is not allowed. The valid version is:</p>
+<div class="formula-box">{"name": "Ayesha", "age": 29}</div>
+<p>Other common causes are comments (JSON has none), unquoted keys, a missing closing bracket and the values undefined or NaN, which do not exist in JSON. Paste your text in, and the error message points to the position of the first problem.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is JSON formatting?</h3>
 <p>Formatting (or beautifying) adds line breaks and indentation so JSON is easy to read.</p>
@@ -270,20 +262,21 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <p>Common causes include trailing commas after the last item in an array or object, unquoted property names, or missing closing brackets.</p>
 <h3>4. How does the live node depth auditor work?</h3>
 <p>It goes through your JSON and counts the keys and how deeply they are nested.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes, it is free to use. There is nothing to download and no account to make.</p>
-
+<h3>5. Can I add comments to a JSON file?</h3>
+<p>No. Standard JSON does not allow comments. Remove comment markers before validating the data, or use a separate format such as JSONC only when the application that reads the file explicitly supports it.</p>
+<h3>6. Why does my JSON say Unexpected token?</h3>
+<p>A character appears where JSON does not allow it, often a trailing comma, a single quote or a comment. Check the position the error points to.</p>
+<h3>7. Does formatting JSON change the data?</h3>
+<p>No. Beautifying only adds spaces and line breaks, and minifying removes them. The values and structure stay identical.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="csv-json-converter.html" style="color:var(--emerald);">CSV / JSON Data Converter</a>, <a href="regex-tester.html" style="color:var(--emerald);">Regex Tester &amp; Matcher</a>, <a href="css-js-minifier.html" style="color:var(--emerald);">CSS &amp; JS Code Minifier</a>, <a href="memorable-password-transformer.html" style="color:var(--emerald);">Memorable Password Transformer</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -308,10 +301,9 @@ Other Free Tools: <a href="csv-json-converter.html" style="color:var(--emerald);
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   formatJson();
@@ -441,6 +433,6 @@ function clearJsonFields() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

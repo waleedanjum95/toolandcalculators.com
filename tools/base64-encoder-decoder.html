@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Base64 Encoder &amp; Decoder | ToolAndCalculators</title>
-<meta name="description" content="Encode text to Base64 format and decode Base64 strings back to plain text instantly in your browser with real-time payload metrics and UTF-8 data validation.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/base64-encoder-decoder">
-<meta name="theme-color" content="#0F172A">
+<meta content="Encode text to Base64 format and decode Base64 strings back to plain text instantly in your browser with real-time payload metrics and UTF-8 data validation." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/base64-encoder-decoder" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/base64-encoder-decoder">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Base64 Encoder &amp; Decoder | ToolAndCalculators">
-<meta name="twitter:description" content="Encode text to Base64 format and decode Base64 strings back to plain text instantly in your browser with real-time payload metrics and UTF-8 data validation.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/base64-encoder-decoder" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Base64 Encoder &amp; Decoder | ToolAndCalculators" name="twitter:title"/>
+<meta content="Encode text to Base64 format and decode Base64 strings back to plain text instantly in your browser with real-time payload metrics and UTF-8 data validation." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Base64 Encoder & Decoder | ToolAndCalculators">
-<meta property="og:description" content="Encode text to Base64 and decode Base64 strings instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Base64 Encoder &amp; Decoder | ToolAndCalculators" property="og:title"/>
+<meta content="Encode text to Base64 and decode Base64 strings instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -154,23 +151,19 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-box">
 <div class="form-group">
 <label for="textInput">Input Text or Base64 String</label>
-<textarea id="textInput" placeholder="Type or paste your text here..." oninput="handleAutoProcess()">ToolAndCalculators Developer Tools</textarea>
+<textarea id="textInput" oninput="handleAutoProcess()" placeholder="Type or paste your text here...">ToolAndCalculators Developer Tools</textarea>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="encodeBase64()">Encode to Base64</button>
 <button class="calc-btn btn-secondary" onclick="decodeBase64()">Decode from Base64</button>
 <button class="calc-btn btn-secondary" onclick="copyOutput()">Copy Output</button>
 <button class="calc-btn btn-danger" onclick="clearFields()">Clear</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Encoded / Decoded Result Output</label></div>
 <div class="output-display" id="outputResult">U21hcnRUb29sc0tpdCBEZXZlbG9wZXIgVXRpbGl0aWVz</div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Base64 Expansion &amp; Payload Metrics</h3>
 <p>These results update as you type:</p>
@@ -192,7 +185,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Converter Status: Ready. Type text to encode or Base64 to decode.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -205,12 +197,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Encoding and Decoding Base64</h2>
-<p>Base64 is a way of writing binary data as plain text, using only letters, numbers and a few symbols. It is used in web development, in data transfer and in email (MIME), where raw binary data can cause problems. I built this Base64 Encoder / Decoder so developers can turn text into Base64, and Base64 back into text, in the browser.</p>
+<p>Base64 is a way of writing binary data as plain text, using only letters, numbers and a few symbols. It is used in web development, in data transfer and in email (MIME), where raw binary data can cause problems. Base64 turns any bytes into 64 safe text characters, and this tool converts in both directions without anything leaving your browser.</p>
 <p>It runs on your device, so tokens and config strings you paste in are not sent to a server. Still, remember that Base64 is not encryption. Anyone can decode it, so do not use it to hide secrets.</p>
-
 <h2>Where Base64 Is Used</h2>
 <p>Small icons and config data are often put straight into HTML or CSS as data URIs, and that needs Base64. Using proper UTF-8 support stops special characters from getting damaged when you convert.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -227,7 +217,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Developer Reference Table</h2>
 <p>This table lists how Base64 conversion behaves:</p>
 <div class="table-responsive">
@@ -247,39 +236,39 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Base64 Tool</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Type or paste your text or Base64 string into the box.</p>
 <p><strong>Step 2:</strong> Click "Encode to Base64" or "Decode from Base64".</p>
 <p><strong>Step 3:</strong> Check the size details and padding in the results box.</p>
-
 <h2>Common Mistakes with Base64 Conversion</h2>
 <p>A common mistake is trying to decode a Base64 string that has invalid characters or the wrong padding. This gives an error.</p>
-
+<h2>Encoding Example and Size Cost</h2>
+<p>The text Hello, world (12 bytes) encodes to:</p><div class="formula-box">SGVsbG8sIHdvcmxk</div><p>That is 16 characters. Base64 maps every 3 bytes to 4 characters, so the output is about a third larger than the input, and a trailing = sign pads the last group when the length is not a multiple of 3. Decoding reverses the steps exactly, so nothing is lost.</p><p>Base64 is an encoding, not encryption. Anyone can decode it, so never use it to hide passwords or tokens.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is Base64 encoding used for?</h3>
 <p>Base64 turns binary or text data into plain ASCII characters, so it can be sent safely over channels that only handle text.</p>
 <h3>2. Is my input text transmitted or stored on an external server?</h3>
-<p>No. Encoding and decoding run in your browser and your data is not uploaded.</p>
+<p>No. The text is converted to and from Base64 on your device, so the content you paste is not sent to a server.</p>
 <h3>3. Why does Base64 increase file size?</h3>
 <p>Base64 encodes every 3 bytes of binary data into 4 characters of ASCII text, resulting in roughly a 33% expansion overhead.</p>
 <h3>4. What do the equal signs (=) at the end mean?</h3>
 <p>Equal signs are padding characters used to complete the final block of 4 characters when the input byte count is not divisible by 3.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Can Base64 encode emojis and other Unicode text?</h3>
+<p>Yes. Text is converted to UTF-8 bytes before Base64 encoding, so characters such as accented letters and emojis can be represented. When decoding, the bytes are interpreted as UTF-8 text; arbitrary binary data should be handled as bytes rather than assumed to be readable text.</p>
+<h3>6. Is Base64 a way to encrypt data?</h3>
+<p>No. It only changes how bytes are written as text. Anyone can reverse it, so it gives no secrecy.</p>
+<h3>7. Why does my Base64 end with equals signs?</h3>
+<p>They are padding. Base64 works in groups of three bytes, and one or two = signs fill the last group when the input does not divide evenly.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="url-encoder-decoder.html" style="color:var(--emerald);">URL Encoder / Decoder</a>, <a href="html-entity-encoder-decoder.html" style="color:var(--emerald);">HTML Entity Encoder / Decoder</a>, <a href="hash-generator.html" style="color:var(--emerald);">Cryptographic Hash Generator</a>, <a href="uuid-generator.html" style="color:var(--emerald);">UUID / GUID Generator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -304,10 +293,9 @@ Other Free Tools: <a href="url-encoder-decoder.html" style="color:var(--emerald)
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   encodeBase64();
@@ -405,6 +393,6 @@ function clearFields() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

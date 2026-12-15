@@ -59,28 +59,48 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How does case-insensitive line deduplication work?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "When you turn on case-insensitive matching, 'Apple' and 'apple' count as the same line."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does case-insensitive line deduplication work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you turn on case-insensitive matching, 'Apple' and 'apple' count as the same line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Redundancy Efficiency & Compression Analyzer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The analyzer shows how many duplicate lines, blank lines and filtered words were removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my text data stored or uploaded to external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything runs in your browser, so your text stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does removing duplicates keep the first occurrence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the first copy stays and later repeats are dropped, so the order of your list is preserved unless you sort it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I clean a comma-separated list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Change the delimiter to comma, run the clean-up, and copy the result back out in the same format."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the Redundancy Efficiency & Compression Analyzer?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The analyzer shows how many duplicate lines, blank lines and filtered words were removed."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is my text data stored or uploaded to external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Everything runs in your browser, so your text stays on your device."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -233,13 +253,13 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <div class="content-section">
 <h2>Why Clean Up Your Lists?</h2>
 <p>When you collect email lists, keywords, URLs or code snippets from different places, they end up with duplicate lines, extra spaces and empty rows. Cleaning a long list by hand takes a long time and it is easy to miss something.</p>
-<p>I built this Line Deduplicator &amp; Text Cleaner to do the cleanup for you. Paste your list and it removes the duplicates and extra spaces in seconds. It runs in your browser, so your text is not uploaded.</p>
+<p>The Line Deduplicator &amp; Text Cleaner below runs entirely in your browser. Paste your list to remove duplicate lines and clean extra spaces without uploading the text.</p>
 <h2>Case Matching and Keyword Filtering</h2>
 <p>Basic tools often treat 'Apple' and 'apple' as different lines, or cannot remove unwanted words from a list. This one can ignore capital letters, split lists by new lines, commas or semicolons, number the lines, and filter out words you do not want.</p>
 <p>I also added a <strong>Redundancy Efficiency &amp; Compression Analyzer</strong>. It tells you how many duplicate lines, filtered words and extra spaces were removed, so you can see exactly what changed.</p>
 
 <h2>The Text Sanitization &amp; Compression Formulas</h2>
-<p>To check the numbers yourself, these are the formulas I use:</p>
+<p>To check the numbers yourself, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Core Text Sanitization &amp; Efficiency Formulas:</strong>
 1. Compression Ratio (%) = ((Initial Line Count - Cleaned Line Count) / Initial Line Count) * 100
@@ -290,6 +310,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is forgetting to enable case-insensitive matching when deduplicating lists containing mixed capitalization, resulting in missed duplicate entries.</p>
 
+<h2>Cleaning a List: Before and After</h2>
+<p>Paste these six lines:</p><div class="formula-box">anna@example.com<br>bilal@example.com<br>anna@example.com<br>sara@example.com<br>bilal@example.com<br>anna@example.com</div><p>Three addresses repeat. After deduplication four lines are gone and you keep three unique addresses: anna, bilal and sara. Sorting A to Z afterwards makes it easy to spot near-duplicates such as a typo in a domain. The delimiter option lets you work with comma, semicolon or pipe separated lists instead of one entry per line.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How does case-insensitive line deduplication work?</h3>
 <p>When you turn on case-insensitive matching, 'Apple' and 'apple' count as the same line.</p>
@@ -297,6 +320,12 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The analyzer shows how many duplicate lines, blank lines and filtered words were removed.</p>
 <h3>3. Is my text data stored or uploaded to external servers?</h3>
 <p>No. Everything runs in your browser, so your text stays on your device.</p>
+
+<h3>4. Does removing duplicates keep the first occurrence?</h3>
+<p>Yes, the first copy stays and later repeats are dropped, so the order of your list is preserved unless you sort it.</p>
+
+<h3>5. Can I clean a comma-separated list?</h3>
+<p>Yes. Change the delimiter to comma, run the clean-up, and copy the result back out in the same format.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="text-sorter.html" style="color:var(--emerald);">Text Line Sorter</a>, <a href="diff-checker.html" style="color:var(--emerald);">Text Diff Checker</a>, <a href="lorem-ipsum-generator.html" style="color:var(--emerald);">Lorem Ipsum Generator</a>, <a href="case-converter.html" style="color:var(--emerald);">Case Converter</a>

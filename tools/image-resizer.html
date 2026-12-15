@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators</title>
-<meta name="description" content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/image-resizer">
-<meta name="theme-color" content="#0F172A">
+<meta content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/image-resizer" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/image-resizer">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators">
-<meta name="twitter:description" content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/image-resizer" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators" name="twitter:title"/>
+<meta content="Resize and scale your images to exact pixel dimensions instantly in your browser with aspect ratio preservation and live pixel matrix auditing." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Image Resizer & Pixel Dimension Scaler | ToolAndCalculators">
-<meta property="og:description" content="Resize and scale your images to exact pixel dimensions instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Image Resizer &amp; Pixel Dimension Scaler | ToolAndCalculators" property="og:title"/>
+<meta content="Resize and scale your images to exact pixel dimensions instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -155,30 +152,26 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="drop-zone" onclick="document.getElementById('fileInput').click()">
 <strong>Click to browse or drop image here</strong>
 <p>Supports PNG, JPG, JPEG, WebP</p>
-<input type="file" id="fileInput" style="display:none" accept="image/*" onchange="handleFileSelect(event)">
+<input accept="image/*" id="fileInput" onchange="handleFileSelect(event)" style="display:none" type="file"/>
 </div>
-
 <div class="form-row">
 <div class="form-group">
 <label for="widthInput">Width (Pixels)</label>
-<input type="number" id="widthInput" value="1280" placeholder="Width in px" oninput="handleWidthChange()">
+<input id="widthInput" oninput="handleWidthChange()" placeholder="Width in px" type="number" value="1280"/>
 </div>
 <div class="form-group">
 <label for="heightInput">Height (Pixels)</label>
-<input type="number" id="heightInput" value="720" placeholder="Height in px" oninput="handleHeightChange()">
+<input id="heightInput" oninput="handleHeightChange()" placeholder="Height in px" type="number" value="720"/>
 </div>
 </div>
-
 <label class="checkbox-label">
-<input type="checkbox" id="aspectCheck" checked> Maintain Aspect Ratio
+<input checked="" id="aspectCheck" type="checkbox"/> Maintain Aspect Ratio
 </label>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="triggerResizeDownload()">Download Resized Image</button>
 <button class="calc-btn btn-secondary" onclick="resetResizer()">Reset</button>
 </div>
 </div>
-
 <div class="unique-box">
 <h3>Live Canvas Pixel Matrix &amp; Aspect Ratio Checker</h3>
 <p>These results update as you type:</p>
@@ -200,7 +193,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Resizer Status: Ready. Enter custom dimensions or upload an image to inspect live pixel matrices.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -213,12 +205,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Resizing Images for the Web and Social Media</h2>
-<p>Getting the size of an image right matters on websites, apps and social media. Huge images waste data and break layouts, while scaling an image the wrong way makes it blurry or stretched. I built this Image Resizer to help designers, creators and developers set exact pixel sizes in the browser.</p>
+<p>Getting the size of an image right matters on websites, apps and social media. Huge images waste data and break layouts, while scaling an image the wrong way makes it blurry or stretched. The Image Resizer below runs entirely in your browser.</p>
 <p>The resizing runs on your device using your browser's canvas feature, so your image is not uploaded to any server.</p>
-
 <h2>Why Keep the Aspect Ratio?</h2>
 <p>Keeping the aspect ratio means the width and height change together. That stops people and objects in the photo from looking stretched or squashed.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -235,7 +225,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Image Size Guide</h2>
 <p>This table lists common ways images are scaled:</p>
 <div class="table-responsive">
@@ -254,16 +243,16 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Image Resizer</h2>
 <p>It only takes a few steps:</p>
 <p><strong>Step 1:</strong> Upload your image with the drop zone, or leave the default size.</p>
 <p><strong>Step 2:</strong> Enter the width and height you want in pixels.</p>
 <p><strong>Step 3:</strong> Check the megapixels and orientation in the results box, then download.</p>
-
 <h2>Common Mistakes with Image Scaling</h2>
 <p>A common mistake is shrinking an image with CSS without changing the actual file. The browser still downloads the full-size image, which slows the page down.</p>
-
+<h2>Resizing Examples With the Numbers</h2>
+<p>A phone photo of 4000 × 3000 pixels has a 4:3 ratio. If you lock the ratio and set the width to 1200, the height becomes 1200 × 3 ÷ 4 = 900. The new image has 1,080,000 pixels instead of 12,000,000, which is 9% of the original, so the file is much smaller too.</p>
+<p>For a 1080 × 1080 Instagram post from the same photo, resize to a height of 1080 first (the width becomes 1440), then crop the sides in another editor. Setting both numbers to 1080 without cropping would squash the picture.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is an Image Resizer?</h3>
 <p>An image resizer changes the width and height of a picture in pixels.</p>
@@ -273,20 +262,21 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <p>Keeping the aspect ratio stops the picture from looking stretched, because width and height change together.</p>
 <h3>4. How does the live pixel matrix auditor work?</h3>
 <p>It works out the megapixels, the scale and the orientation from the size you enter.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Does resizing preserve the original image quality?</h3>
+<p>Not always. Reducing dimensions discards pixels, while enlarging an image requires the browser to interpolate new pixels and can make it look soft. The resizer changes dimensions; it does not restore detail that was not present in the source image.</p>
+<h3>6. Why does my image look blurry after enlarging it?</h3>
+<p>Making an image bigger forces the browser to invent pixels between the real ones. Resize down where you can, and start from the largest original.</p>
+<h3>7. What size should a blog image be?</h3>
+<p>About 1200 to 1600 pixels wide covers most layouts, including high resolution screens. Anything wider only adds file size.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="jpg-pdf-converter.html" style="color:var(--emerald);">JPG / PDF Converter Suite</a>, <a href="pdf-compressor.html" style="color:var(--emerald);">PDF Compressor</a>, <a href="pdf-merge-split.html" style="color:var(--emerald);">PDF Merge &amp; Split Tool</a>, <a href="image-compressor.html" style="color:var(--emerald);">Image Compressor</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -311,10 +301,9 @@ Other Free Tools: <a href="jpg-pdf-converter.html" style="color:var(--emerald);"
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 let originalImage = null;
 let originalAspect = 1280 / 720;
@@ -439,6 +428,6 @@ function resetResizer() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

@@ -1,38 +1,35 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online JPG / PDF Converter Suite | ToolAndCalculators</title>
-<meta name="description" content="Convert and combine multiple JPG, PNG, or image files into professional PDF documents instantly in your browser with live payload and layout auditing.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/jpg-pdf-converter">
-<meta name="theme-color" content="#0F172A">
+<meta content="Convert and combine multiple JPG, PNG, or image files into professional PDF documents instantly in your browser with live payload and layout auditing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/jpg-pdf-converter" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/jpg-pdf-converter">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online JPG / PDF Converter Suite | ToolAndCalculators">
-<meta name="twitter:description" content="Convert and combine multiple JPG, PNG, or image files into professional PDF documents instantly in your browser with live payload and layout auditing.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/jpg-pdf-converter" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online JPG / PDF Converter Suite | ToolAndCalculators" name="twitter:title"/>
+<meta content="Convert and combine multiple JPG, PNG, or image files into professional PDF documents instantly in your browser with live payload and layout auditing." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online JPG / PDF Converter Suite | ToolAndCalculators">
-<meta property="og:description" content="Convert and combine multiple images into professional PDF documents instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online JPG / PDF Converter Suite | ToolAndCalculators" property="og:title"/>
+<meta content="Convert and combine multiple images into professional PDF documents instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <!-- Include jsPDF Library for Real PDF Generation -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,7 +62,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -135,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -156,33 +152,30 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="drop-zone" onclick="document.getElementById('fileInput').click()">
 <strong>Click to browse or drop images here</strong>
 <p>Supports JPG, JPEG, PNG, WebP (Multiple Selection Enabled)</p>
-<input type="file" id="fileInput" style="display:none" accept="image/*" multiple onchange="handleFilesSelect(event)">
+<input accept="image/*" id="fileInput" multiple="" onchange="handleFilesSelect(event)" style="display:none" type="file"/>
 </div>
-
 <div class="form-row">
 <div class="form-group">
 <label for="orientationSelect">Page Orientation</label>
 <select id="orientationSelect" onchange="updatePdfMetrics()">
-<option value="Portrait" selected>Portrait</option>
+<option selected="" value="Portrait">Portrait</option>
 <option value="Landscape">Landscape</option>
 </select>
 </div>
 <div class="form-group">
 <label for="sizeSelect">Page Size</label>
 <select id="sizeSelect" onchange="updatePdfMetrics()">
-<option value="A4 Standard" selected>A4 Standard (210x297mm)</option>
+<option selected="" value="A4 Standard">A4 Standard (210x297mm)</option>
 <option value="Letter">US Letter (8.5x11in)</option>
 <option value="Legal">US Legal (8.5x14in)</option>
 </select>
 </div>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="triggerPdfConversion()">Convert to PDF &amp; Download</button>
 <button class="calc-btn btn-secondary" onclick="resetPdfSuite()">Reset</button>
 </div>
 </div>
-
 <div class="unique-box">
 <h3>Live Document Assembly &amp; PDF Payload Checker</h3>
 <p>These results update as you type:</p>
@@ -204,7 +197,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Suite Status: Ready. Upload image files to begin live PDF assembly and payload auditing.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -217,12 +209,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Turning Images into a PDF</h2>
-<p>Sometimes you need to put several photos, scans, receipts or graphics into one PDF, for example to send a portfolio, an invoice or a report. I built this JPG / PDF Converter Suite so you can do that quickly in your browser, with no heavy software.</p>
+<p>Sometimes you need to put several photos, scans, receipts or graphics into one PDF, for example to send a portfolio, an invoice or a report. The suite below builds a PDF from your images right in the browser, with no heavy software.</p>
 <p>Many online converters make you upload your photos to their servers. That is a problem for private pictures and documents. This tool builds the PDF on your own device using JavaScript, so your images are not uploaded to our servers.</p>
-
 <h2>Why Building the PDF in Your Browser Helps</h2>
 <p>There is no upload queue, no server size limit and no third party that could log your files.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -240,7 +230,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>PDF Layout Guide</h2>
 <p>Here is a quick reference for common PDF page sizes and layout settings:</p>
 <div class="table-responsive">
@@ -259,39 +248,37 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the PDF Converter Suite</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Click the drop zone and choose the image files you want from your device.</p>
 <p><strong>Step 2:</strong> Choose Portrait or Landscape and the page size.</p>
 <p><strong>Step 3:</strong> Check the number of files and the estimated size in the results box, then download.</p>
-
 <h2>Common Mistakes with Image Document Assembly</h2>
 <p>One thing people often get wrong is mixing portrait and landscape images without sorting them first. This can leave uneven white space on some pages.</p>
-
+<h2>Making a Clean Image PDF</h2>
+<p>Order the pictures before you add them, and rotate any that came out sideways. Photos straight from a phone camera are large, so resize or compress them first if the PDF has to fit an email limit. Ten 4 MB photos make a PDF of roughly 40 MB, while the same photos resized to 1600 pixels wide might total about 5 MB.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. How do I convert multiple JPG files into a single PDF?</h3>
-<p>Add your images to the drop zone, choose your layout, and click "Convert to PDF & Download".</p>
+<p>Add your images to the drop zone, choose your layout, and click "Convert to PDF &amp; Download".</p>
 <h3>2. Are my uploaded images or documents stored on an external server?</h3>
 <p>No. The PDF is built in your browser and your images are not uploaded.</p>
 <h3>3. Can I convert images offline without an internet connection?</h3>
 <p>Yes, once the page has loaded. The work runs on your device and does not need a server.</p>
 <h3>4. How does the live document payload auditor work?</h3>
 <p>It counts your files and estimates the size of the finished PDF as you add them.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Does converting a scanned image to PDF make its text searchable?</h3>
+<p>No. This tool places the selected images onto PDF pages; it does not run optical character recognition (OCR). The PDF may contain page images rather than selectable text. Use an OCR tool if you need searchable or copyable text.</p>
+<h3>6. Does the PDF keep the original image quality?</h3>
+<p>The images are placed as they are, so detail is kept. File size can be large, which is why resizing first is a good idea.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="pdf-compressor.html" style="color:var(--emerald);">PDF Compressor</a>, <a href="pdf-merge-split.html" style="color:var(--emerald);">PDF Merge &amp; Split Tool</a>, <a href="pdf-word-converter.html" style="color:var(--emerald);">PDF / Word Document Converter</a>, <a href="image-resizer.html" style="color:var(--emerald);">Image Resizer</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -316,10 +303,9 @@ Other Free Tools: <a href="pdf-compressor.html" style="color:var(--emerald);">PD
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 let uploadedFilesList = [];
 
@@ -434,6 +420,6 @@ function resetPdfSuite() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Social Media Caption &amp; Hashtag Generator | ToolAndCalculators</title>
-<meta name="description" content="Generate engaging social media captions, hook lines, and optimized hashtags instantly with live platform character limit and density auditing.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/social-caption-generator">
-<meta name="theme-color" content="#0F172A">
+<meta content="Generate engaging social media captions, hook lines, and optimized hashtags instantly with live platform character limit and density auditing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/social-caption-generator" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/social-caption-generator">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Social Media Caption &amp; Hashtag Generator | ToolAndCalculators">
-<meta name="twitter:description" content="Generate engaging social media captions, hook lines, and optimized hashtags instantly with live platform character limit and density auditing.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/social-caption-generator" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Social Media Caption &amp; Hashtag Generator | ToolAndCalculators" name="twitter:title"/>
+<meta content="Generate engaging social media captions, hook lines, and optimized hashtags instantly with live platform character limit and density auditing." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Social Media Caption & Hashtag Generator | ToolAndCalculators">
-<meta property="og:description" content="Generate platform-optimized social media captions securely in your browser client-side.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Social Media Caption &amp; Hashtag Generator | ToolAndCalculators" property="og:title"/>
+<meta content="Generate platform-optimized social media captions securely in your browser client-side." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -132,12 +129,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -152,9 +149,8 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-box">
 <div class="form-group">
 <label for="postTopic">Post Topic / Description</label>
-<input type="text" id="postTopic" value="Launching our new web development tools" placeholder="e.g., Summer sale announcement, podcast episode release..." oninput="generateSocialCopy()">
+<input id="postTopic" oninput="generateSocialCopy()" placeholder="e.g., Summer sale announcement, podcast episode release..." type="text" value="Launching our new web development tools"/>
 </div>
-
 <div class="form-group">
 <label for="socialPlatform">Social Platform</label>
 <select id="socialPlatform" onchange="generateSocialCopy()">
@@ -164,7 +160,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <option value="Facebook">Facebook</option>
 </select>
 </div>
-
 <div class="form-group">
 <label for="captionStyle">Caption Tone &amp; Style</label>
 <select id="captionStyle" onchange="generateSocialCopy()">
@@ -174,22 +169,17 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <option value="Promotional">Promotional &amp; Direct</option>
 </select>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="generateSocialCopy()">Generate Social Copy</button>
 <button class="calc-btn btn-secondary" onclick="copySocialCopy()">Copy Caption</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Generated Caption</label></div>
 <div class="output-display" id="captionOutput">Loading...</div>
-
 <div class="output-header"><label>Optimized Hashtags</label></div>
 <div class="output-display" id="hashtagOutput" style="min-height:50px;">Loading...</div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Platform Compliance &amp; Hashtag Density Checker</h3>
 <p>These results update as you type:</p>
@@ -211,7 +201,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Auditor Active: Caption successfully optimized for Instagram platform constraints.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -224,12 +213,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Writing Social Media Captions and Hashtags</h2>
-<p>A great photo or video is not enough on social media. Your caption and hashtags help people find your post and decide whether to like, comment or share. I built this Social Media Caption &amp; Hashtag Generator to help creators, business owners and marketers write engaging captions quickly.</p>
+<p>A great photo or video is not enough on social media. Your caption and hashtags help people find your post and decide whether to like, comment or share. The generator below drafts captions and hashtags shaped for each platform.</p>
 <p>Each platform has its own style. Instagram likes visual stories and emojis, LinkedIn likes professional insight, and Twitter needs short, punchy lines. Matching your caption to the platform helps your post reach more people.</p>
-
 <h2>Tone and Hashtags</h2>
 <p>The right number of hashtags helps people find your post without looking spammy. A clear call to action, such as asking a question or inviting people to visit your link, encourages comments, shares and clicks.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -247,7 +234,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Platform Limits Guide</h2>
 <p>Use this table as a quick guide to the character limits and tips for each platform:</p>
 <div class="table-responsive">
@@ -267,16 +253,15 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Social Caption Generator</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Enter your post topic or a short description.</p>
 <p><strong>Step 2:</strong> Choose the platform and the tone you want.</p>
 <p><strong>Step 3:</strong> Check the character count, platform limit and hashtag count in the results box.</p>
-
 <h2>Common Mistakes with Social Media Copywriting</h2>
 <p>A common mistake is adding dozens of hashtags that have nothing to do with the post, or going over the character limit of the platform. Both can hurt your reach.</p>
-
+<h2>Anatomy of a Caption</h2>
+<p>Most captions that work have three parts: a first line that makes someone stop, one or two lines of detail, and a clear ask. For a bakery post: "Our sourdough sells out by 10 a.m. (first line). Today there are twelve loaves, baked with a 48-hour ferment (detail). Reserve yours in the comments (ask)." Add three to five relevant hashtags at the end rather than twenty unrelated ones.</p><p>Instagram captions can be longer and more personal, LinkedIn rewards a point of view, and X needs a single sharp sentence. Edit the generated text so it sounds like you.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. Are my social captions stored on an external server?</h3>
 <p>No. Everything runs in your browser and nothing is sent anywhere.</p>
@@ -286,20 +271,19 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <p>Too many hashtags look spammy and can reduce your reach. The checker suggests a sensible number for each platform.</p>
 <h3>4. Can I customize the tone of my captions?</h3>
 <p>Yes. You can switch between engaging, professional, punchy and promotional styles.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Are the platform character limits and hashtag rules updated live?</h3>
+<p>No. The tool uses limits and guidance stored in its page code. Social platforms can change character limits, display behavior and hashtag recommendations, so check the current platform rules before publishing time-sensitive content.</p>
+<h3>6. How many hashtags should I use?</h3>
+<p>A few relevant ones usually do better than a long list. Pick tags that describe the post and that people actually search for.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="text-analyzer.html" style="color:var(--emerald);">All-in-One Text Analyzer</a>, <a href="case-converter.html" style="color:var(--emerald);">Case Converter</a>, <a href="line-deduper.html" style="color:var(--emerald);">Line Deduplicator &amp; Space Cleaner</a>, <a href="youtube-title-generator.html" style="color:var(--emerald);">YouTube Title &amp; Description Generator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -324,10 +308,9 @@ Other Free Tools: <a href="text-analyzer.html" style="color:var(--emerald);">All
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   generateSocialCopy();
@@ -343,7 +326,7 @@ function generateSocialCopy() {
   let hashtags = "";
 
   if (style === "Engaging") {
-    caption = `🚀 Big things are happening with ${topic}!\n\nWe've been working behind the scenes to bring you something truly exceptional. Whether you are scaling up or streamlining your workflow, this changes everything.\n\n👇 Drop your thoughts in the comments below and let us know what you think!`;
+    caption = `🚀 Big things are happening with ${topic}!\n\nWe've been working behind the scenes to bring you something truly exceptional. When you are scaling up or streamlining your workflow, this changes everything.\n\n👇 Drop your thoughts in the comments below and let us know what you think!`;
   } else if (style === "Professional") {
     caption = `In an evolving digital landscape, efficiency is key. We are proud to announce ${topic}.\n\nDesigned for modern professionals seeking scale, reliability, and precision. Explore how this innovative approach transforms everyday execution.\n\nRead more via the link in our bio.`;
   } else if (style === "Punchy") {
@@ -408,6 +391,6 @@ function copySocialCopy() {
   });
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

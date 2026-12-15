@@ -42,42 +42,56 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How is monthly loan EMI calculated between start and end dates?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The loan tenure in months is automatically calculated from your selected start and end dates, and EMI is computed using the standard formula: EMI = [P * r * (1 + r)^n] / [(1 + r)^n - 1]."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is monthly loan EMI calculated between start and end dates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The loan tenure in months is automatically calculated from your selected start and end dates, and EMI is computed using the standard formula: EMI = [P * r * (1 + r)^n] / [(1 + r)^n - 1]."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do extra monthly prepayments save interest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Extra payments reduce the amount you owe faster, so you pay less interest and finish the loan sooner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my loan details stored on external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All financial calculations happen in your browser, so your data stays private."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download my loan amortization schedule as a CSV file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, our tool includes a built-in CSV export button that generates your month-by-month payment breakdown with exact start and end dates in seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this tool account for varying month lengths in amortization?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The schedule lists each monthly payment from your start date to your end date."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does paying extra reduce my EMI or my tenure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends on the lender. Many keep the EMI and shorten the tenure, which saves the most interest. Ask before you prepay."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "How do extra monthly prepayments save interest?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Extra payments reduce the amount you owe faster, so you pay less interest and finish the loan sooner."
-    }
-  },{
-    "@type": "Question",
-    "name": "Are my loan details stored on external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. All financial calculations happen in your browser, so your data stays private."
-    }
-  },{
-    "@type": "Question",
-    "name": "Can I download my loan amortization schedule as a CSV file?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, our tool includes a built-in CSV export button that generates your month-by-month payment breakdown with exact start and end dates in seconds."
-    }
-  },{
-    "@type": "Question",
-    "name": "Does this tool account for varying month lengths in amortization?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The schedule lists each monthly payment from your start date to your end date."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -208,7 +222,7 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 </div>
 <div class="content-section">
 <h2>How a Loan EMI Works</h2>
-<p>Before I take a mortgage, car loan or personal loan, I want to know my monthly payment (the EMI, or Equated Monthly Installment). It also helps to see how much of each payment goes to the loan itself and how much goes to interest.</p>
+<p>Before you take a mortgage, car loan or personal loan, it helps to know your monthly payment (the EMI, or Equated Monthly Installment). It also helps to see how much of each payment goes to the loan itself and how much goes to interest.</p>
 <p>This Loan EMI Calculator works out your monthly payment in seconds. Enter the loan amount, yearly interest rate, start date and end date, and you get the payment and the length of the loan.</p>
 <h2>Extra Prepayment Savings Calculator</h2>
 <p>Most loan calculators only show the normal payment. But paying a little extra each month can cut your total cost a lot. With the prepayment option, you enter an extra monthly amount and see how many months you save and how much interest you avoid.</p>
@@ -270,7 +284,7 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 <h2>Practical Worked Examples</h2>
 <p>Here are two real examples of how loan payments work:</p>
 <ul>
-<li><strong>Example 1 (Standard Auto Loan):</strong> When I borrow $100,000 at 7% annual interest from Nov 2026 to Nov 2031 (60 months), the monthly EMI is $1,980.12, totaling $118,807.20 with $18,807.20 in total interest. Adding an extra $150 monthly prepayment cuts several months off the tenure and saves hundreds in interest.</li>
+<li><strong>Example 1 (Standard Auto Loan):</strong> If you borrow $100,000 at 7% annual interest from Nov 2026 to Nov 2031 (60 months), the monthly EMI is $1,980.12, totaling $118,807.20 with $18,807.20 in total interest. Adding an extra $150 monthly prepayment cuts several months off the tenure and saves hundreds in interest.</li>
 <li><strong>Example 2 (Personal Loan):</strong> If I borrow $50,000 at 5% annual interest over a 36-month span, the monthly EMI comes out to $1,498.54, resulting in total interest of $3,947.44.</li>
 </ul>
 <h2>Financial Benchmark Reference Table</h2>
@@ -307,6 +321,9 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 <p>Homebuyers use it to see what they can afford, car buyers use it to plan their financing, and financial planners use it to show clients how a loan is paid off.</p>
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is mixing up the yearly interest rate and the monthly rate. Another is forgetting how much extra payments reduce the loan balance.</p>
+<h2>A Second Example: A 5-Year Loan at 10%</h2>
+<p>A 500,000 loan at 10% a year over 60 months has a monthly rate of 10 ÷ 12 = 0.8333%. The EMI is 10,623.52, so you pay 637,411.34 in total, of which 137,411.34 is interest. In the first month, interest is 4,166.67 and only 6,456.86 reduces the loan. As the balance falls, a bigger share of each payment goes to the loan. Choosing a shorter tenure raises the EMI but cuts the total interest.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How is monthly loan EMI calculated between start and end dates?</h3>
 <p>The loan tenure in months is automatically calculated from your selected start and end dates, and EMI is computed using the standard formula: EMI = [P * r * (1 + r)^n] / [(1 + r)^n - 1].</p>
@@ -318,6 +335,9 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 <p>Yes, our tool includes a built-in CSV export button that generates your month-by-month payment breakdown with exact start and end dates in seconds.</p>
 <h3>5. Does this tool account for varying month lengths in amortization?</h3>
 <p>The schedule lists each monthly payment from your start date to your end date.</p>
+<h3>6. Does paying extra reduce my EMI or my tenure?</h3>
+<p>That depends on the lender. Many keep the EMI and shorten the tenure, which saves the most interest. Ask before you prepay.</p>
+
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="mortgage-calculator.html" style="color:var(--emerald);">Mortgage Calculator</a>, <a href="compound-interest-calculator.html" style="color:var(--emerald);">Compound Interest Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>, <a href="tip-calculator.html" style="color:var(--emerald);">Tip Calculator &amp; Bill Splitter</a>
 , <a href="break-even-calculator.html" style="color:var(--emerald);">Break-Even Calculator</a>, <a href="credit-card-payoff-calculator.html" style="color:var(--emerald);">Credit Card Payoff Calculator</a>, <a href="car-loan-vs-lease-calculator.html" style="color:var(--emerald);">Car Loan vs Lease Calculator</a></p>

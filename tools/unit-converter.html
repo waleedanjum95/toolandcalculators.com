@@ -42,28 +42,40 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How are metric and imperial units converted accurately?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The tool multiplies your value by a fixed conversion factor. For temperature, it uses the proper formula for each scale."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How are metric and imperial units converted accurately?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The tool multiplies your value by a fixed conversion factor. For temperature, it uses the proper formula for each scale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Planetary Gravity Weight Scaler feature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The gravity scaler shows roughly what you would weigh on other planets, based on each planet's surface gravity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my conversion inputs tracked or saved externally?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All computations run in your browser, so your data stays private."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do US and UK units share names but differ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Historic definitions diverged. A US gallon is smaller than an imperial gallon, and the same goes for pints, so always check which system a figure uses."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the Planetary Gravity Weight Scaler feature?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The gravity scaler shows roughly what you would weigh on other planets, based on each planet's surface gravity."
-    }
-  },{
-    "@type": "Question",
-    "name": "Are my conversion inputs tracked or saved externally?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. All computations run in your browser, so your data stays private."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -218,10 +230,10 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>Whenever I convert a recipe, check a product size or read an engineering spec, I want the numbers to be right. People have measured things in different ways for thousands of years, from ancient cubits to today's metric system, and we still live with a mix of them.</p>
 <p>That is why I use a reliable unit converter. This one handles length, weight, temperature, data size and speed, so you can switch between units without doing the math by hand.</p>
 <h2>The Planetary Gravity Weight Scaler</h2>
-<p>Most converters stop at units. I wanted to add something a little more fun, so I built the <strong>Planetary Gravity Weight Scaler</strong>. Your mass stays the same wherever you are, but your weight changes with the gravity of the planet you stand on.</p>
+<p>Most converters stop at units. I wanted to add something a little more fun, so It also includes the <strong>Planetary Gravity Weight Scaler</strong>. Your mass stays the same wherever you are, but your weight changes with the gravity of the planet you stand on.</p>
 <p>For example, gravity on Mars is about 38% of Earth's. Someone who weighs 70 kg on Earth would weigh about 26.6 kg there. On Jupiter, gravity is about 2.34 times stronger, so the same person would feel much heavier. It is a simple way to see how weight and mass are different.</p>
 <h2>The Conversion and Scaling Formulas</h2>
-<p>If you want to check a result by hand for length, mass, temperature, data or speed, these are the formulas I use:</p>
+<p>If you want to check a result by hand for length, mass, temperature, data or speed, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Conversion Formulas &amp; Base Factors:</strong>
 1. Length &amp; Mass (Linear Multiplicative Ratio):
@@ -310,6 +322,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>Engineers use unit converters for specs, students use them for physics and chemistry homework, travelers use them to understand road signs and weather reports, and anyone working with files uses them to compare sizes.</p>
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is mixing up imperial gallons and US gallons. Another is confusing Kelvin with Celsius or Fahrenheit when working with temperatures.</p>
+<h2>Three Conversions Worked Out</h2>
+<p>Temperature: 25 °C × 9 ÷ 5 + 32 = 77 °F, and going back, (98.6 − 32) × 5 ÷ 9 = 37 °C. Weight: 70 kg × 2.20462 = 154.3 lb. Volume: 1 US gallon is 3.785 litres, so a 12-gallon tank holds about 45.4 litres. A UK gallon is larger, at 4.546 litres, which is a common source of mix-ups in fuel economy figures.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How are metric and imperial units converted accurately?</h3>
 <p>The tool multiplies your value by a fixed conversion factor. For temperature, it uses the proper formula for each scale.</p>
@@ -317,6 +332,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The gravity scaler shows roughly what you would weigh on other planets, based on each planet's surface gravity.</p>
 <h3>3. Are my conversion inputs tracked or saved externally?</h3>
 <p>No. All computations run in your browser, so your data stays private.</p>
+<h3>4. Why do US and UK units share names but differ?</h3>
+<p>Historic definitions diverged. A US gallon is smaller than an imperial gallon, and the same goes for pints, so always check which system a figure uses.</p>
+
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>, <a href="crow-flies-distance-calculator.html" style="color:var(--emerald);">As the Crow Flies Distance Calculator</a>, <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>
 </p>

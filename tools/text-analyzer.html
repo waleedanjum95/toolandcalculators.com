@@ -64,28 +64,40 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "What metrics does the All-in-One Text Analyzer calculate?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It computes total words, unique words, characters with and without spaces, sentence counts, paragraph counts, and estimated reading time."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What metrics does the All-in-One Text Analyzer calculate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It computes total words, unique words, characters with and without spaces, sentence counts, paragraph counts, and estimated reading time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Readability & Lexical Complexity Inspector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The inspector shows your average sentence length, how many syllables your words have, and the reading grade level."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my text data stored or uploaded to external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The analysis runs in your browser, so your text stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do character counts include spaces?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both figures are shown. Most platform limits count spaces, so use the with-spaces number unless the rule says otherwise."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the Readability & Lexical Complexity Inspector?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The inspector shows your average sentence length, how many syllables your words have, and the reading grade level."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is my text data stored or uploaded to external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. The analysis runs in your browser, so your text stays on your device."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -220,14 +232,14 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 
 <div class="content-section">
 <h2>Why Analyze Your Writing?</h2>
-<p>Whether you write blog posts, ads, essays or reports, the numbers matter. Word count, paragraph length and reading time tell you if your writing suits its readers and the platform you are posting on.</p>
-<p>I built this All-in-One Text Analyzer to check these things quickly. Paste your text and the results show in seconds. It runs in your browser, so your drafts are not uploaded.</p>
+<p>When you write blog posts, ads, essays or reports, the numbers matter. Word count, paragraph length and reading time tell you if your writing suits its readers and the platform you are posting on.</p>
+<p>The All-in-One Text Analyzer below runs entirely in your browser. Paste your text to see word, character, sentence and readability estimates without uploading your draft.</p>
 <h2>Readability Check</h2>
 <p>A normal word counter only gives you totals. It does not tell you if your sentences are hard to follow. Long, tangled sentences lose readers, while clear, balanced ones are easier to understand.</p>
 <p>I also added the <strong>Readability &amp; Lexical Complexity Inspector</strong>. It shows your average sentence length, how many long or complex words you use, and an approximate reading grade level.</p>
 
 <h2>The Text Analysis &amp; Complexity Formulas</h2>
-<p>To see how the readability numbers are worked out, these are the formulas I use:</p>
+<p>To see how the readability numbers are worked out, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Core Text Analysis Formulas:</strong>
 1. Reading Time (Minutes) = Total Word Count / 200 (assuming average reading speed of 200 WPM)
@@ -277,6 +289,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is writing very long sentences with no paragraph breaks. Readers tend to leave pages like that.</p>
 
+<h2>Reading the Numbers</h2>
+<p>Reading time is words divided by words per minute. A 1,000-word article takes 5 minutes at 200 words per minute and 4 minutes at 250. Average sentence length is words divided by sentences, so 120 words in 8 sentences is 15 words per sentence, which is comfortable to read. Once the average climbs past 25, split some sentences.</p><p>Character counts matter for limits such as a 160-character meta description or a 280-character post, so check the count with and without spaces against the rule you need.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. What metrics does the All-in-One Text Analyzer calculate?</h3>
 <p>It computes total words, unique words, characters with and without spaces, sentence counts, paragraph counts, and estimated reading time.</p>
@@ -284,6 +299,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The inspector shows your average sentence length, how many syllables your words have, and the reading grade level.</p>
 <h3>3. Is my text data stored or uploaded to external servers?</h3>
 <p>No. The analysis runs in your browser, so your text stays on your device.</p>
+
+<h3>4. Do character counts include spaces?</h3>
+<p>Both figures are shown. Most platform limits count spaces, so use the with-spaces number unless the rule says otherwise.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="case-converter.html" style="color:var(--emerald);">Case Converter</a>, <a href="line-deduper.html" style="color:var(--emerald);">Line Deduplicator &amp; Space Cleaner</a>, <a href="text-sorter.html" style="color:var(--emerald);">Text Line Sorter</a>, <a href="social-caption-generator.html" style="color:var(--emerald);">Social Caption &amp; Hashtag Generator</a>

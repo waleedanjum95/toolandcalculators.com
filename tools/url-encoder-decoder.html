@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online URL Encoder &amp; Decoder | ToolAndCalculators</title>
-<meta name="description" content="Encode URLs into safe percent-encoded character strings or decode percent-encoded URLs back to plain text instantly with live character auditing.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/url-encoder-decoder">
-<meta name="theme-color" content="#0F172A">
+<meta content="Encode URLs into safe percent-encoded character strings or decode percent-encoded URLs back to plain text instantly with live character auditing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/url-encoder-decoder" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/url-encoder-decoder">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online URL Encoder &amp; Decoder | ToolAndCalculators">
-<meta name="twitter:description" content="Encode URLs into safe percent-encoded character strings or decode percent-encoded URLs back to plain text instantly with live character auditing.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/url-encoder-decoder" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online URL Encoder &amp; Decoder | ToolAndCalculators" name="twitter:title"/>
+<meta content="Encode URLs into safe percent-encoded character strings or decode percent-encoded URLs back to plain text instantly with live character auditing." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online URL Encoder & Decoder | ToolAndCalculators">
-<meta property="og:description" content="Encode and decode URLs instantly in your browser with live character auditing.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online URL Encoder &amp; Decoder | ToolAndCalculators" property="og:title"/>
+<meta content="Encode and decode URLs instantly in your browser with live character auditing." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -154,23 +151,19 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-box">
 <div class="form-group">
 <label for="urlInput">Input URL or Plain Text String</label>
-<textarea id="urlInput" placeholder="Type or paste your URL here..." oninput="handleUrlInput()">https://toolandcalculators.com/search?q=smart web tools &amp; kits</textarea>
+<textarea id="urlInput" oninput="handleUrlInput()" placeholder="Type or paste your URL here...">https://toolandcalculators.com/search?q=smart web tools &amp; kits</textarea>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="encodeUrlData()">Encode URL</button>
 <button class="calc-btn btn-secondary" onclick="decodeUrlData()">Decode URL</button>
 <button class="calc-btn btn-secondary" onclick="copyUrlOutput()">Copy Output</button>
 <button class="calc-btn btn-danger" onclick="clearUrlFields()">Clear</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Encoded / Decoded Result Output</label></div>
 <div class="output-display" id="urlOutput">Loading...</div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Percent-Encoding Overhead &amp; Reserved Character Checker</h3>
 <p>These results update as you type:</p>
@@ -192,7 +185,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Auditor Status: Ready. Enter text or URL to inspect percent-encoding metrics.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -205,12 +197,10 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Encoding and Decoding URLs</h2>
-<p>A web address can only contain a limited set of characters. Spaces, ampersands, question marks and non-English letters can break query parameters or cause errors on a server. Percent-encoding fixes this by replacing an unsafe character with a percent sign (%) and two hexadecimal digits. I built this URL Encoder / Decoder so developers and webmasters can encode and decode query strings in seconds, in the browser.</p>
+<p>A web address can only contain a limited set of characters. Spaces, ampersands, question marks and non-English letters can break query parameters or cause errors on a server. Percent-encoding fixes this by replacing an unsafe character with a percent sign (%) and two hexadecimal digits. Query strings only allow a limited set of characters, so anything else has to be percent-encoded. This tool does that and the reverse in your browser.</p>
 <p>It runs on your device, so query strings and tokens you paste in are not sent to a server.</p>
-
 <h2>Why Percent-Encoding Matters</h2>
 <p>If you do not encode user input in a query string, the link can break, and in some cases it can open the door to injection problems. Proper encoding helps the data arrive the way you meant it.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -227,7 +217,6 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>Developer Reference Table</h2>
 <p>This table lists the common characters and how they are encoded:</p>
 <div class="table-responsive">
@@ -247,39 +236,37 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the URL Tool</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Type or paste your URL or encoded string into the box.</p>
 <p><strong>Step 2:</strong> Click "Encode URL" or "Decode URL".</p>
 <p><strong>Step 3:</strong> Check the reserved character count and the size change in the results box.</p>
-
 <h2>Common Mistakes with URL Parameter Formatting</h2>
 <p>A common mistake is double-encoding a URL, for example turning an already encoded <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">%20</code> into <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">%2520</code>. This breaks the link or its parameters.</p>
-
+<h2>Encoding Example</h2>
+<p>The phrase coffee &amp; tea? 50% off cannot sit in a URL as it is. Encoded it becomes:</p><div class="formula-box">coffee%20%26%20tea%3F%2050%25%20off</div><p>Each space turns into %20, the &amp; into %26, the ? into %3F and the % sign into %25. Without this, the &amp; would be read as the start of a new parameter and the search would be cut short. Encode only the value, not the whole address, or you will break the https:// and the slashes.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is URL percent-encoding?</h3>
 <p>Percent-encoding replaces characters that are not allowed in a URL with a % sign and two hexadecimal digits.</p>
 <h3>2. Is my input URL stored or transmitted to an external server?</h3>
-<p>No. Encoding and decoding run in your browser and your data is not uploaded.</p>
+<p>No. The URL text is encoded or decoded locally in your browser; the input is not submitted to a remote service.</p>
 <h3>3. Why do spaces convert to %20 or plus (+) signs?</h3>
 <p>In standard URL encoding (RFC 3986), spaces are encoded as <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">%20</code>, while in application/x-www-form-urlencoded query strings, they are frequently represented as plus signs (<code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">+</code>).</p>
 <h3>4. How does the live reserved character auditor work?</h3>
 <p>It counts the unsafe characters and parameters in your text and shows how much longer the encoded version is.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes, it is free to use. There is nothing to download and no account to make.</p>
-
+<h3>5. Should I encode an entire URL or only its parameter values?</h3>
+<p>Usually encode individual query-parameter values, not the complete URL. This tool uses JavaScript encodeURIComponent/decodeURIComponent behavior, which is intended for a URI component. Encoding the whole address can also encode structural characters such as the colon and slashes.</p>
+<h3>6. Should a space be %20 or a plus sign?</h3>
+<p>Both appear. %20 is safe everywhere in a URL. A plus sign means a space only inside query strings in HTML form encoding.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="html-entity-encoder-decoder.html" style="color:var(--emerald);">HTML Entity Encoder / Decoder</a>, <a href="hash-generator.html" style="color:var(--emerald);">Cryptographic Hash Generator</a>, <a href="password-generator.html" style="color:var(--emerald);">Password Generator</a>, <a href="base64-encoder-decoder.html" style="color:var(--emerald);">Base64 Encoder / Decoder</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -304,10 +291,9 @@ Other Free Tools: <a href="html-entity-encoder-decoder.html" style="color:var(--
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   encodeUrlData();
@@ -403,6 +389,6 @@ function clearUrlFields() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

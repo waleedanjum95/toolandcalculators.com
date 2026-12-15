@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Robots.txt Generator &amp; Crawler Auditor | ToolAndCalculators</title>
-<meta name="description" content="Create optimized search engine bot crawling rules, sitemap directives, and AI scraper blocks instantly with live crawler collision and syntax auditing.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/robots-txt-generator">
-<meta name="theme-color" content="#0F172A">
+<meta content="Create optimized search engine bot crawling rules, sitemap directives, and AI scraper blocks instantly with live crawler collision and syntax auditing." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/robots-txt-generator" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/robots-txt-generator">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Robots.txt Generator &amp; Crawler Auditor | ToolAndCalculators">
-<meta name="twitter:description" content="Create optimized search engine bot crawling rules, sitemap directives, and AI scraper blocks instantly with live crawler collision and syntax auditing.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/robots-txt-generator" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Robots.txt Generator &amp; Crawler Auditor | ToolAndCalculators" name="twitter:title"/>
+<meta content="Create optimized search engine bot crawling rules, sitemap directives, and AI scraper blocks instantly with live crawler collision and syntax auditing." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Robots.txt Generator & Crawler Auditor | ToolAndCalculators">
-<meta property="og:description" content="Create optimized search engine bot crawling rules and sitemap directives instantly in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Robots.txt Generator &amp; Crawler Auditor | ToolAndCalculators" property="og:title"/>
+<meta content="Create optimized search engine bot crawling rules and sitemap directives instantly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -156,7 +153,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="form-group">
 <label for="botSelect">Target Search Bot (User-agent)</label>
 <select id="botSelect" onchange="generateRobots()">
-<option value="*" selected>All Robots (*)</option>
+<option selected="" value="*">All Robots (*)</option>
 <option value="Googlebot">Googlebot Only</option>
 <option value="GPTBot">GPTBot (OpenAI AI Scraper)</option>
 <option value="ClaudeBot">ClaudeBot (Anthropic AI)</option>
@@ -165,13 +162,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="form-group">
 <label for="crawlDelay">Crawl Delay (Seconds)</label>
 <select id="crawlDelay" onchange="generateRobots()">
-<option value="" selected>Default (No Delay)</option>
+<option selected="" value="">Default (No Delay)</option>
 <option value="5">5 Seconds</option>
 <option value="10">10 Seconds</option>
 </select>
 </div>
 </div>
-
 <div class="form-group">
 <label for="disallowInput">Disallow Paths (One path per line)</label>
 <textarea id="disallowInput" oninput="generateRobots()">/wp-admin/
@@ -179,17 +175,14 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 /cart/
 /checkout/</textarea>
 </div>
-
 <div class="form-group">
 <label for="allowInput">Allow Paths (Optional, one per line)</label>
 <textarea id="allowInput" oninput="generateRobots()">/wp-admin/admin-ajax.php</textarea>
 </div>
-
 <div class="form-group">
 <label for="sitemapInput">XML Sitemap URL</label>
-<input type="text" id="sitemapInput" value="https://toolandcalculators.com/sitemap.xml" placeholder="https://..." oninput="generateRobots()">
+<input id="sitemapInput" oninput="generateRobots()" placeholder="https://..." type="text" value="https://toolandcalculators.com/sitemap.xml"/>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Generated Robots.txt Code</label></div>
 <div class="output-display" id="robotsOutput">Loading...</div>
@@ -198,9 +191,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <button class="calc-btn btn-secondary" onclick="copyRobots()">Copy Robots.txt Code</button>
 </div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Crawler Collision &amp; Syntax Checker</h3>
 <p>These results update as you type:</p>
@@ -222,7 +213,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Optimal Configuration: Standard crawler directives compiled cleanly with no routing conflicts or collision risks.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -237,10 +227,8 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 <h2>What Is a Robots.txt File?</h2>
 <p>A robots.txt file is a plain text file placed in the root folder of your website. It tells crawlers, such as Googlebot, Bingbot and some AI bots, which pages or folders they may visit. A meta robots tag controls what happens to one page, while robots.txt controls crawling across your whole site.</p>
 <p>Setting it up well helps you use your crawl budget wisely. Search engines only spend a limited amount of time on each site. If you block admin folders, duplicate pages with parameters and login pages, crawlers can spend their time on the pages that matter.</p>
-
 <h2>Controlling AI Crawlers and Crawl Budget</h2>
 <p>Many site owners now want to control how AI bots use their content and bandwidth. You can add rules for user-agents like GPTBot or ClaudeBot in your robots.txt. Please remember that robots.txt is a request. Well-behaved crawlers follow it, but it cannot force a bot to obey, and it does not hide private pages.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -257,7 +245,6 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 </tbody>
 </table>
 </div>
-
 <h2>Crawler Directive Reference Table</h2>
 <p>This table lists the standard commands used in a robots.txt file:</p>
 <div class="table-responsive">
@@ -277,16 +264,15 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Robots.txt Generator</h2>
 <p>Here is how it works:</p>
 <p><strong>Step 1:</strong> Choose the bot (user-agent) you want to set rules for from the dropdown menu.</p>
 <p><strong>Step 2:</strong> Enter the paths you want to disallow and any sub-paths you want to allow.</p>
 <p><strong>Step 3:</strong> Add your XML sitemap URL, and check the conflict warnings in the results box.</p>
-
 <h2>Common Mistakes with Robots.txt Configuration</h2>
 <p>A common mistake is blocking CSS and JavaScript files, or leaving a global <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">Disallow: /</code> rule in place after you finish building the site. This can stop Googlebot from seeing your pages properly.</p>
-
+<h2>Example Files</h2>
+<p>The simplest useful file allows everything and points to the sitemap. This is what ToolAndCalculators itself uses:</p><div class="formula-box">User-agent: *<br/>Allow: /<br/><br/>Sitemap: https://toolandcalculators.com/sitemap.xml</div><p>To keep crawlers out of one folder, add a Disallow line:</p><div class="formula-box">User-agent: *<br/>Disallow: /admin/</div><p>robots.txt is a request, not a lock. Well-behaved crawlers respect it, but it does not protect private pages, and a blocked page can still appear in results if other sites link to it. Use a password or noindex for anything that must stay private.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is a Robots.txt file?</h3>
 <p>A robots.txt file is a text file that tells web crawlers which pages or files they can or cannot request from your site.</p>
@@ -296,20 +282,19 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 <p>No. Robots.txt prevents crawling, but if other sites link to the URL, Google may still index the page address without content snippets unless a <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">noindex</code> tag is used.</p>
 <h3>4. How does the live collision auditor work?</h3>
 <p>It checks your allow and disallow rules and warns you if they conflict or overlap.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes. It is completely free, and you do not need to sign up or create an account.</p>
-
+<h3>5. Can robots.txt force every bot to follow the rules?</h3>
+<p>No. Robots.txt is a voluntary crawling protocol for compliant crawlers. It does not authenticate bots, enforce access control or prevent a malicious crawler from requesting a URL. Protect private content with authentication or server-side access controls.</p>
+<h3>6. Where should the robots.txt file go?</h3>
+<p>At the root of your site, for example https://example.com/robots.txt. Crawlers do not look for it in subfolders.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="xml-sitemap-generator.html" style="color:var(--emerald);">XML Sitemap Generator</a>, <a href="schema-markup-generator.html" style="color:var(--emerald);">Schema Markup Generator</a>, <a href="htaccess-redirect-generator.html" style="color:var(--emerald);">.htaccess Redirect Generator</a>, <a href="canonical-url-generator.html" style="color:var(--emerald);">Canonical URL Generator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -334,10 +319,9 @@ Other Free Tools: <a href="xml-sitemap-generator.html" style="color:var(--emeral
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   generateRobots();
@@ -427,6 +411,6 @@ function copyRobots() {
   });
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

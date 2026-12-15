@@ -62,28 +62,48 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "What is natural numeric sorting in text lists?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Natural sorting reads the numbers inside text as numbers, so Item 2 comes before Item 10. Standard ASCII sorting does not."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is natural numeric sorting in text lists?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Natural sorting reads the numbers inside text as numbers, so Item 2 comes before Item 10. Standard ASCII sorting does not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the List Permutation & Line Entropy Inspector do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The inspector shows line counts, character counts and how mixed up your list is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my text data stored or uploaded to external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Sorting runs in your browser, so your text stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this text organizer to clean a list before importing it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sort the lines, switch on duplicate removal and copy the result. It is a quick way to tidy keyword, email or product lists before they go into another tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a list sorter and a text organizer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Here they are the same tool. It treats every line as one item, so any list you can paste with one entry per line can be sorted, reversed, shuffled or de-duplicated."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What does the List Permutation & Line Entropy Inspector do?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The inspector shows line counts, character counts and how mixed up your list is."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is my text data stored or uploaded to external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Sorting runs in your browser, so your text stays on your device."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -223,13 +243,13 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <div class="content-section">
 <h2>Why Sort Text Lines?</h2>
 <p>Lists need sorting more often than you might think. I sort keywords for SEO work, put log lines in order, tidy code imports and shuffle quiz questions. Doing it by hand takes forever.</p>
-<p>I built this Text Line Sorter &amp; List Organizer to do it in a click. It sorts hundreds of lines in seconds, right in your browser, so your text is not uploaded.</p>
+<p>The Text Line Sorter &amp; List Organizer below runs entirely in your browser. It sorts and organizes pasted lines without uploading your text.</p>
 <h2>Natural Number Sorting</h2>
 <p>Plain alphabetical sorting puts "10" before "2", because the character '1' comes before '2'. The <strong>Natural Numeric Sorting</strong> option fixes that, so Item 2, Item 10 and Item 20 come out in the order you would expect. You can also reverse a list, remove duplicates or shuffle it randomly.</p>
 <p>I also added the <strong>List Permutation &amp; Line Entropy Inspector</strong>. It shows how many lines you have, some character counts, and how mixed up the list is.</p>
 
 <h2>The Sorting &amp; Complexity Formulas</h2>
-<p>To see how sorting works behind the scenes, these are the formulas I use:</p>
+<p>To see how sorting works behind the scenes, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Core Sorting &amp; Complexity Formulas:</strong>
 1. Natural Numeric Comparison: Splits alphanumeric strings into alternating text and numeric chunks for correct math ordering.
@@ -280,6 +300,11 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is failing to enable natural numeric sorting when organizing numbered lists, which causes items like 'Item 10' to be placed right after 'Item 1'.</p>
 
+<h2>List Organizer in Practice: Three Real Jobs</h2>
+<p><strong>1. Numbered items.</strong> Paste Item 10, Item 2, item 1 and Item 20. Plain alphabetical order gives item 1, Item 10, Item 2, Item 20. With natural numeric sorting switched on you get item 1, Item 2, Item 10, Item 20, which is the order a person expects.</p>
+<p><strong>2. Keyword lists.</strong> Paste running shoes, trail running shoes, running shoes and Trail Running Shoes on separate lines. Turn on case-insensitive sorting and auto-remove duplicates and you are left with two lines: running shoes and trail running shoes.</p>
+<p><strong>3. Name lists.</strong> Sort a class or guest list A to Z, then use the reverse option if you need Z to A for a second table. Nothing is uploaded, so private lists stay in your browser.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is natural numeric sorting in text lists?</h3>
 <p>Natural sorting reads the numbers inside text as numbers, so Item 2 comes before Item 10. Standard ASCII sorting does not.</p>
@@ -287,6 +312,12 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The inspector shows line counts, character counts and how mixed up your list is.</p>
 <h3>3. Is my text data stored or uploaded to external servers?</h3>
 <p>No. Sorting runs in your browser, so your text stays on your device.</p>
+
+<h3>4. Can I use this text organizer to clean a list before importing it?</h3>
+<p>Yes. Sort the lines, switch on duplicate removal and copy the result. It is a quick way to tidy keyword, email or product lists before they go into another tool.</p>
+
+<h3>5. What is the difference between a list sorter and a text organizer?</h3>
+<p>Here they are the same tool. It treats every line as one item, so any list you can paste with one entry per line can be sorted, reversed, shuffled or de-duplicated.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="diff-checker.html" style="color:var(--emerald);">Text Diff Checker</a>, <a href="lorem-ipsum-generator.html" style="color:var(--emerald);">Lorem Ipsum Generator</a>, <a href="markdown-to-html-converter.html" style="color:var(--emerald);">Markdown to HTML Converter</a>, <a href="line-deduper.html" style="color:var(--emerald);">Line Deduplicator &amp; Space Cleaner</a>

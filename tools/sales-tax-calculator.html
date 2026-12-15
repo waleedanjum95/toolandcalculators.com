@@ -42,28 +42,40 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How is retail sales tax calculated on purchases?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Multiply the price by the tax rate and add the result to the price to get the total."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is retail sales tax calculated on purchases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply the price by the tax rate and add the result to the price to get the total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a cascading or compound sales tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cascading tax means a second tax or local charge is applied on top of a total that already includes the first tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my financial calculations saved on external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All computations run in your browser, so your data stays private."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the tax on my receipt differ by a cent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shops round tax per item or per receipt. Different rounding rules can create a one-cent gap."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is a cascading or compound sales tax?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Cascading tax means a second tax or local charge is applied on top of a total that already includes the first tax."
-    }
-  },{
-    "@type": "Question",
-    "name": "Are my financial calculations saved on external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. All computations run in your browser, so your data stays private."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -277,6 +289,9 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 <p>Online sellers use it to set up their checkout, accountants use it to check receipts with several taxes, and shoppers use it to see what they will really pay.</p>
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is assuming sales tax is the same in every city. Another is forgetting that a second tax on top of the first adds up.</p>
+<h2>Adding and Removing Sales Tax</h2>
+<p>At 8.25% tax, a $59.99 item carries $4.95 of tax, so the total is $64.94. To go backwards from the total, divide by 1.0825: 64.94 ÷ 1.0825 = $59.99. Subtracting 8.25% of the total would be wrong, because the tax was calculated on the smaller number. Rates vary by state, city and product, so use the rate printed on your receipt or from your tax authority.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. How is retail sales tax calculated on purchases?</h3>
 <p>Multiply the price by the tax rate and add the result to the price to get the total.</p>
@@ -284,6 +299,9 @@ Disclaimer: This calculator gives estimates only and is not financial, tax or le
 <p>Cascading tax means a second tax or local charge is applied on top of a total that already includes the first tax.</p>
 <h3>3. Are my financial calculations saved on external servers?</h3>
 <p>No. All computations run in your browser, so your data stays private.</p>
+<h3>4. Why does the tax on my receipt differ by a cent?</h3>
+<p>Shops round tax per item or per receipt. Different rounding rules can create a one-cent gap.</p>
+
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="tip-calculator.html" style="color:var(--emerald);">Tip Calculator &amp; Bill Splitter</a>, <a href="loan-emi-calculator.html" style="color:var(--emerald);">Loan EMI Calculator</a>, <a href="mortgage-calculator.html" style="color:var(--emerald);">Mortgage Calculator</a>, <a href="gst-calculator.html" style="color:var(--emerald);">GST Calculator</a>
 , <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="etsy-fee-calculator.html" style="color:var(--emerald);">Etsy Fee Calculator</a></p>

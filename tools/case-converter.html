@@ -64,28 +64,40 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "What text cases does the Case Converter support?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It supports UPPERCASE, lowercase, Title Case, Sentence case, camelCase, and alternating case transformations."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What text cases does the Case Converter support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It supports UPPERCASE, lowercase, Title Case, Sentence case, camelCase, and alternating case transformations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Semantic Case Mutation & Capitalization Inspector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The inspector shows how much of your text is in upper and lower case, and how much changed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my text data stored or uploaded to external servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Conversion runs in your browser, so your text stays on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Title Case capitalise every word?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This tool capitalises the first letter of each word. Style guides often keep short words like of or the lowercase, so check headings against your own guide."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the Semantic Case Mutation & Capitalization Inspector?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The inspector shows how much of your text is in upper and lower case, and how much changed."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is my text data stored or uploaded to external servers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Conversion runs in your browser, so your text stays on your device."
-    }
-  }]
+  ]
 }
 </script>
 <style>
@@ -199,13 +211,13 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <div class="content-section">
 <h2>Why Text Case Matters</h2>
 <p>Capital letters matter more than people think. Headlines look better in Title Case, programmers use camelCase for variable names, and sometimes you just need to fix text that was typed in all caps. Doing it by hand is slow.</p>
-<p>I built this Case Converter to do it in one click. It runs in your browser, so your drafts, code and private notes are not sent anywhere.</p>
+<p>The Case Converter below runs entirely in your browser, so your drafts, code and private notes are not sent to a server.</p>
 <h2>Capitalization Inspector</h2>
 <p>Most case converters just change the text. They do not tell you anything about it.</p>
-<p>So I added the <strong>Semantic Case Mutation &amp; Capitalization Inspector</strong>. It shows how many letters are upper and lower case, how many words there are, and how much of the text changed.</p>
+<p>The page also includes the <strong>Semantic Case Mutation &amp; Capitalization Inspector</strong>. It shows how many letters are upper and lower case, how many words there are, and how much of the text changed.</p>
 
 <h2>The Text Transformation &amp; Casing Formulas</h2>
-<p>To check the numbers yourself, these are the formulas I use:</p>
+<p>To check the numbers yourself, these are the formulas used:</p>
 <div class="formula-box">
 <strong>Core Text Transformation Formulas:</strong>
 1. Uppercase Ratio (%) = (Total Uppercase Characters / Total Alpha Characters) * 100
@@ -257,6 +269,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Mistakes to Watch Out For</h2>
 <p>A common mistake is leaving special characters in the text when you convert to something like camelCase. This can cause errors in code.</p>
 
+<h2>Conversion Examples</h2>
+<p>Starting from the text the quick brown fox: UPPERCASE gives THE QUICK BROWN FOX, Title Case gives The Quick Brown Fox, Sentence case gives The quick brown fox and camelCase gives theQuickBrownFox. iNVERSE cASE swaps the case of every letter, so Hello World becomes hELLO wORLD. Use camelCase for variable names in JavaScript, Title Case for headings and Sentence case for most body text.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. What text cases does the Case Converter support?</h3>
 <p>It supports UPPERCASE, lowercase, Title Case, Sentence case, camelCase, and alternating case transformations.</p>
@@ -264,6 +279,9 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>The inspector shows how much of your text is in upper and lower case, and how much changed.</p>
 <h3>3. Is my text data stored or uploaded to external servers?</h3>
 <p>No. Conversion runs in your browser, so your text stays on your device.</p>
+
+<h3>4. Does Title Case capitalise every word?</h3>
+<p>This tool capitalises the first letter of each word. Style guides often keep short words like of or the lowercase, so check headings against your own guide.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="line-deduper.html" style="color:var(--emerald);">Line Deduplicator &amp; Space Cleaner</a>, <a href="text-sorter.html" style="color:var(--emerald);">Text Line Sorter</a>, <a href="diff-checker.html" style="color:var(--emerald);">Text Diff Checker</a>, <a href="text-analyzer.html" style="color:var(--emerald);">All-in-One Text Analyzer</a>

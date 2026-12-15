@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online BMR &amp; TDEE Calorie Calculator | ToolAndCalculators</title>
-<meta name="description" content="Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) instantly in your browser to plan your weight goals.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/bmr-tdee-calculator">
-<meta name="theme-color" content="#0F172A">
+<meta content="Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) instantly in your browser to plan your weight goals." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/bmr-tdee-calculator" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/bmr-tdee-calculator">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online BMR &amp; TDEE Calorie Calculator | ToolAndCalculators">
-<meta name="twitter:description" content="Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) instantly in your browser to plan your weight goals.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/bmr-tdee-calculator" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online BMR &amp; TDEE Calorie Calculator | ToolAndCalculators" name="twitter:title"/>
+<meta content="Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) instantly in your browser to plan your weight goals." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online BMR & TDEE Calorie Calculator | ToolAndCalculators">
-<meta property="og:description" content="Calculate your daily calorie needs, BMR, and TDEE instantly in your browser with complete privacy.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online BMR &amp; TDEE Calorie Calculator | ToolAndCalculators" property="og:title"/>
+<meta content="Calculate your daily calorie needs, BMR, and TDEE instantly in your browser with complete privacy." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -130,12 +127,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -152,38 +149,35 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="form-group form-group-half">
 <label for="genderSelect">Gender</label>
 <select id="genderSelect">
-<option value="male" selected>Male</option>
+<option selected="" value="male">Male</option>
 <option value="female">Female</option>
 </select>
 </div>
 <div class="form-group form-group-half">
 <label for="ageInput">Age (Years)</label>
-<input type="number" id="ageInput" placeholder="e.g., 25" min="10" max="120">
+<input id="ageInput" max="120" min="10" placeholder="e.g., 25" type="number"/>
 </div>
 </div>
-
 <div class="form-row">
 <div class="form-group form-group-half">
 <label for="heightInput">Height (cm)</label>
-<input type="number" id="heightInput" placeholder="e.g., 175" min="50" max="250">
+<input id="heightInput" max="250" min="50" placeholder="e.g., 175" type="number"/>
 </div>
 <div class="form-group form-group-half">
 <label for="weightInput">Weight (kg)</label>
-<input type="number" id="weightInput" placeholder="e.g., 70" min="20" max="300">
+<input id="weightInput" max="300" min="20" placeholder="e.g., 70" type="number"/>
 </div>
 </div>
-
 <div class="form-group">
 <label for="activityLevel">Activity Level</label>
 <select id="activityLevel">
 <option value="1.2">Sedentary (Little or no exercise)</option>
 <option value="1.375">Lightly Active (Light exercise 1-3 days/week)</option>
-<option value="1.55" selected>Moderately Active (Moderate exercise 3-5 days/week)</option>
+<option selected="" value="1.55">Moderately Active (Moderate exercise 3-5 days/week)</option>
 <option value="1.725">Very Active (Hard exercise 6-7 days/week)</option>
 <option value="1.9">Super Active (Very hard exercise or physical job)</option>
 </select>
 </div>
-
 <div class="stats-grid" id="statsBox" style="display:none;">
 <div class="stat-card">
 <span>Basal Metabolic Rate (BMR)</span>
@@ -198,14 +192,11 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <strong id="goalResult">Maintain: 0 kcal</strong>
 </div>
 </div>
-
 <div class="btn-row" style="margin-top:20px;">
 <button class="calc-btn" onclick="calculateCalories()">Calculate Calories</button>
 <button class="calc-btn btn-secondary" onclick="clearCalculator()">Reset</button>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Metabolic Breakdown</h3>
 <p>This tool works out Mifflin-St Jeor metabolic metrics locally and projects target caloric goals for fat loss or muscle building in seconds.</p>
@@ -222,15 +213,13 @@ Calculator Status: Ready. Enter your biometrics and activity level to compute ca
 </div>
 </div>
 </div>
-  </div>
-  <div class="content-section">
+</div>
+<div class="content-section">
 <h2>Understanding BMR, TDEE and Daily Calories</h2>
 <p>Knowing how many calories your body burns each day is the starting point for managing your weight, whether you want to lose fat, build muscle or stay the same. Your Basal Metabolic Rate (BMR) is the energy your body needs just to stay alive at rest. Your Total Daily Energy Expenditure (TDEE) adds the calories you burn by moving, exercising and digesting food.</p>
-<p>I built this BMR &amp; TDEE Calorie Calculator using the Mifflin-St Jeor equation. It runs in your browser, so your age, height and weight are not sent to any server. The results are estimates.</p>
-
+<p>The BMR &amp; TDEE Calorie Calculator below runs in your browser; the age, height and weight you enter are not sent to a server. Results are estimates based on the equation and activity factor selected.</p>
 <h2>Understanding Activity Multipliers and Energy Expenditure</h2>
 <p>Your activity level makes a big difference to how many calories you burn. The table below shows the standard multipliers used to turn your BMR into your daily calorie needs.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -249,7 +238,6 @@ Calculator Status: Ready. Enter your biometrics and activity level to compute ca
 </tbody>
 </table>
 </div>
-
 <h2>Calorie Targets by Goal</h2>
 <p>This table shows sample calorie targets for different goals, based on your TDEE:</p>
 <div class="table-responsive">
@@ -269,40 +257,38 @@ Calculator Status: Ready. Enter your biometrics and activity level to compute ca
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Calorie Calculator</h2>
 <p>Using the calculator is simple:</p>
 <p><strong>Step 1:</strong> Choose your gender and enter your age in years.</p>
 <p><strong>Step 2:</strong> Enter your height in centimeters and your weight in kilograms.</p>
 <p><strong>Step 3:</strong> Pick your usual weekly activity level from the list.</p>
 <p><strong>Step 4:</strong> Click "Calculate Calories" to see your BMR, your TDEE and calorie targets for different goals.</p>
-
 <h2>Common Mistakes with Calorie Tracking</h2>
 <p>A mistake I see a lot is picking an activity level that is too high. This often leads to slower weight loss than expected. It is better to start with a lower estimate and adjust.</p>
-
+<h2>A Worked Example</h2>
+<p>For a 30-year-old woman weighing 65 kg and 165 cm tall, the Mifflin-St Jeor formula gives 10 × 65 + 6.25 × 165 − 5 × 30 − 161 = 1,370 calories a day at rest. At a moderate activity factor of 1.55, TDEE is about 2,124 calories per day (1,370.25 × 1.55 = 2,123.89, rounded to the nearest whole calorie). A 500-calorie subtraction gives a target of about 1,624 calories per day (2,123.89 − 500 = 1,623.89). That deficit is roughly half a kilogram of weight loss a week for many people, though results vary.</p><p>These are estimates. Do not eat below the amount your doctor or dietitian recommends, and speak to one before a major change in diet.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is the difference between BMR and TDEE?</h3>
 <p>BMR is the energy your body burns at rest. TDEE also includes the calories you burn moving, exercising and digesting food.</p>
 <h3>2. Is my personal health data saved or transmitted externally?</h3>
-<p>No. The calculation happens in your browser and your numbers are not sent anywhere.</p>
+<p>No. Age, height, weight and activity selections are processed in the browser and are not sent to an external server by this calculator.</p>
 <h3>3. How accurate is the Mifflin-St Jeor equation?</h3>
 <p>Studies suggest the Mifflin-St Jeor formula is one of the most reliable ways to estimate resting metabolic rate, but it is still an estimate.</p>
-<h3>4. Do I need to register an account to use this tool?</h3>
-<p>No. You do not need to sign up, and the tool is free.</p>
+<h3>4. Does the activity multiplier change my BMR?</h3>
+<p>No. BMR is estimated from the Mifflin–St Jeor equation using your age, height, weight and the selected sex constant. The activity multiplier is applied afterward to estimate TDEE, which includes typical movement and exercise.</p>
 <h3>5. How should I use my TDEE score for weight loss?</h3>
 <p>A common approach is to eat about 300 to 500 calories below your TDEE while keeping a balanced diet. Please talk to a doctor or dietitian first, especially if you have a health condition.</p>
-
+<h3>6. Which activity level should I pick?</h3>
+<p>Choose the level that matches your average week, not your best week. If unsure, pick the lower one and adjust after a month of tracking.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="body-fat-calculator.html" style="color:var(--emerald);">Body Fat Percentage Calculator</a>, <a href="water-intake-calculator.html" style="color:var(--emerald);">Water Intake Calculator</a>, <a href="macro-calculator.html" style="color:var(--emerald);">Macro &amp; Protein Calculator</a>, <a href="bmi-calculator.html" style="color:var(--emerald);">BMI &amp; Healthy Weight Calculator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -327,10 +313,9 @@ Other Free Tools: <a href="body-fat-calculator.html" style="color:var(--emerald)
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 function calculateCalories() {
   const gender = document.getElementById('genderSelect').value;
@@ -383,6 +368,6 @@ function clearCalculator() {
   }
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

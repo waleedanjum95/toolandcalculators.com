@@ -179,11 +179,11 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 
 <div class="unique-box">
-<h3>Live Canvas Compression &amp; Byte Weight Checker</h3>
-<p>These results update as you type:</p>
+<h3>Estimated Compression Guidance</h3>
+<p>The percentage below is a rough guide based on the selected quality and output format. It is not measured from your image file.</p>
 <div class="unique-stats-grid">
 <div class="unique-stat-card">
-<span>Estimated Weight Reduction</span>
+<span>Estimated Potential Reduction</span>
 <strong id="uniqueSavings">45.0% Saved</strong>
 </div>
 <div class="unique-stat-card">
@@ -196,7 +196,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 <div class="syntax-alert" id="syntaxAlertBox">
-Compressor Status: Ready. Upload any picture file or adjust quality to inspect live reduction metrics.
+Compressor Status: Ready. Upload an image to create the output; the displayed reduction percentage remains an estimate, not a measured file-size comparison.
 </div>
 </div>
 
@@ -212,7 +212,7 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 </div>
 <div class="content-section">
 <h2>Making Images Smaller Without Ruining Them</h2>
-<p>Big images are one of the main reasons web pages load slowly and use too much data. Compressing an image means making the file smaller while keeping it looking good enough. I built this Image Compressor so designers, bloggers and developers can shrink PNG, JPEG, WebP, AVIF and other images in seconds, right in the browser.</p>
+<p>Big images are one of the main reasons web pages load slowly and use too much data. Compressing an image means making the file smaller while keeping it looking good enough. The Image Compressor below runs entirely in your browser.</p>
 <p>The compression runs on your device using your browser's canvas feature, so your pictures are not uploaded. That is handy for private photos and saves waiting for an upload.</p>
 
 <h2>Why Support Many Formats?</h2>
@@ -263,6 +263,13 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <h2>Common Mistakes with Web Image Optimization</h2>
 <p>One thing people often get wrong is putting huge, uncompressed camera photos straight onto a blog. This makes the page jump around while it loads and slows it down.</p>
 
+<h2>Worked Example: Calculating File-Size Reduction</h2>
+<p>Suppose an original photo is 4.0 MB and the downloaded compressed copy is 1.6 MB. The reduction is (4.0 − 1.6) ÷ 4.0 × 100 = 60%. This is an illustrative calculation, not a guaranteed result from the quality slider; the actual output must be checked after download.</p>
+
+<h2>Choosing Quality and Format</h2>
+<p>The quality slider trades file size against detail. The default of 80% is a starting point for testing, not a guarantee of a particular file size or visual result. Preview the downloaded file at its intended display size before replacing the original. Below about 60% blocky patches start to show in skies and skin. Screenshots and logos with flat colours often look better as PNG or WebP than as JPEG.</p>
+<p>Shrinking the dimensions helps more than lowering quality. A 4000 × 3000 photo has 12,000,000 pixels. Resize it to 1600 × 1200 first and it has 1,920,000, about 16% of the data, before any compression is applied. Do the resize, then compress.</p>
+
 <h2>Frequently Asked Questions</h2>
 <h3>1. What is image compression?</h3>
 <p>Compression makes an image file smaller, ideally without a visible drop in quality.</p>
@@ -270,10 +277,16 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <p>No. Your images are compressed in your browser and are not uploaded.</p>
 <h3>3. Why is WebP recommended over traditional JPEG?</h3>
 <p>WebP files are usually much smaller than JPEG or PNG at a similar quality.</p>
-<h3>4. How does the live compression ratio auditor work?</h3>
-<p>It estimates how much smaller the file will be from your quality setting and the format you choose.</p>
+<h3>4. Does the savings percentage show the exact size of my compressed file?</h3>
+<p>No. It is a rough estimate calculated from the selected quality and output format, not a comparison of the original file bytes with the downloaded file. Actual size depends on the image content, dimensions, browser encoder and chosen format.</p>
 <h3>5. Is this tool 100% free?</h3>
 <p>Yes, and you can use it as often as you like without signing up.</p>
+
+<h3>6. Which output format is smallest, WebP, JPEG or PNG?</h3>
+<p>For photos WebP is usually smallest at similar quality, JPEG is next, and PNG is largest. PNG is the right choice only when you need lossless quality or transparency.</p>
+
+<h3>7. Can I compress an image more than once?</h3>
+<p>You can, but every lossy pass removes detail. Always compress from the original file rather than from an already compressed copy.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="image-resizer.html" style="color:var(--emerald);">Image Resizer</a>, <a href="jpg-pdf-converter.html" style="color:var(--emerald);">JPG / PDF Converter Suite</a>, <a href="pdf-compressor.html" style="color:var(--emerald);">PDF Compressor</a>, <a href="image-format-converter.html" style="color:var(--emerald);">Universal Image Converter</a>

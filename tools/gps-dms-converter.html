@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>GPS Coordinates DMS to Decimal Converter | ToolAndCalculators</title>
-<meta name="description" content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/gps-dms-converter">
-<meta name="theme-color" content="#0F172A">
+<meta content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/gps-dms-converter" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/gps-dms-converter">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators">
-<meta name="twitter:description" content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/gps-dms-converter" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators" name="twitter:title"/>
+<meta content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators">
-<meta property="og:description" content="Convert GPS coordinates between DMS and Decimal Degrees securely client-side.">
-<meta property="og:type" content="website">
-
+<meta content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators" property="og:title"/>
+<meta content="Convert GPS coordinates between DMS and Decimal Degrees securely client-side." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,45 +64,66 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "Are my coordinates sent to an external server?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Everything runs in your browser and nothing is sent anywhere."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are my coordinates sent to an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything runs in your browser and nothing is sent anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between DMS and Decimal Degrees?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DMS writes a coordinate as degrees, minutes and seconds. Decimal degrees write the same location as a single decimal number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert Southern or Western coordinates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose South (S) or West (W) in the direction dropdown, and the tool adds the negative sign to the decimal result for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What standard defines geographic coordinate formatting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Coordinates are written in the common ISO 6709 style and use the WGS 84 system that GPS devices use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this tool convert between map datums such as WGS 84 and NAD 83?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It changes the coordinate notation between degrees-minutes-seconds and decimal degrees. It does not transform coordinates between geodetic datums or correct a location for a different map projection. Use the datum required by your mapping or surveying workflow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert DMS to decimal degrees by hand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the minutes by 60, divide the seconds by 3600, and add both to the degrees. Make the result negative for south latitudes and west longitudes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my decimal result differ in the last digits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rounding. Six decimal places in latitude represents roughly 0.11 metres of angular spacing, but longitude spacing gets smaller away from the equator. Display precision is not the same as GPS measurement accuracy; device, satellite and datum errors can be much larger."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the difference between DMS and Decimal Degrees?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "DMS writes a coordinate as degrees, minutes and seconds. Decimal degrees write the same location as a single decimal number."
-    }
-  },{
-    "@type": "Question",
-    "name": "How do I convert Southern or Western coordinates?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Choose South (S) or West (W) in the direction dropdown, and the tool adds the negative sign to the decimal result for you."
-    }
-  },{
-    "@type": "Question",
-    "name": "What standard defines geographic coordinate formatting?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Coordinates are written in the common ISO 6709 style and use the WGS 84 system that GPS devices use."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is this converter 100% free?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Every tool on ToolAndCalculators is free, and no registration is needed."
-    }
-  }]
+  ]
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -180,85 +199,78 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
-
 <main class="container">
 <div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
 <a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Converters</a> &gt; GPS Coordinates DMS to Decimal Converter
 </div>
-
 <div class="tool-layout">
 <div class="tool-container">
 <h1>GPS Coordinates DMS to Decimal Converter</h1>
 <p class="subtitle">Convert geographic coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) safely in your browser with strict boundary validation.</p>
-
 <div class="tabs">
 <button class="tab-btn active" onclick="switchTab('dmsToDd')">DMS ➔ Decimal Degrees</button>
 <button class="tab-btn" onclick="switchTab('ddToDms')">Decimal Degrees ➔ DMS</button>
 </div>
-
 <!-- DMS TO DD SECTION -->
-<div id="dmsToDd" class="calc-section active">
+<div class="calc-section active" id="dmsToDd">
 <div class="calc-box">
 <h3 style="font-size:15px;color:var(--navy);margin-bottom:12px;">Latitude (DMS)</h3>
 <div class="grid-4 form-group">
 <div>
 <label for="latDeg">Degrees (0-90°)</label>
-<input type="number" id="latDeg" value="40" min="0" max="90" oninput="convertDmsToDd()">
+<input id="latDeg" max="90" min="0" oninput="convertDmsToDd()" type="number" value="40"/>
 </div>
 <div>
 <label for="latMin">Minutes (0-59')</label>
-<input type="number" id="latMin" value="42" min="0" max="59" oninput="convertDmsToDd()">
+<input id="latMin" max="59" min="0" oninput="convertDmsToDd()" type="number" value="42"/>
 </div>
 <div>
 <label for="latSec">Seconds (0-59.9")</label>
-<input type="number" id="latSec" value="46" min="0" max="59.99" step="any" oninput="convertDmsToDd()">
+<input id="latSec" max="59.99" min="0" oninput="convertDmsToDd()" step="any" type="number" value="46"/>
 </div>
 <div>
 <label for="latDir">Direction</label>
 <select id="latDir" onchange="convertDmsToDd()">
-<option value="N" selected>N</option>
+<option selected="" value="N">N</option>
 <option value="S">S</option>
 </select>
 </div>
 </div>
-
 <h3 style="font-size:15px;color:var(--navy);margin:18px 0 12px;">Longitude (DMS)</h3>
 <div class="grid-4 form-group">
 <div>
 <label for="lonDeg">Degrees (0-180°)</label>
-<input type="number" id="lonDeg" value="74" min="0" max="180" oninput="convertDmsToDd()">
+<input id="lonDeg" max="180" min="0" oninput="convertDmsToDd()" type="number" value="74"/>
 </div>
 <div>
 <label for="lonMin">Minutes (0-59')</label>
-<input type="number" id="lonMin" value="0" min="0" max="59" oninput="convertDmsToDd()">
+<input id="lonMin" max="59" min="0" oninput="convertDmsToDd()" type="number" value="0"/>
 </div>
 <div>
 <label for="lonSec">Seconds (0-59.9")</label>
-<input type="number" id="lonSec" value="21.6" min="0" max="59.99" step="any" oninput="convertDmsToDd()">
+<input id="lonSec" max="59.99" min="0" oninput="convertDmsToDd()" step="any" type="number" value="21.6"/>
 </div>
 <div>
 <label for="lonDir">Direction</label>
 <select id="lonDir" onchange="convertDmsToDd()">
 <option value="E">E</option>
-<option value="W" selected>W</option>
+<option selected="" value="W">W</option>
 </select>
 </div>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="convertDmsToDd()">Convert to Decimal</button>
 <button class="calc-btn btn-secondary" onclick="copyResult('dmsOutput')">Copy Result</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Decimal Degrees Result</label></div>
 <div class="result-display" id="dmsOutput">40.712800°, -74.006000°</div>
@@ -266,26 +278,23 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 </div>
-
 <!-- DD TO DMS SECTION -->
-<div id="ddToDms" class="calc-section">
+<div class="calc-section" id="ddToDms">
 <div class="calc-box">
 <div class="grid-2 form-group">
 <div>
 <label for="decLat">Decimal Latitude (-90 to 90°)</label>
-<input type="number" id="decLat" value="40.7128" min="-90" max="90" step="any" oninput="convertDdToDms()">
+<input id="decLat" max="90" min="-90" oninput="convertDdToDms()" step="any" type="number" value="40.7128"/>
 </div>
 <div>
 <label for="decLon">Decimal Longitude (-180 to 180°)</label>
-<input type="number" id="decLon" value="-74.0060" min="-180" max="180" step="any" oninput="convertDdToDms()">
+<input id="decLon" max="180" min="-180" oninput="convertDdToDms()" step="any" type="number" value="-74.0060"/>
 </div>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="convertDdToDms()">Convert to DMS</button>
 <button class="calc-btn btn-secondary" onclick="copyResult('ddOutput')">Copy Result</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>DMS Result</label></div>
 <div class="result-display" id="ddOutput">40° 42' 46.08" N, 74° 00' 21.60" W</div>
@@ -293,7 +302,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 </div>
-
 <div class="unique-box">
 <h3>Step-by-Step Math Breakdown</h3>
 <p>This tool provides an instant step-by-step arithmetic breakdown of how degrees, minutes, and seconds are translated into decimal fractions:</p>
@@ -301,7 +309,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -310,26 +317,21 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 <strong>Disclaimer:</strong> Coordinate conversions are provided for mapping and navigation reference. Always verify critical coordinates with certified surveying instruments.
 </div>
 </div>
-
 </div>
 </div>
 <div class="content-section">
 <h2>Converting GPS Coordinates Between DMS and Decimal</h2>
 <p>Working with locations often means switching between coordinate formats. Maps and GPS devices usually use decimal degrees (DD), while old maps, property deeds and flight logs often use degrees, minutes and seconds (DMS). A GPS Coordinates DMS to Decimal Converter helps you get your coordinates into the format your map or device needs.</p>
-<p>I built this free converter so you can do it quickly in your browser. It does not call any outside service, so your location points stay private.</p>
-
+<p>The converter below runs entirely in your browser. It does not call any outside service, so your location points stay private.</p>
 <h2>Why Show the Steps?</h2>
 <p>Many converters just give you a final number. This one has a <strong>Step-by-Step Math Breakdown</strong> that shows how the minutes and seconds turn into decimals, so you can see exactly how the answer was reached.</p>
-
 <h2>How to Use the Coordinate Converter</h2>
 <p>It takes just a few seconds:</p>
 <p><strong>Step 1:</strong> Select the conversion tab you need (DMS to Decimal or Decimal to DMS).</p>
 <p><strong>Step 2:</strong> Enter your coordinate numbers and choose the correct hemisphere direction (N, S, E, W).</p>
 <p><strong>Step 3:</strong> See your converted coordinates and copy them with one click.</p>
-
 <h2>How Coordinate Conversion Works</h2>
 <p>Coordinates measure angles around the Earth. Each degree has 60 minutes, and each minute has 60 seconds.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -349,17 +351,15 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 </tr>
 <tr>
 <td>Decimal Degrees to DMS</td>
-<td>Deg = floor(|DD|), Min = floor(Remainder &times; 60)</td>
+<td>Deg = floor(|DD|), Min = floor(Remainder × 60)</td>
 <td>Decimal degrees magnitude</td>
 <td>40.7128° ➔ 40° 42' 46.08'' N</td>
 </tr>
 </tbody>
 </table>
 </div>
-
 <h2>Quick Reference Table</h2>
 <p>This table shows the common ways to write a coordinate:</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -388,18 +388,17 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 </tbody>
 </table>
 </div>
-
 <h2>Two Worked Examples</h2>
 <p>To see how the conversion works, here are two examples:</p>
 <p><strong>Example 1 (New York City):</strong> 40° 42' 46'' N, 74° 00' 21.6'' W converts to decimal latitude 40.712778° and decimal longitude -74.0060°.</p>
 <p><strong>Example 2 (Eiffel Tower, Paris):</strong> The decimal coordinates 48.8584° N, 2.2945° E convert to 48° 51' 30.24'' N, 2° 17' 40.2'' E.</p>
-
 <h2>Who Is This Tool For?</h2>
 <p>Surveyors, pilots, sailors, GIS analysts, hikers and developers who work with mapping tools use it to turn old waypoint data into decimal format.</p>
-
 <h2>Mistakes to Watch Out For</h2>
 <p>One thing people often get wrong is forgetting the negative sign for South (S) and West (W) when using decimal degrees. This puts the point in the wrong part of the world.</p>
-
+<h2>DMS to Decimal: Worked Conversions</h2>
+<p>The rule is degrees + minutes ÷ 60 + seconds ÷ 3600, and south or west gets a minus sign. So 40°26′46″ N becomes 40 + 0.433333 + 0.012778 = 40.446111, and 79°58′56″ W becomes -79.982222. A second example: 24°51′36″ N, 67°00′04″ E converts to 24.8600, 67.001111.</p>
+<p>Going the other way, take 31.5204. The whole number is 31 degrees. Multiply the remainder 0.5204 by 60 to get 31.224, so 31 minutes. Multiply the new remainder by 60 again and you get about 13.4 seconds. The result is 31°31′13.4″ N.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. Are my coordinates sent to an external server?</h3>
 <p>No. Everything runs in your browser and nothing is sent anywhere.</p>
@@ -409,20 +408,21 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 <p>Choose South (S) or West (W) in the direction dropdown, and the tool adds the negative sign to the decimal result for you.</p>
 <h3>4. What standard defines geographic coordinate formatting?</h3>
 <p>Coordinates are written in the common ISO 6709 style and use the WGS 84 system that GPS devices use.</p>
-<h3>5. Is this converter 100% free?</h3>
-<p>Yes. Every tool on ToolAndCalculators is free, and no registration is needed.</p>
-
+<h3>5. Does this tool convert between map datums such as WGS 84 and NAD 83?</h3>
+<p>No. It changes the coordinate notation between degrees-minutes-seconds and decimal degrees. It does not transform coordinates between geodetic datums or correct a location for a different map projection. Use the datum required by your mapping or surveying workflow.</p>
+<h3>6. How do I convert DMS to decimal degrees by hand?</h3>
+<p>Divide the minutes by 60, divide the seconds by 3600, and add both to the degrees. Make the result negative for south latitudes and west longitudes.</p>
+<h3>7. Why does my decimal result differ in the last digits?</h3>
+<p>Rounding. Six decimal places in latitude represents roughly 0.11 metres of angular spacing, but longitude spacing gets smaller away from the equator. Display precision is not the same as GPS measurement accuracy; device, satellite and datum errors can be much larger.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>, <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="crow-flies-distance-calculator.html" style="color:var(--emerald);">As the Crow Flies Distance Calculator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -448,10 +448,9 @@ Other Free Tools: <a href="length-converter.html" style="color:var(--emerald);">
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   convertDmsToDd();
@@ -537,6 +536,6 @@ function copyResult(elementId) {
   });
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>

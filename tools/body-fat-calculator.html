@@ -1,35 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Body Fat Percentage Calculator &amp; Risk Auditor | ToolAndCalculators</title>
-<meta name="description" content="Calculate your body fat percentage accurately using the U.S. Navy method with live body composition auditing, lean mass breakdown, and metabolic risk tier analysis.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://toolandcalculators.com/tools/body-fat-calculator">
-<meta name="theme-color" content="#0F172A">
+<meta content="Calculate your body fat percentage accurately using the U.S. Navy method with live body composition auditing, lean mass breakdown, and metabolic risk tier analysis." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/body-fat-calculator" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta property="og:url" content="https://toolandcalculators.com/tools/body-fat-calculator">
-<meta property="og:site_name" content="ToolAndCalculators">
-<meta property="og:image" content="https://toolandcalculators.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Body Fat Percentage Calculator &amp; Risk Auditor | ToolAndCalculators">
-<meta name="twitter:description" content="Calculate your body fat percentage accurately using the U.S. Navy method with live body composition auditing, lean mass breakdown, and metabolic risk tier analysis.">
-<meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
-<link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
-<link rel="icon" href="https://toolandcalculators.com/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="https://toolandcalculators.com/apple-touch-icon.png">
-<link rel="manifest" href="https://toolandcalculators.com/site.webmanifest">
-
-
+<meta content="https://toolandcalculators.com/tools/body-fat-calculator" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Free Online Body Fat Percentage Calculator &amp; Risk Auditor | ToolAndCalculators" name="twitter:title"/>
+<meta content="Calculate your body fat percentage accurately using the U.S. Navy method with live body composition auditing, lean mass breakdown, and metabolic risk tier analysis." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="Free Online Body Fat Percentage Calculator & Risk Auditor | ToolAndCalculators">
-<meta property="og:description" content="Calculate body fat percentage and analyze body composition securely client-side in your browser.">
-<meta property="og:type" content="website">
-
+<meta content="Free Online Body Fat Percentage Calculator &amp; Risk Auditor | ToolAndCalculators" property="og:title"/>
+<meta content="Calculate body fat percentage and analyze body composition securely client-side in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +60,6 @@
   "operatingSystem": "All"
 }
 </script>
-
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -134,12 +131,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <body>
 <header>
 <div class="container nav">
-<a href="../index.html" class="logo"><span class="logo-shape"></span>ToolAndCalculators</a>
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
 <nav>
 <a href="../index.html#categories">Categories</a>
 <a href="../index.html#tools">Tools</a>
 <a href="../about.html">About</a>
-<a href="../contact.html" class="nav-button">Contact</a>
+<a class="nav-button" href="../contact.html">Contact</a>
 </nav>
 </div>
 </header>
@@ -168,47 +165,40 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </select>
 </div>
 </div>
-
 <div class="row-controls">
 <div class="form-group">
 <label for="heightInput" id="labelHeight">Height (cm)</label>
-<input type="number" id="heightInput" value="175" step="0.5" oninput="calculateBodyFat()">
+<input id="heightInput" oninput="calculateBodyFat()" step="0.5" type="number" value="175"/>
 </div>
 <div class="form-group">
 <label for="weightInput" id="labelWeight">Weight (kg)</label>
-<input type="number" id="weightInput" value="75" step="0.5" oninput="calculateBodyFat()">
+<input id="weightInput" oninput="calculateBodyFat()" step="0.5" type="number" value="75"/>
 </div>
 </div>
-
 <div class="row-controls">
 <div class="form-group">
 <label for="neckInput" id="labelNeck">Neck Circumference (cm)</label>
-<input type="number" id="neckInput" value="38" step="0.5" oninput="calculateBodyFat()">
+<input id="neckInput" oninput="calculateBodyFat()" step="0.5" type="number" value="38"/>
 </div>
 <div class="form-group">
 <label for="waistInput" id="labelWaist">Abdomen / Waist (cm)</label>
-<input type="number" id="waistInput" value="85" step="0.5" oninput="calculateBodyFat()">
+<input id="waistInput" oninput="calculateBodyFat()" step="0.5" type="number" value="85"/>
 </div>
 </div>
-
 <div class="form-group" id="hipGroup" style="display:none;">
 <label for="hipInput" id="labelHip">Hip Circumference (cm)</label>
-<input type="number" id="hipInput" value="95" step="0.5" oninput="calculateBodyFat()">
+<input id="hipInput" oninput="calculateBodyFat()" step="0.5" type="number" value="95"/>
 </div>
-
 <div class="btn-row">
 <button class="calc-btn" onclick="calculateBodyFat()">Calculate Body Fat</button>
 <button class="calc-btn btn-secondary" onclick="copyResults()">Copy Results</button>
 </div>
-
 <div class="output-card">
 <div class="output-header"><label>Estimated Body Fat Percentage</label></div>
 <div class="result-display" id="bfResult">16.5%</div>
 <div class="result-subtext" id="bfCategory">Category: Fitness / Athletic Range</div>
 </div>
-
 </div>
-
 <div class="unique-box">
 <h3>Live Anthropometric Risk &amp; Composition Checker</h3>
 <p>This tool works out lean tissue mass, fat mass distribution, and cardiovascular metabolic risk tiers in seconds:</p>
@@ -230,7 +220,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Auditor Active: Circumference ratios evaluated successfully via U.S. Navy formula.
 </div>
 </div>
-
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -243,12 +232,10 @@ Auditor Active: Circumference ratios evaluated successfully via U.S. Navy formul
 </div>
 <div class="content-section">
 <h2>Why Body Fat Matters More Than Weight Alone</h2>
-<p>A bathroom scale only tells part of the story. Your weight goes up and down during the day with water and food, but body fat percentage shows how much of your body is fat and how much is muscle, bone and everything else. That can help you plan training, track weight loss and keep an eye on your health. I built this Body Fat Percentage Calculator for anyone who wants a quick estimate in the browser.</p>
+<p>A bathroom scale only tells part of the story. Your weight goes up and down during the day with water and food, but body fat percentage shows how much of your body is fat and how much is muscle, bone and everything else. That can help you plan training, track weight loss and keep an eye on your health. The Body Fat Percentage Calculator below runs entirely in your browser.</p>
 <p>BMI can label a muscular athlete as overweight, and it can miss extra fat in someone who looks slim. The U.S. Navy method uses tape measurements of your neck, waist and, for women, hips, along with your height. This often gives a clearer picture than BMI. It is still an estimate.</p>
-
 <h2>Why Lean Mass Matters</h2>
 <p>If you crash diet without watching your body composition, you can lose muscle instead of fat. Keeping your lean mass helps you stay strong and keeps your metabolism up. Tracking fat and lean mass separately helps you see if your plan is working.</p>
-
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -268,7 +255,6 @@ Auditor Active: Circumference ratios evaluated successfully via U.S. Navy formul
 </tbody>
 </table>
 </div>
-
 <h2>Body Measurements Table</h2>
 <p>This table shows the measurements the calculator uses:</p>
 <div class="table-responsive">
@@ -287,16 +273,15 @@ Auditor Active: Circumference ratios evaluated successfully via U.S. Navy formul
 </tbody>
 </table>
 </div>
-
 <h2>How to Use the Calculator</h2>
 <p>Here is how it works:</p>
 <p><strong>Step 1:</strong> Choose your gender and your unit system (metric or imperial).</p>
 <p><strong>Step 2:</strong> Enter your height, weight, neck measurement and waist measurement (and hips for women).</p>
 <p><strong>Step 3:</strong> See your estimated body fat percentage, your lean mass and your health risk level in the results box.</p>
-
 <h2>Common Mistakes with Tape Measurements</h2>
 <p>A mistake I see a lot is pulling the tape too tight or letting it slope. Keep it level, breathe out normally, and take each measurement a few times.</p>
-
+<h2>A Worked Example</h2>
+<p>The Navy method uses tape measurements. For a man who is 70 inches tall with a 34-inch waist and a 15-inch neck, the formula is 86.010 × log10(34 − 15) − 70.041 × log10(70) + 36.76, which comes to about 17.5% body fat. Measure the waist at the navel and the neck below the larynx, keep the tape snug but flat, and measure in the morning for repeatable results.</p><p>Tape methods can be off by several percentage points compared with a DEXA scan. Use the number to track change over time rather than as an exact reading.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. Are my body measurements stored on an external server?</h3>
 <p>No. Everything runs in your browser and nothing is sent anywhere.</p>
@@ -306,20 +291,19 @@ Auditor Active: Circumference ratios evaluated successfully via U.S. Navy formul
 <p>Women tend to store more fat around the hips, so the hip measurement makes the estimate more accurate.</p>
 <h3>4. What is the difference between fat mass and lean body mass?</h3>
 <p>Fat mass is the fat in your body. Lean mass is everything else: muscle, bone, organs and water.</p>
-<h3>5. Is this tool 100% free?</h3>
-<p>Yes, it is free to use. There is nothing to download and no account to make.</p>
-
+<h3>5. Where should I place the tape for the U.S. Navy estimate?</h3>
+<p>Follow the measurement positions described by the method: keep the tape level and snug without compressing the skin, and measure consistently each time. The waist, neck and (where required by the selected equation) hip positions matter; small placement differences can change the estimate. Use the instructions on the page and repeat measurements rather than treating one reading as exact.</p>
+<h3>6. Why does my body fat result seem too high or low?</h3>
+<p>Small measuring errors change the result. A difference of half an inch in the waist can move it by a point or more, so measure twice and average.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="water-intake-calculator.html" style="color:var(--emerald);">Water Intake Calculator</a>, <a href="macro-calculator.html" style="color:var(--emerald);">Macro &amp; Protein Calculator</a>, <a href="pace-calculator.html" style="color:var(--emerald);">Running &amp; Walking Pace Calculator</a>, <a href="bmr-tdee-calculator.html" style="color:var(--emerald);">BMR &amp; TDEE Calorie Calculator</a>
 </p>
-
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
 <span>Last updated: October 2026</span>
 </div>
 </div>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -344,10 +328,9 @@ Other Free Tools: <a href="water-intake-calculator.html" style="color:var(--emer
 </div>
 </div>
 </div>
-<div class="copyright">&copy; 2026 ToolAndCalculators. All rights reserved.</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
 </div>
 </footer>
-
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   toggleHipField();
@@ -488,6 +471,6 @@ function copyResults() {
   });
 }
 </script>
-<script src="/assets/cookie-consent.js" defer></script>
+<script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>
