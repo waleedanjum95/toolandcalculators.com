@@ -4,14 +4,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators</title>
-<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." name="description"/>
+<title>Currency Converter - Daily Rates, See What Your Bank Really Charges</title>
+<meta content="Currency converter with daily updated rates. Enter your bank’s rate to see the gap from the daily rate and estimate what your bank really charges." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/currency-converter" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators" property="og:title"/>
-<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." property="og:description"/>
+<meta content="Currency Converter - Daily Rates, See What Your Bank Really Charges" property="og:title"/>
+<meta content="Currency converter with daily updated rates. Enter your bank’s rate to see the gap from the daily rate and estimate what your bank really charges." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://toolandcalculators.com/tools/currency-converter" property="og:url"/>
 <meta content="ToolAndCalculators" property="og:site_name"/>
@@ -19,8 +19,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators" name="twitter:title"/>
-<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." name="twitter:description"/>
+<meta content="Currency Converter - Daily Rates, See What Your Bank Really Charges" name="twitter:title"/>
+<meta content="Currency converter with daily updated rates. Enter your bank’s rate to see the gap from the daily rate and estimate what your bank really charges." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -51,50 +51,90 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does this currency converter calculate an estimate?",
+      "name": "How often are exchange rates updated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It converts the source amount through the US dollar using the latest daily rates loaded by the page, or saved rates if they cannot be loaded. The rate factor is the target currency's USD value divided by the source currency's USD value."
+        "text": "Once a day. The update date is shown under the converter, and saved rates are used if the rate service fails."
       }
     },
     {
       "@type": "Question",
-      "name": "What does the bank markup estimator show?",
+      "name": "What is the mid-market exchange rate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It applies the percentage you enter to the estimated converted amount and shows the assumed reduction and net amount. It does not retrieve your bank's actual spread or transaction fee."
+        "text": "The mid-market rate is the midpoint between a currency’s buying and selling prices. It is a common reference, but retail customers are usually offered a different rate."
       }
     },
     {
       "@type": "Question",
-      "name": "Are my financial conversion queries saved on external servers?",
+      "name": "Why is my bank's exchange rate different?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Your amounts stay in your browser. The page only fetches a rate file from open.er-api.com; your amounts are not sent with that request."
+        "text": "Banks often add their own margin and may price your transaction at a different time. Separate charges can also apply."
       }
     },
     {
       "@type": "Question",
-      "name": "How current are the exchange rates?",
+      "name": "How much do banks charge to exchange currency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The page loads daily rates from ExchangeRate-API and shows when they were updated. If they cannot be loaded, it uses saved rates and says so. Check a current provider quote before making a transaction."
+        "text": "Often around 1% to 5% above the reference rate, though it varies by provider, card, currency and amount. Check your bank’s fee schedule."
       }
     },
     {
       "@type": "Question",
-      "name": "Why is my bank's foreign currency conversion different from this estimate?",
+      "name": "Is this currency converter rate live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are daily reference values, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect."
+        "text": "No. It is a daily rate, updated once a day. The rate at the time of your transaction can be different."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use these reference values for an invoice or large transfer?",
+      "name": "How much is 100 US dollars in other currencies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. For invoices, contracts, accounting entries or large transfers, use the rate and fees confirmed by your bank or payment provider for the relevant transaction date."
+        "text": "It depends on the day’s rate. Enter 100, keep USD as From and pick any To currency; the quick table also shows 100 converted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this rate for an invoice or international money transfer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use it for an estimate only. For the actual payment or invoice, use the rate confirmed by your bank, provider or accountant for that date."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a foreign transaction fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a charge some card issuers add when you pay in another currency or through a foreign bank. It is often a percentage of the purchase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the estimate calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your amount is converted through the US dollar using the loaded rates. The target currency’s value per dollar is divided by the source currency’s value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the bank fee estimator show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It compares the rate your bank offered with the daily rate, as a percentage and as money lost. A markup percentage can also be entered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my amounts saved on a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your amount and bank rate stay in your browser. Only the rate file is fetched from open.er-api.com."
       }
     }
   ]
@@ -198,10 +238,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <main class="container">
 <div class="tool-layout">
 <div class="tool-container">
-<h1>Currency Converter &amp; Forex Spread Estimator</h1>
-<p class="subtitle">Estimate conversions across 30+ major currencies using daily exchange rates. Calculations run in your browser.</p>
+<h1>Currency Converter: Daily Updated Rates &amp; Bank Fee Estimator</h1>
+<p class="subtitle">Convert currencies with daily updated rates.<br/>Use the bank fee estimator to see what your bank really charges.</p>
 <div class="calc-box">
-<h3>Global Currency Exchange Parameters</h3>
+<h3>Convert Currency</h3>
 <div class="form-row">
 <label for="amount">Amount to Convert:</label>
 <input id="amount" min="0" oninput="convertCurrency()" step="any" type="number" value="100"/>
@@ -211,6 +251,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <select id="fromCurr" onchange="convertCurrency()">
 </select>
 </div>
+<button class="calc-btn" id="swapBtn" onclick="swapCurrencies()" type="button" aria-label="Swap From and To currencies" style="margin:0 0 12px;">⇅ Swap</button>
 <div class="form-row" style="margin-top:10px;">
 <label for="toCurr">To Currency:</label>
 <select id="toCurr" onchange="convertCurrency()">
@@ -221,34 +262,46 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <strong>Converted Amount:</strong> Loading...<br/>
 <strong>Exchange Rate Factor:</strong> Loading...
 </div>
+<div class="table-responsive">
+<table class="content-table" style="min-width:0!important;background:#fff;">
+<thead><tr><th id="quickFrom">From</th><th id="quickTo">To</th></tr></thead>
+<tbody id="quickTable"></tbody>
+</table>
+</div>
 </div>
 <p id="rateStatus" style="font-size:12px;color:var(--muted);margin-top:8px;">Loading rates...</p>
 <p style="font-size:12px;color:var(--muted);"><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by ExchangeRate-API</a></p>
 <div class="security-badge">
-<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+<span><strong>Your privacy:</strong> Your amount stays in your browser. Only the rate file is fetched.</span>
 </div>
-<!-- Unique Feature -->
+<!-- Bank Fee Estimator -->
 <div class="unique-section">
-<h3>💡 Unique Feature: Hidden Bank Forex Spread &amp; Fee Estimator</h3>
+<h3>💡 Bank Fee Estimator: What You Actually Receive</h3>
 <p>Banks, card issuers and exchange services may apply their own exchange rate or an additional fee. Enter a markup assumption to estimate how it could affect the amount received; actual charges vary by provider and transaction.</p>
+<div class="form-row">
+<label for="bankRate" id="bankRateLabel" style="color:#CBD5E1;">Rate your bank offered:</label>
+<input id="bankRate" min="0" step="any" type="number" oninput="convertCurrency()" placeholder="Enter your bank’s rate" style="background:#1E293B;color:#fff;border:1px solid #334155;"/>
+</div>
+<div class="unique-result" id="bankResult" style="margin-bottom:15px;">Enter your bank’s rate to compare it with the daily rate.</div>
 <div class="form-row" style="margin-bottom:10px;">
-<label for="bankMarkup" style="color:#CBD5E1;">Hypothetical Bank Markup / Spread (%):</label>
+<label for="bankMarkup" style="color:#CBD5E1;">Or estimate with a markup (%):</label>
 <input id="bankMarkup" max="10" min="0" oninput="convertCurrency()" step="0.1" style="background:#1E293B;color:#fff;border:1px solid #334155;" type="number" value="2.5"/>
 </div>
 <div class="unique-result" id="markupResult">
 Loading bank fee analysis...
 </div>
-<p class="small-note" style="color:#CBD5E1;font-size:12px;margin-top:8px;">The percentage is an assumption entered by you, not a verified rate from any bank. The result is a mathematical estimate only; the result label may use generic wording such as “typical”.</p>
+<p class="small-note" style="color:#CBD5E1;font-size:12px;margin-top:8px;">Both results use your own inputs. Separate transfer or card fees are not included.</p>
 </div>
 </div> <!-- Closing .tool-container -->
 </div> <!-- Closing .tool-layout -->
 <div class="content-section">
-<h2>Why Exchange Rates Matter</h2>
-<p>When you travel, shop from an overseas retailer or receive an invoice in another currency, a conversion estimate helps you understand the approximate cost in your own currency. Market exchange rates can change, while the reference rates on this page are updated about once a day.</p>
-<p>This Currency Converter includes more than 30 currencies, including US Dollars, Euros, British Pounds, Japanese Yen, Pakistani Rupees and UAE Dirhams. It loads daily reference rates and shows their update time, with saved rates as a backup. Treat the result as an illustration only and check the current quote from your bank or payment provider before exchanging, transferring or invoicing money.</p>
-<h2>The Bank Spread and Fee Estimator</h2>
-<p>The <strong>Hidden Bank Forex Spread &amp; Fee Estimator</strong> lets you model an assumed percentage reduction from the converted amount. It does not know your bank's actual exchange rate, spread or transaction fee. Providers set their own pricing, and the difference can depend on the card, account, currency pair and transaction.</p>
-<p>Enter a hypothetical markup percentage to see the estimated reduction in the converted amount. This is a planning illustration, not a quote of the fee your provider will charge.</p>
+<h2>Why Foreign Exchange Rates Matter</h2>
+<p>When you travel, shop from an overseas retailer or receive an invoice in another currency, a conversion estimate helps you understand the approximate cost in your own currency. Market exchange rates can change, while the rates on this page are updated once a day.</p>
+<p>This tool lists the currencies in the daily rate file, including US Dollars, Euros, British Pounds, Japanese Yen, Pakistani Rupees and UAE Dirhams. It loads daily rates and shows their update date. If the rate service fails, a shorter list of saved rates is used. Treat the result as an illustration only and check the current quote from your bank or payment provider before exchanging, transferring or invoicing money.</p>
+<h2>Bank Fee Estimator: What You Actually Receive</h2>
+<p>Type the rate your bank offered for 1 unit of the From currency. The tool shows the percentage difference from the daily rate and how much less you receive in the To currency.</p>
+<p>The gap between your bank’s rate and the daily rate is the bank exchange rate margin. If you are sending a remittance, check the wire transfer fee too, as it is not included here.</p>
+<p>No quote yet? Enter a markup percentage instead. It is your own assumption, not a verified charge from any bank.</p>
 <h2>The Foreign Exchange Conversion Formulas</h2>
 <p>To work out a conversion and the bank markup by hand, use these formulas:</p>
 <div class="formula-box">
@@ -331,33 +384,43 @@ Loading bank fee analysis...
 </tbody>
 </table>
 </div>
-<h2>How to Use the Currency Converter &amp; Forex Estimator</h2>
+<h2>How to Use This Tool</h2>
 <p>Using the converter is easy:</p>
 <ul>
 <li><strong>Enter Amount:</strong> Input the numerical value you wish to convert.</li>
 <li><strong>Select Source &amp; Target:</strong> Choose your starting currency and the desired destination currency from our complete dropdown list.</li>
 <li><strong>Review the estimate:</strong> View the converted amount calculated from the page's reference rates and the resulting rate factor.</li>
-<li><strong>Estimate Bank Fees:</strong> Adjust the hidden markup percentage to see how much bank spreads cost you!</li>
+<li><strong>Check your bank:</strong> Enter the rate your bank offered, or a markup percentage, to see the cost.</li>
 </ul>
-<h2>Foreign Exchange Calculator: A Cross-Rate Example</h2>
-<p>Every reference value on this page is quoted against the US dollar, so a conversion between two other currencies is calculated through USD. For example, using example values EUR = 0.92 per USD and GBP = 0.78 per USD, €200 ÷ 0.92 = about $217.39, then $217.39 × 0.78 = about £169.57. The displayed result is an estimate based on these example values; a bank or exchange provider may quote a different amount.</p>
+<h2>A Cross-Rate Example</h2>
+<p>Every reference value on this page is quoted against the US dollar, so a conversion between two other currencies is calculated through USD. Example (December 2026, sample figures only): using EUR = 0.92 per USD and GBP = 0.78 per USD, €200 ÷ 0.92 = about $217.39, then $217.39 × 0.78 = about £169.57. The displayed result is an estimate based on these example values; a bank or exchange provider may quote a different amount.</p>
 <h2>Reading an Exchange Rate Calculator Result</h2>
-<p>For an illustration using an example rate of 1 USD = 278.50 PKR, $500 converts to 139,250 PKR before any provider charges (500 × 278.50). If you enter a hypothetical 2.5% markup, the estimated reduction is 3,481.25 PKR (139,250 × 0.025), leaving 135,768.75 PKR. These figures demonstrate the calculation only; the example rate and markup are not a quote or a statement of any provider's actual fee.</p>
+<p><strong>Example (December 2026, sample figures, not a current rate):</strong> the daily rate is 1 USD = 0.90 EUR and a bank offers 0.87 EUR. On $500, the daily rate gives €450 and the bank gives €435. You lose €15, which is about 3.33%.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. How does this currency converter calculate an estimate?</h3>
-<p>It converts the source amount through the US dollar using the latest daily rates loaded by the page, or saved rates if they cannot be loaded. The rate factor is the target currency's USD value divided by the source currency's USD value.</p>
-<h3>2. What does the bank markup estimator show?</h3>
-<p>It applies the percentage you enter to the estimated converted amount and shows the assumed reduction and net amount. It does not retrieve your bank's actual spread or transaction fee.</p>
-<h3>3. Are my financial conversion queries saved on external servers?</h3>
-<p>No. Your amounts stay in your browser. The page only fetches a rate file from open.er-api.com; your amounts are not sent with that request.</p>
-<h3>4. How current are the exchange rates?</h3>
-<p>The page loads daily rates from ExchangeRate-API and shows when they were updated. If they cannot be loaded, it uses saved rates and says so. Check a current provider quote before making a transaction.</p>
-<h3>5. Why is my bank's foreign currency conversion different from this estimate?</h3>
-<p>Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are daily reference values, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect.</p>
-<h3>6. Can I use these reference values for an invoice or large transfer?</h3>
-<p>No. For invoices, contracts, accounting entries or large transfers, use the rate and fees confirmed by your bank or payment provider for the relevant transaction date.</p>
+<h3>1. How often are exchange rates updated?</h3>
+<p>Once a day. The update date is shown under the converter, and saved rates are used if the rate service fails.</p>
+<h3>2. What is the mid-market exchange rate?</h3>
+<p>The mid-market rate is the midpoint between a currency’s buying and selling prices. It is a common reference, but retail customers are usually offered a different rate.</p>
+<h3>3. Why is my bank's exchange rate different?</h3>
+<p>Banks often add their own margin and may price your transaction at a different time. Separate charges can also apply.</p>
+<h3>4. How much do banks charge to exchange currency?</h3>
+<p>Often around 1% to 5% above the reference rate, though it varies by provider, card, currency and amount. Check your bank’s fee schedule.</p>
+<h3>5. Is this currency converter rate live?</h3>
+<p>No. It is a daily rate, updated once a day. The rate at the time of your transaction can be different.</p>
+<h3>6. How much is 100 US dollars in other currencies?</h3>
+<p>It depends on the day’s rate. Enter 100, keep USD as From and pick any To currency; the quick table also shows 100 converted.</p>
+<h3>7. Can I use this rate for an invoice or international money transfer?</h3>
+<p>Use it for an estimate only. For the actual payment or invoice, use the rate confirmed by your bank, provider or accountant for that date.</p>
+<h3>8. What is a foreign transaction fee?</h3>
+<p>It is a charge some card issuers add when you pay in another currency or through a foreign bank. It is often a percentage of the purchase.</p>
+<h3>9. How is the estimate calculated?</h3>
+<p>Your amount is converted through the US dollar using the loaded rates. The target currency’s value per dollar is divided by the source currency’s value.</p>
+<h3>10. What does the bank fee estimator show?</h3>
+<p>It compares the rate your bank offered with the daily rate, as a percentage and as money lost. A markup percentage can also be entered.</p>
+<h3>11. Are my amounts saved on a server?</h3>
+<p>No. Your amount and bank rate stay in your browser. Only the rate file is fetched from open.er-api.com.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
-Other Free Tools: <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="compound-interest-calculator.html" style="color:var(--emerald);">Compound Interest Calculator</a>
+Other Free Tools: <a href="paypal-fee-calculator-uk.html" style="color:var(--emerald);">PayPal Fee Calculator UK</a>, <a href="ebay-fee-calculator.html" style="color:var(--emerald);">eBay Fee Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="tip-calculator.html" style="color:var(--emerald);">Tip Calculator</a>, <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="compound-interest-calculator.html" style="color:var(--emerald);">Compound Interest Calculator</a>
 , <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="stripe-fee-calculator.html" style="color:var(--emerald);">Stripe Fee Calculator</a>, <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a></p>
 <div class="author-meta">
 <span><strong>Written by:</strong> Waleed Anjum</span>
@@ -393,7 +456,7 @@ Other Free Tools: <a href="percentage-calculator.html" style="color:var(--emeral
 </div>
 </footer>
 <script>
-// Comprehensive list of 30+ major world currencies relative to USD base rate
+// Saved fallback rates (USD base), used if the API fails
 const exchangeRates = {
   USD: 1.00,
   EUR: 0.92,
@@ -428,26 +491,34 @@ const exchangeRates = {
   NGN: 1480.00
 };
 
-document.addEventListener('DOMContentLoaded', () => {
-  const fromSelect = document.getElementById('fromCurr');
-  const toSelect = document.getElementById('toCurr');
-  
-  const currencies = Object.keys(exchangeRates).sort();
-  
-  currencies.forEach(code => {
-    const opt1 = document.createElement('option');
-    opt1.value = code;
-    opt1.textContent = `${code} - Country Currency`;
-    if (code === 'USD') opt1.selected = true;
-    fromSelect.appendChild(opt1);
-    
-    const opt2 = document.createElement('option');
-    opt2.value = code;
-    opt2.textContent = `${code} - Country Currency`;
-    if (code === 'PKR') opt2.selected = true;
-    toSelect.appendChild(opt2);
+const names = window.Intl && Intl.DisplayNames ? new Intl.DisplayNames(['en'], {type: 'currency'}) : null;
+
+function fillSelect(select, selected) {
+  select.innerHTML = '';
+  Object.keys(exchangeRates).sort().forEach(code => {
+    const name = names ? names.of(code) : code;
+    select.add(new Option(name && name !== code ? `${code} - ${name}` : code, code, false, code === selected));
   });
-  
+}
+
+function swapCurrencies() {
+  const from = document.getElementById('fromCurr');
+  const to = document.getElementById('toCurr');
+  [from.value, to.value] = [to.value, from.value];
+  convertCurrency();
+}
+
+function money(n) {
+  return n.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: n && Math.abs(n) < 1 ? 6 : 2});
+}
+
+function rateText(n) {
+  return n.toLocaleString(undefined, {maximumSignificantDigits: 6});
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  fillSelect(document.getElementById('fromCurr'), 'USD');
+  fillSelect(document.getElementById('toCurr'), 'PKR');
   convertCurrency();
   loadRates();
 });
@@ -458,44 +529,71 @@ async function loadRates() {
     const res = await fetch('https://open.er-api.com/v6/latest/USD');
     const data = await res.json();
     if (!res.ok || data.result !== 'success' || !Object.keys(exchangeRates).every(code => data.rates[code] > 0)) throw new Error('Bad rate data');
-    Object.keys(exchangeRates).forEach(code => exchangeRates[code] = data.rates[code]);
+    Object.entries(data.rates).forEach(([code, rate]) => { if (rate > 0) exchangeRates[code] = rate; });
+    ['fromCurr', 'toCurr'].forEach(id => {
+      const select = document.getElementById(id);
+      fillSelect(select, select.value);
+    });
     status.textContent = 'Rates updated: ' + data.time_last_update_utc.replace('+0000', 'UTC');
     convertCurrency();
   } catch (e) {
-    status.textContent = 'Showing saved rates';
+    status.textContent = 'Daily rates could not be loaded. Showing saved rates, which may be out of date.';
   }
 }
+
+let lastPair = '';
 
 function convertCurrency() {
   const amount = parseFloat(document.getElementById('amount').value) || 0;
   const from = document.getElementById('fromCurr').value;
   const to = document.getElementById('toCurr').value;
   const markup = parseFloat(document.getElementById('bankMarkup').value) || 0;
-  
+  const bankInput = document.getElementById('bankRate');
+  const bankResult = document.getElementById('bankResult');
+
+  // A bank quote belongs to one currency pair only
+  if (lastPair && lastPair !== from + to) bankInput.value = '';
+  lastPair = from + to;
+  document.getElementById('bankRateLabel').textContent = `Rate your bank offered (1 ${from} = ? ${to}):`;
+
   if (amount < 0 || !exchangeRates[from] || !exchangeRates[to]) {
     document.getElementById('conversionResult').innerHTML = '<span style="color:#F87171;">Please enter a valid positive amount.</span>';
-    document.getElementById('markupResult').textContent = 'Enter valid parameters to analyze bank fees.';
+    document.getElementById('markupResult').textContent = 'Enter a valid amount to estimate bank fees.';
+    bankResult.textContent = 'Enter a valid amount to compare rates.';
     return;
   }
-  
+
   // Convert via USD base
-  const amountInUSD = amount / exchangeRates[from];
-  const converted = amountInUSD * exchangeRates[to];
   const rateFactor = exchangeRates[to] / exchangeRates[from];
-  
+  const converted = amount * rateFactor;
+
   document.getElementById('conversionResult').innerHTML = `
-    <strong>Converted Amount:</strong> ${converted.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})} ${to}<br>
-    <strong>Exchange Rate Factor:</strong> 1 ${from} = ${rateFactor.toFixed(4)} ${to}
+    <strong>Converted Amount:</strong> ${money(converted)} ${to}<br>
+    <strong>Daily Rate:</strong> 1 ${from} = ${rateText(rateFactor)} ${to}<br>
+    <strong>Reverse Rate:</strong> 1 ${to} = ${rateText(1 / rateFactor)} ${from}
   `;
-  
-  // Bank Markup Estimator logic
+
+  document.getElementById('quickFrom').textContent = from;
+  document.getElementById('quickTo').textContent = to;
+  document.getElementById('quickTable').innerHTML = [1, 10, 50, 100, 500, 1000]
+    .map(n => `<tr><td>${n.toLocaleString()} ${from}</td><td>${money(n * rateFactor)} ${to}</td></tr>`).join('');
+
+  const bankRate = parseFloat(bankInput.value);
+  if (bankRate > 0) {
+    const percent = (rateFactor - bankRate) / rateFactor * 100;
+    const difference = amount * (rateFactor - bankRate);
+    const worse = difference >= 0;
+    bankResult.innerHTML = `Your bank’s rate is <strong>${money(Math.abs(percent))}% ${worse ? 'below' : 'above'}</strong> the daily rate. You receive <strong>${money(amount * bankRate)} ${to}</strong>, so you ${worse ? 'lose' : 'gain'} <strong>${money(Math.abs(difference))} ${to}</strong>.`;
+  } else {
+    bankResult.textContent = 'Enter your bank’s rate to compare it with the daily rate.';
+  }
+
   const markupLoss = converted * (markup / 100);
-  const netReceived = converted - markupLoss;
-  
   document.getElementById('markupResult').innerHTML = `
-    ✨ <strong>Bank Forex Fee Impact:</strong> With a typical <strong>${markup}%</strong> bank spread markup, you lose ~<strong>${markupLoss.toFixed(2)} ${to}</strong> in hidden fees, leaving you with an effective net payout of <strong>${netReceived.toFixed(2)} ${to}</strong>!
+    With a <strong>${markup}%</strong> markup, you lose about <strong>${money(markupLoss)} ${to}</strong> and receive <strong>${money(converted - markupLoss)} ${to}</strong>.
   `;
-}</script>
+}
+</script>
 <script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>
