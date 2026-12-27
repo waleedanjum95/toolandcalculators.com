@@ -127,6 +127,70 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an Image Resizer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An image resizer changes the width and height of a picture in pixels."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my uploaded images stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your image is resized in your browser and is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does maintaining aspect ratio matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keeping the aspect ratio stops the picture from looking stretched, because width and height change together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the live pixel matrix auditor work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It works out the megapixels, the scale and the orientation from the size you enter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does resizing preserve the original image quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. Reducing dimensions discards pixels, while enlarging an image requires the browser to interpolate new pixels and can make it look soft. The resizer changes dimensions; it does not restore detail that was not present in the source image."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my image look blurry after enlarging it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Making an image bigger forces the browser to invent pixels between the real ones. Resize down where you can, and start from the largest original."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What size should a blog image be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 1200 to 1600 pixels wide covers most layouts, including high resolution screens. Anything wider only adds file size."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

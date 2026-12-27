@@ -127,6 +127,62 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are my code snippets sent to an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Conversions run in your browser and your text is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is an XSS vulnerability?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cross-Site Scripting (XSS) is when someone gets a harmful script to run on a trusted website, often through user input that was not escaped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the live auditor scan for unescaped tags?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It checks for raw < or > characters that could be interpreted as executable HTML tags by a browser parser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I decode custom named entities?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The decoder turns standard named entities back into plain text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does encoding HTML entities by itself prevent every XSS attack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The correct escaping depends on where the value is inserted, and some contexts need sanitization or other controls as well. Do not treat this converter or its warning panel as a security scanner. Use context-aware output encoding, a vetted sanitizer for permitted HTML and a defense-in-depth approach."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my page show &amp; on screen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The text was encoded twice. Decode it once and the original character comes back."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -260,7 +316,7 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <h3>6. Why does my page show &amp;amp; on screen?</h3>
 <p>The text was encoded twice. Decode it once and the original character comes back.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
-Other Free Tools: <a href="hash-generator.html" style="color:var(--emerald);">Cryptographic Hash Generator</a>, <a href="password-generator.html" style="color:var(--emerald);">Password Generator</a>, <a href="memorable-password-transformer.html" style="color:var(--emerald);">Memorable Password Transformer</a>, <a href="url-encoder-decoder.html" style="color:var(--emerald);">URL Encoder / Decoder</a>
+Other Free Tools: <a href="hash-generator.html" style="color:var(--emerald);">Cryptographic Hash Generator</a>, <a href="memorable-password-transformer.html" style="color:var(--emerald);">Memorable Password Transformer</a>, <a href="url-encoder-decoder.html" style="color:var(--emerald);">URL Encoder / Decoder</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>

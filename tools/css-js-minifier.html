@@ -127,6 +127,70 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is code minification?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Code minification removes all unnecessary characters (like spaces, tabs, and comments) from code without changing how it runs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my code uploaded or stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your code is processed in your browser and is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does minification change how my code works?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A correct minifier should preserve behavior, but malformed input, unusual syntax or a tool limitation can produce a broken result. Test the minified file in your project before publishing and keep the original source as a backup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the live compression auditor work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It compares the size of your original code with the minified version and shows how much you saved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I edit the minified file later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually no. Keep the readable source file for future edits and regenerate the minified copy whenever the source changes. Minified output is harder to review and debug."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it safe to minify JavaScript with this tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The tool strips comments and spaces. Test the result on a copy first, because code that depends on automatic semicolon insertion or unusual spacing can break."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does minifying CSS change how my page looks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It should not. Only whitespace and comments are removed, so the rules behave the same."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

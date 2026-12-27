@@ -127,6 +127,70 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is JSON formatting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Formatting (or beautifying) adds line breaks and indentation so JSON is easy to read."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my JSON data sent or stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your JSON is processed in your browser and is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my JSON show a syntax error?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common causes include trailing commas after the last item in an array or object, unquoted property names, or missing closing brackets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the live node depth auditor work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It goes through your JSON and counts the keys and how deeply they are nested."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add comments to a JSON file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Standard JSON does not allow comments. Remove comment markers before validating the data, or use a separate format such as JSONC only when the application that reads the file explicitly supports it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my JSON say Unexpected token?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A character appears where JSON does not allow it, often a trailing comma, a single quote or a comment. Check the position the error points to."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does formatting JSON change the data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Beautifying only adds spaces and line breaks, and minifying removes them. The values and structure stay identical."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

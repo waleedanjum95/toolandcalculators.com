@@ -5,13 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators</title>
-<meta content="Estimate conversions across 30+ currencies using fixed reference rates built into this browser-based currency converter. Includes an optional bank markup estimator." name="description"/>
+<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/currency-converter" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
 <meta content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators" property="og:title"/>
-<meta content="Estimate conversions across 30+ currencies using fixed reference rates built into this browser-based currency converter. Includes an optional bank markup estimator." property="og:description"/>
+<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://toolandcalculators.com/tools/currency-converter" property="og:url"/>
 <meta content="ToolAndCalculators" property="og:site_name"/>
@@ -20,7 +20,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Free Online Currency Converter &amp; Forex Spread Estimator | ToolAndCalculators" name="twitter:title"/>
-<meta content="Estimate conversions across 30+ currencies using fixed reference rates built into this browser-based currency converter. Includes an optional bank markup estimator." name="twitter:description"/>
+<meta content="Estimate conversions across 30+ currencies using daily exchange rates in this browser-based currency converter. Includes an optional bank markup estimator." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -54,7 +54,7 @@
       "name": "How does this currency converter calculate an estimate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It converts the source amount through the US dollar using the fixed reference values embedded in the page. The rate factor is the target currency's USD value divided by the source currency's USD value. The values are not live market quotes."
+        "text": "It converts the source amount through the US dollar using the latest daily rates loaded by the page, or saved rates if they cannot be loaded. The rate factor is the target currency's USD value divided by the source currency's USD value."
       }
     },
     {
@@ -70,15 +70,15 @@
       "name": "Are my financial conversion queries saved on external servers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Conversions run in your browser, so your amounts stay on your device."
+        "text": "No. Your amounts stay in your browser. The page only fetches a rate file from open.er-api.com; your amounts are not sent with that request."
       }
     },
     {
       "@type": "Question",
-      "name": "Are the exchange rates live, and when were they updated?",
+      "name": "How current are the exchange rates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The rates are fixed values embedded in this page; the converter does not connect to a live feed or show a verified update timestamp. They may become outdated, so check a current provider quote before making a transaction."
+        "text": "The page loads daily rates from ExchangeRate-API and shows when they were updated. If they cannot be loaded, it uses saved rates and says so. Check a current provider quote before making a transaction."
       }
     },
     {
@@ -86,7 +86,7 @@
       "name": "Why is my bank's foreign currency conversion different from this estimate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are fixed reference values, not a live mid-market feed, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect."
+        "text": "Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are daily reference values, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect."
       }
     },
     {
@@ -172,6 +172,16 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Currency Converter & Forex Spread Estimator",
+  "url": "https://toolandcalculators.com/tools/currency-converter",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All"
+}
+</script>
 </head>
 <body>
 <header>
@@ -189,7 +199,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Currency Converter &amp; Forex Spread Estimator</h1>
-<p class="subtitle">Estimate conversions across 30+ major currencies using fixed reference rates built into this page. Calculations run in your browser; rates are not live or automatically refreshed.</p>
+<p class="subtitle">Estimate conversions across 30+ major currencies using daily exchange rates. Calculations run in your browser.</p>
 <div class="calc-box">
 <h3>Global Currency Exchange Parameters</h3>
 <div class="form-row">
@@ -212,6 +222,8 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <strong>Exchange Rate Factor:</strong> Loading...
 </div>
 </div>
+<p id="rateStatus" style="font-size:12px;color:var(--muted);margin-top:8px;">Loading rates...</p>
+<p style="font-size:12px;color:var(--muted);"><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by ExchangeRate-API</a></p>
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -226,14 +238,14 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="unique-result" id="markupResult">
 Loading bank fee analysis...
 </div>
-<p class="small-note" style="color:#CBD5E1;font-size:12px;margin-top:8px;">The percentage is an assumption entered by you, not a live or verified rate from any bank. The result is a mathematical estimate only; the result label may use generic wording such as “typical”.</p>
+<p class="small-note" style="color:#CBD5E1;font-size:12px;margin-top:8px;">The percentage is an assumption entered by you, not a verified rate from any bank. The result is a mathematical estimate only; the result label may use generic wording such as “typical”.</p>
 </div>
 </div> <!-- Closing .tool-container -->
 </div> <!-- Closing .tool-layout -->
 <div class="content-section">
 <h2>Why Exchange Rates Matter</h2>
-<p>When you travel, shop from an overseas retailer or receive an invoice in another currency, a conversion estimate helps you understand the approximate cost in your own currency. Market exchange rates can change, while the reference values on this page remain fixed until the page code is updated.</p>
-<p>This Currency Converter includes more than 30 currencies, including US Dollars, Euros, British Pounds, Japanese Yen, Pakistani Rupees and UAE Dirhams. It calculates with fixed reference values embedded in the page code. It does not connect to a live exchange-rate feed, automatically refresh rates or display a verified rate timestamp. Treat the result as an illustration only and check the current quote from your bank or payment provider before exchanging, transferring or invoicing money.</p>
+<p>When you travel, shop from an overseas retailer or receive an invoice in another currency, a conversion estimate helps you understand the approximate cost in your own currency. Market exchange rates can change, while the reference rates on this page are updated about once a day.</p>
+<p>This Currency Converter includes more than 30 currencies, including US Dollars, Euros, British Pounds, Japanese Yen, Pakistani Rupees and UAE Dirhams. It loads daily reference rates and shows their update time, with saved rates as a backup. Treat the result as an illustration only and check the current quote from your bank or payment provider before exchanging, transferring or invoicing money.</p>
 <h2>The Bank Spread and Fee Estimator</h2>
 <p>The <strong>Hidden Bank Forex Spread &amp; Fee Estimator</strong> lets you model an assumed percentage reduction from the converted amount. It does not know your bank's actual exchange rate, spread or transaction fee. Providers set their own pricing, and the difference can depend on the card, account, currency pair and transaction.</p>
 <p>Enter a hypothetical markup percentage to see the estimated reduction in the converted amount. This is a planning illustration, not a quote of the fee your provider will charge.</p>
@@ -324,24 +336,24 @@ Loading bank fee analysis...
 <ul>
 <li><strong>Enter Amount:</strong> Input the numerical value you wish to convert.</li>
 <li><strong>Select Source &amp; Target:</strong> Choose your starting currency and the desired destination currency from our complete dropdown list.</li>
-<li><strong>Review the estimate:</strong> View the converted amount calculated from the page's fixed reference values and the resulting rate factor.</li>
+<li><strong>Review the estimate:</strong> View the converted amount calculated from the page's reference rates and the resulting rate factor.</li>
 <li><strong>Estimate Bank Fees:</strong> Adjust the hidden markup percentage to see how much bank spreads cost you!</li>
 </ul>
 <h2>Foreign Exchange Calculator: A Cross-Rate Example</h2>
-<p>Every reference value on this page is quoted against the US dollar, so a conversion between two other currencies is calculated through USD. For example, using the embedded values EUR = 0.92 per USD and GBP = 0.78 per USD, €200 ÷ 0.92 = about $217.39, then $217.39 × 0.78 = about £169.57. The displayed result is an estimate based on these fixed values; a bank or exchange provider may quote a different amount.</p>
+<p>Every reference value on this page is quoted against the US dollar, so a conversion between two other currencies is calculated through USD. For example, using example values EUR = 0.92 per USD and GBP = 0.78 per USD, €200 ÷ 0.92 = about $217.39, then $217.39 × 0.78 = about £169.57. The displayed result is an estimate based on these example values; a bank or exchange provider may quote a different amount.</p>
 <h2>Reading an Exchange Rate Calculator Result</h2>
-<p>For an illustration using the page's embedded reference value of 1 USD = 278.50 PKR, $500 converts to 139,250 PKR before any provider charges (500 × 278.50). If you enter a hypothetical 2.5% markup, the estimated reduction is 3,481.25 PKR (139,250 × 0.025), leaving 135,768.75 PKR. These figures demonstrate the calculation only; the reference value and markup are not a live quote or a statement of any provider's actual fee.</p>
+<p>For an illustration using an example rate of 1 USD = 278.50 PKR, $500 converts to 139,250 PKR before any provider charges (500 × 278.50). If you enter a hypothetical 2.5% markup, the estimated reduction is 3,481.25 PKR (139,250 × 0.025), leaving 135,768.75 PKR. These figures demonstrate the calculation only; the example rate and markup are not a quote or a statement of any provider's actual fee.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>1. How does this currency converter calculate an estimate?</h3>
-<p>It converts the source amount through the US dollar using the fixed reference values embedded in the page. The rate factor is the target currency's USD value divided by the source currency's USD value. The values are not live market quotes.</p>
+<p>It converts the source amount through the US dollar using the latest daily rates loaded by the page, or saved rates if they cannot be loaded. The rate factor is the target currency's USD value divided by the source currency's USD value.</p>
 <h3>2. What does the bank markup estimator show?</h3>
 <p>It applies the percentage you enter to the estimated converted amount and shows the assumed reduction and net amount. It does not retrieve your bank's actual spread or transaction fee.</p>
 <h3>3. Are my financial conversion queries saved on external servers?</h3>
-<p>No. Conversions run in your browser, so your amounts stay on your device.</p>
-<h3>4. Are the exchange rates live, and when were they updated?</h3>
-<p>No. The rates are fixed values embedded in this page; the converter does not connect to a live feed or show a verified update timestamp. They may become outdated, so check a current provider quote before making a transaction.</p>
+<p>No. Your amounts stay in your browser. The page only fetches a rate file from open.er-api.com; your amounts are not sent with that request.</p>
+<h3>4. How current are the exchange rates?</h3>
+<p>The page loads daily rates from ExchangeRate-API and shows when they were updated. If they cannot be loaded, it uses saved rates and says so. Check a current provider quote before making a transaction.</p>
 <h3>5. Why is my bank's foreign currency conversion different from this estimate?</h3>
-<p>Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are fixed reference values, not a live mid-market feed, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect.</p>
+<p>Your bank or payment provider may use a different rate and may add a separate fee. The rates on this page are daily reference values, so a difference from your statement is expected and cannot be used to infer the provider's exact markup. Enter a hypothetical percentage in the estimator to see its mathematical effect.</p>
 <h3>6. Can I use these reference values for an invoice or large transfer?</h3>
 <p>No. For invoices, contracts, accounting entries or large transfers, use the rate and fees confirmed by your bank or payment provider for the relevant transaction date.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
@@ -437,8 +449,22 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   
   convertCurrency();
-  
+  loadRates();
 });
+
+async function loadRates() {
+  const status = document.getElementById('rateStatus');
+  try {
+    const res = await fetch('https://open.er-api.com/v6/latest/USD');
+    const data = await res.json();
+    if (!res.ok || data.result !== 'success' || !Object.keys(exchangeRates).every(code => data.rates[code] > 0)) throw new Error('Bad rate data');
+    Object.keys(exchangeRates).forEach(code => exchangeRates[code] = data.rates[code]);
+    status.textContent = 'Rates updated: ' + data.time_last_update_utc.replace('+0000', 'UTC');
+    convertCurrency();
+  } catch (e) {
+    status.textContent = 'Showing saved rates';
+  }
+}
 
 function convertCurrency() {
   const amount = parseFloat(document.getElementById('amount').value) || 0;

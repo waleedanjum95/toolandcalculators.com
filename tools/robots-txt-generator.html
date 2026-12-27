@@ -127,6 +127,62 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a Robots.txt file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A robots.txt file is a text file that tells web crawlers which pages or files they can or cannot request from your site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my website data or server structure saved on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The file is made in your browser and your rules are not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can robots.txt completely hide a page from Google search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Robots.txt prevents crawling, but if other sites link to the URL, Google may still index the page address without content snippets unless a noindex tag is used."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the live collision auditor work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It checks your allow and disallow rules and warns you if they conflict or overlap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can robots.txt force every bot to follow the rules?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Robots.txt is a voluntary crawling protocol for compliant crawlers. It does not authenticate bots, enforce access control or prevent a malicious crawler from requesting a URL. Protect private content with authentication or server-side access controls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should the robots.txt file go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At the root of your site, for example https://example.com/robots.txt. Crawlers do not look for it in subfolders."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

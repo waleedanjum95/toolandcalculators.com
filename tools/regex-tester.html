@@ -124,6 +124,62 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a Regex Tester & Matcher?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A regex tester lets you try a regular expression on some text and see what it matches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my test data transmitted or stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Matching runs in your browser and your text is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my regex pattern returning no matches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check for escaping backslashes, incorrect quantifier bounds, or strict anchor constraints (like ^ and $) that might restrict matching."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can this tool handle capture groups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It lists the capture groups (the parts in brackets) along with the full matches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which regular-expression flavor does this tester use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It uses JavaScript regular-expression syntax. Patterns written for PCRE, Python, .NET or grep may use features or escaping rules that behave differently, so test them in the same runtime that will execute your code."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my regex work here but not in my code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regex flavours differ. This tester uses JavaScript syntax, so lookbehind, named groups and escaping rules can differ from Python, PHP or grep."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

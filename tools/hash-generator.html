@@ -125,6 +125,70 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a cryptographic hash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A hash is a one-way function that turns any input into a fixed-length string. You cannot turn the hash back into the original text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my input texts or secrets sent to an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Hashing runs in your browser using built-in JavaScript tools."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is MD5 considered insecure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD5 is weak because it is possible to find two different inputs that produce the same hash. This is called a collision."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the entropy and crack-time panel actually estimate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It estimates a theoretical search space from the input length and whether lowercase letters, uppercase letters, digits or other characters appear. Its crack-time labels are broad length-based categories, not a measured attack simulation or a reliable estimate of how quickly a real password could be guessed. It does not measure the true unpredictability of arbitrary text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use SHA-256 or SHA-512 to store user passwords?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. These general-purpose hashes are designed to be fast, which makes large-scale guessing easier if password hashes are stolen. Use a dedicated password-hashing algorithm such as Argon2id, scrypt or bcrypt with a unique salt and appropriate work settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a hash be reversed to get the original text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly. A hash is one-way, but short or common inputs can be guessed by trying many candidates, which is why passwords need salted, slow hashes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which hash should I use to check a downloaded file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare the SHA-256 value published by the site with the one you compute from your copy. If they match exactly, the file is intact."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -263,7 +327,7 @@ Disclaimer: This tool is for general use. Please check important results yoursel
 <h3>7. Which hash should I use to check a downloaded file?</h3>
 <p>Compare the SHA-256 value published by the site with the one you compute from your copy. If they match exactly, the file is intact.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
-Other Free Tools: <a href="password-generator.html" style="color:var(--emerald);">Password Generator</a>, <a href="memorable-password-transformer.html" style="color:var(--emerald);">Memorable Password Transformer</a>, <a href="json-formatter.html" style="color:var(--emerald);">JSON Formatter &amp; Minifier</a>, <a href="html-entity-encoder-decoder.html" style="color:var(--emerald);">HTML Entity Encoder / Decoder</a>
+Other Free Tools: <a href="memorable-password-transformer.html" style="color:var(--emerald);">Memorable Password Transformer</a>, <a href="json-formatter.html" style="color:var(--emerald);">JSON Formatter &amp; Minifier</a>, <a href="html-entity-encoder-decoder.html" style="color:var(--emerald);">HTML Entity Encoder / Decoder</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>

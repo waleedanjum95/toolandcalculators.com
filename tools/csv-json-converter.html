@@ -121,6 +121,62 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a CSV / JSON Data Converter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a tool that turns CSV rows into a JSON array, and the other way round."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my input data sent or stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The conversion runs in your browser and your data is not uploaded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can this tool handle large spreadsheet datasets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, it can handle fairly large files because it runs on your device. Very large files depend on your browser's memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are CSV headers handled during conversion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The first row of your CSV is used as the keys for the JSON objects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if CSV rows have missing or extra columns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rows with a different number of fields can produce incomplete or misaligned objects, depending on the input. Check that each row has the same number of columns as the header and that commas or quotation marks inside a field are properly quoted before converting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my CSV columns shift after converting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A value containing a comma was not wrapped in double quotes, so it was read as two columns. Quote the value or export with quoting turned on."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

@@ -127,6 +127,70 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Base64 encoding used for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Base64 turns binary or text data into plain ASCII characters, so it can be sent safely over channels that only handle text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my input text transmitted or stored on an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The text is converted to and from Base64 on your device, so the content you paste is not sent to a server."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Base64 increase file size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Base64 encodes every 3 bytes of binary data into 4 characters of ASCII text, resulting in roughly a 33% expansion overhead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do the equal signs (=) at the end mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Equal signs are padding characters used to complete the final block of 4 characters when the input byte count is not divisible by 3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Base64 encode emojis and other Unicode text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Text is converted to UTF-8 bytes before Base64 encoding, so characters such as accented letters and emojis can be represented. When decoding, the bytes are interpreted as UTF-8 text; arbitrary binary data should be handled as bytes rather than assumed to be readable text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Base64 a way to encrypt data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It only changes how bytes are written as text. Anyone can reverse it, so it gives no secrecy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my Base64 end with equals signs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are padding. Base64 works in groups of three bytes, and one or two = signs fill the last group when the input does not divide evenly."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>

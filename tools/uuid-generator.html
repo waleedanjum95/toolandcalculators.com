@@ -126,6 +126,62 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .content-section{padding:20px;margin:30px auto}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between UUID v4 and v1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UUID v4 is made from random numbers. UUID v1 is made from a timestamp and the computer's MAC address."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my generated UUIDs stored or sent to an external server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. UUIDs are generated in your browser and are not sent anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can two generated UUIDs ever collide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The chance of a collision in UUID v4 is so small (1 in $5.3 \\times 10^{36}$) that you can ignore it in real systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the live entropy auditor work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It looks at your version and batch size as you change them, and shows the entropy and the storage size."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many possible values can a UUID v4 represent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UUID v4 reserves 6 of its 128 bits for the version and variant fields, leaving 122 random bits. That creates 2^122 possible values. Collisions are extraordinarily unlikely at ordinary volumes, but the identifier is not mathematically guaranteed to be unique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can two UUIDs ever be the same?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In theory yes, in practice almost never. With random version 4 values the chance is so small that systems treat them as unique."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
