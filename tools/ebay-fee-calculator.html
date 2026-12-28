@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free eBay Fee Calculator &amp; Profit Per Sale Finder | ToolAndCalculators</title>
-<meta name="description" content="Calculate eBay final value fees, per-order fees, shipping and promoted listing costs to see your real profit and the minimum price to charge.">
+<title>eBay Fee Calculator - Profit, Margin &amp; Minimum Price Finder</title>
+<meta name="description" content="eBay fee calculator for fees, profit, margin and the minimum price to charge, with shipping, sales tax and promoted listings.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolandcalculators.com/tools/ebay-fee-calculator">
 <meta name="theme-color" content="#0F172A">
-<meta property="og:title" content="Free eBay Fee Calculator &amp; Profit Per Sale Finder | ToolAndCalculators">
-<meta property="og:description" content="Calculate eBay final value fees, per-order fees, shipping and promoted listing costs to see your real profit and the minimum price to charge.">
+<meta property="og:title" content="eBay Fee Calculator - Profit, Margin &amp; Minimum Price Finder">
+<meta property="og:description" content="eBay fee calculator for fees, profit, margin and the minimum price to charge, with shipping, sales tax and promoted listings.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toolandcalculators.com/tools/ebay-fee-calculator">
 <meta property="og:site_name" content="ToolAndCalculators">
@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free eBay Fee Calculator &amp; Profit Per Sale Finder | ToolAndCalculators">
-<meta name="twitter:description" content="Calculate eBay final value fees, per-order fees, shipping and promoted listing costs to see your real profit and the minimum price to charge.">
+<meta name="twitter:title" content="eBay Fee Calculator - Profit, Margin &amp; Minimum Price Finder">
+<meta name="twitter:description" content="eBay fee calculator for fees, profit, margin and the minimum price to charge, with shipping, sales tax and promoted listings.">
 <meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
 <link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
@@ -63,7 +63,7 @@
       "name": "What are Promoted Listings fees?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is an optional advertising rate you pay only when a sale comes through a promoted listing. Enter your rate to include it."
+        "text": "It is optional promoted listings advertising, charged only when a sale comes through a promoted listing. Enter your rate to include it."
       }
     },
     {
@@ -111,9 +111,12 @@
       "name": "Is the eBay commission the same for every category?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Final value fee rates differ by category, seller type and country, and they change over time. The 13.6% here is an illustrative default, not a verified current rate for every seller or category. Replace it with the rate shown in your own Seller Hub before relying on the estimate."
+        "text": "No. In the US, most categories are 13.6% up to $7,500, then 2.35% (checked December 2026). Category and Store rates differ, so check Seller Hub."
       }
-    }
+    },
+    {"@type": "Question", "name": "How much does eBay take from a $100 sale?", "acceptedAnswer": {"@type": "Answer", "text": "In most US categories without a Store, about $14.00: 13.6% plus $0.40. That assumes $100 is the full total; promoted listings cost extra."}},
+    {"@type": "Question", "name": "What percentage does eBay take in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 13.6% in most US categories, plus a $0.30 or $0.40 per-order fee. Some categories and Store plans have other rates."}},
+    {"@type": "Question", "name": "Is the eBay fee based on item price or total amount?", "acceptedAnswer": {"@type": "Answer", "text": "On the total amount. That includes the item price, the shipping charged to the buyer and sales tax."}}
   ]
 }
 </script>
@@ -193,10 +196,15 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "eBay Fee Calculator & Minimum Price Finder",
+  "name": "eBay Fee Calculator - Profit, Margin & Minimum Price Finder",
   "url": "https://toolandcalculators.com/tools/ebay-fee-calculator",
   "applicationCategory": "UtilityApplication",
-  "operatingSystem": "All"
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
 }
 </script>
 </head>
@@ -216,10 +224,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>eBay Fee Calculator &amp; Minimum Price Finder</h1>
-<p class="subtitle">See what eBay keeps from each sale, your real profit after item cost and postage, and the lowest price that still pays you.</p>
+<p class="subtitle">See what eBay keeps from each sale, your real profit and margin after item cost and postage, and the lowest price that still pays you.</p>
 <div class="calc-box">
 <h3>Sale Details</h3>
-<div class="form-row" style="margin-top:10px;"><label for="price">Item Price ($):</label><input type="number" class="calc-in" id="price" value="50" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="ship">Shipping Charged to Buyer ($):</label><input type="number" class="calc-in" id="ship" value="6" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="cogs">Item Cost ($):</label><input type="number" class="calc-in" id="cogs" value="20" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="shipcost">Your Actual Postage Cost ($):</label><input type="number" class="calc-in" id="shipcost" value="6" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fvf">Final Value Fee (%):</label><input type="number" class="calc-in" id="fvf" value="13.6" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Per-Order Fee ($):</label><input type="number" class="calc-in" id="fixed" value="0.4" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="promo">Promoted Listings Rate (%):</label><input type="number" class="calc-in" id="promo" value="0" min="0" step="0.5" oninput="run()"></div>
+<div class="form-row" style="margin-top:10px;"><label for="price">Item Price ($):</label><input type="number" class="calc-in" id="price" value="50" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="ship">Shipping Charged to Buyer ($):</label><input type="number" class="calc-in" id="ship" value="6" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="tax">Sales Tax Collected ($):</label><input type="number" class="calc-in" id="tax" value="0" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="cogs">Item Cost ($):</label><input type="number" class="calc-in" id="cogs" value="20" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="shipcost">Your Actual Postage Cost ($):</label><input type="number" class="calc-in" id="shipcost" value="6" min="0" step="0.5" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fvf">Final Value Fee (%):</label><input type="number" class="calc-in" id="fvf" value="13.6" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Per-Order Fee ($):</label><input type="number" class="calc-in" id="fixed" value="0.40" min="0" step="0.01" oninput="feeTyped=true;run()"></div><div class="form-row" style="margin-top:10px;"><label for="promo">Promoted Listings Rate (%):</label><input type="number" class="calc-in" id="promo" value="0" min="0" step="0.5" oninput="run()"></div>
 <button type="button" class="calc-btn" onclick="run()">Calculate eBay Profit</button>
 <div class="result-display" id="mainResult">Calculating...</div>
 </div>
@@ -233,12 +241,13 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 <div class="content-section">
-<h2>The Fee You Forget: eBay Charges on Shipping Too</h2><p>The final value fee is normally charged on the whole order total, which includes the shipping you charge the buyer. Many new sellers only count the item price and are surprised when the fee looks bigger than expected.</p><p>This calculator uses the order total, adds the per-order fee, and lets you include a Promoted Listings rate so ad-driven sales are not a surprise.</p><h2>Pricing From the Profit You Need</h2><p>Instead of guessing, the Minimum Price box starts from the profit you want per sale and works backwards through fees, item cost and postage.</p><p>Fee rates differ by category and seller status and change over time. The defaults are example rates, so check your own category in eBay Seller Hub.</p>
+<h2>The Fee You Forget: eBay Charges on Shipping Too</h2><p>The final value fee is normally charged on the whole order total, which includes the shipping you charge the buyer. Many new sellers only count the item price and are surprised when the fee looks bigger than expected.</p><p>Use it as an eBay fees calculator, eBay charges calculator, eBay cost calculator or eBay commission calculator to see what a sale really costs, including cost of goods sold. Like other online marketplace fees, these come out of your payout.</p><p>This calculator uses the order total, adds the per-order fee, and lets you include a Promoted Listings rate so ad-driven sales are not a surprise.</p><h2>Pricing From the Profit You Need</h2><p>Instead of guessing, the Minimum Price box starts from the profit you want per sale and works backwards through fees, item cost and postage. Set the target profit to 0 to find your break-even price.</p><p>Fee rates differ by category and seller status and change over time. The defaults are example rates, so check your own category in eBay Seller Hub.</p>
 <h2>A Worked Example: A $50 Item With $6 Shipping</h2><p>Using the example assumption of a 13.6% final value fee plus $0.40, the $56 order total produces a fee of $8.016, rounded to $8.02. After a $20 item cost and $6 postage, you make $21.98, a margin of 39.3%.</p><p>Add a 5% Promoted Listings rate and the fees rise to about $10.82, leaving about $19.18. To earn $10 per sale at the default fees, the item should be listed at about $36.13 with $6 shipping.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Counting fees on the item price only.</strong> Shipping is part of the base.</li><li><strong>Missing taxes in the base.</strong> In some markets the fee also applies to tax collected, so check your region.</li><li><strong>Using one fee rate for every category.</strong> Rates differ by category, so check yours.</li><li><strong>Forgetting returns.</strong> A return can cost you postage both ways.</li></ul><h2>The Formulas Behind the Numbers</h2>
 <div class="formula-box"><strong>eBay Fee Formulas:</strong>1. Order Total = Item Price + Shipping Charged
-2. Fees = Order Total × (Final Value % + Promoted %) + Per-Order Fee
+   Fee Base = Order Total + Sales Tax
+2. Fees = Fee Base × (Final Value % + Promoted %) + Per-Order Fee
 3. Profit = Order Total − Fees − Item Cost − Postage
-4. Min Order Total = (Target Profit + Per-Order Fee + Costs) ÷ (1 − Fee %)</div>
+4. Min Order Total = (Target Profit + Per-Order Fee + Costs + Tax × Fee %) ÷ (1 − Fee %)</div>
 <h2>Example Fees by Order Total (13.6% + $0.40)</h2>
 <div class="table-responsive"><table class="content-table"><thead><tr><th>Order Total</th><th>eBay Fee</th><th>You Keep</th><th>Effective Rate</th></tr></thead><tbody><tr><td>$20.00</td><td>$3.12</td><td>$16.88</td><td>15.60%</td></tr><tr><td>$50.00</td><td>$7.20</td><td>$42.80</td><td>14.40%</td></tr><tr><td>$100.00</td><td>$14.00</td><td>$86.00</td><td>14.00%</td></tr><tr><td>$250.00</td><td>$34.40</td><td>$215.60</td><td>13.76%</td></tr></tbody></table></div>
 <h2>How to Use This Calculator</h2>
@@ -249,15 +258,21 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <p>This works as an eBay margin calculator too. Enter your own numbers and read the margin line. If it falls under the margin you need, raise the price or lower the postage you absorb.</p>
 
 <h2>Frequently Asked Questions</h2>
-<h3>1. Does eBay charge fees on shipping?</h3><p>Final value fees are generally calculated on the total the buyer pays, which includes shipping. Check eBay fee pages for the rules in your category and country.</p><h3>2. What are Promoted Listings fees?</h3><p>It is an optional advertising rate you pay only when a sale comes through a promoted listing. Enter your rate to include it.</p><h3>3. Is my sales data stored?</h3><p>No. Everything is calculated in your browser.</p>
+<h3>1. Does eBay charge fees on shipping?</h3><p>Final value fees are generally calculated on the total the buyer pays, which includes shipping. Check eBay fee pages for the rules in your category and country.</p><h3>2. What are Promoted Listings fees?</h3><p>It is optional promoted listings advertising, charged only when a sale comes through a promoted listing. Enter your rate to include it.</p><h3>3. Is my sales data stored?</h3><p>No. Everything is calculated in your browser.</p>
 <h3>4. Does eBay charge a fee on sales tax?</h3><p>In some markets the fee base includes tax collected from the buyer. Check eBay fee pages for your country and category.</p><h3>5. Is it worth selling low-priced items on eBay?</h3><p>The per-order fee takes a bigger share of a cheap sale. Enter your own price in the calculator to see if the profit is still worth the effort.</p><h3>6. How can I lower my eBay fees?</h3><p>Options include lowering or skipping Promoted Listings, choosing a better category, or looking at a store subscription. Test each in the calculator.</p><h3>7. How do I calculate eBay selling fees by hand?</h3>
 <p>Add the item price and the shipping you charge, multiply by the final value fee percentage, then add the per-order fee. For a $34.00 order at 13.6% plus $0.40 that is $4.62 plus $0.40, which makes $5.02.</p>
 
 <h3>8. Is the eBay commission the same for every category?</h3>
-<p>No. Final value fee rates differ by category, seller type and country, and they change over time. The 13.6% here is an illustrative default, not a verified current rate for every seller or category. Replace it with the rate shown in your own Seller Hub before relying on the estimate.</p>
+<p>No. In the US, most categories are 13.6% up to $7,500, then 2.35% (checked December 2026). Category and Store rates differ, so check Seller Hub.</p>
+<h3>9. How much does eBay take from a $100 sale?</h3>
+<p>In most US categories without a Store, about $14.00: 13.6% plus $0.40. That assumes $100 is the full total; promoted listings cost extra.</p>
+<h3>10. What percentage does eBay take in 2026?</h3>
+<p>Usually 13.6% in most US categories, plus a $0.30 or $0.40 per-order fee. Some categories and Store plans have other rates.</p>
+<h3>11. Is the eBay fee based on item price or total amount?</h3>
+<p>On the total amount. That includes the item price, the shipping charged to the buyer and sales tax.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="etsy-fee-calculator.html" style="color:var(--emerald);">Etsy Fee Calculator</a>, <a href="amazon-fba-profit-calculator.html" style="color:var(--emerald);">Amazon FBA Profit Calculator</a>, <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a></p>
-<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
+<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> December 2026</span></div>
 </div>
 </main>
 <footer>
@@ -288,14 +303,16 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </footer>
 <script>
+let feeTyped=false;
 const $=i=>document.getElementById(i);const m=x=>'$'+(isFinite(x)?x:0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const p=x=>(isFinite(x)?x:0).toFixed(2)+'%';
-function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
+function autoFee(total){return Math.round(total*100)<=1000?0.3:0.4}
+function run(){if(!feeTyped){const n=i=>parseFloat($(i).value)||0;$('fixed').value=autoFee(n('price')+n('ship')+n('tax')).toFixed(2)}const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
 const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
 const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
 document.addEventListener('DOMContentLoaded',()=>{run();});
-function calc(v){const R=v.price+v.ship;const r=(v.fvf+v.promo)/100;const fees=R*r+v.fixed;const pr=R-fees-v.cogs-v.shipcost;
-const a=`<strong>Total eBay Fees:</strong> ${m(fees)}<br><strong>Net Profit:</strong> ${m(pr)}<br><strong>Profit Margin:</strong> ${p(R?pr/R*100:0)}`;
-if(r>=1)return[a,'Fee rate must be below 100%.'];const Rm=(v.tp+v.fixed+v.cogs+v.shipcost)/(1-r);const pm=Math.max(Rm-v.ship,0);
+function calc(v){const R=v.price+v.ship;const r=(v.fvf+v.promo)/100;const base=R+v.tax;const fees=base*r+v.fixed;const pr=R-fees-v.cogs-v.shipcost;
+const a=`<strong>Total eBay Fees:</strong> ${m(fees)}<br><strong>Net Profit:</strong> ${m(pr)}<br><strong>Profit Margin:</strong> ${p(R?pr/R*100:0)}<br><strong>Fee charged on:</strong> ${m(base)} (item + shipping + tax)`;
+if(r>=1)return[a,'Fee rate must be below 100%.'];const need=f=>(v.tp+f+v.cogs+v.shipcost+v.tax*r)/(1-r);let Rm=need(feeTyped?v.fixed:0.3);if(!feeTyped&&autoFee(Math.max(Rm,v.ship)+v.tax)!==0.3)Rm=need(0.4);const pm=Math.max(Rm-v.ship,0);
 const b=`✨ To earn <strong>${m(v.tp)}</strong> per sale, list at <strong>${m(pm)}</strong> with ${m(v.ship)} shipping. ${v.price<pm?'Your price is '+m(pm-v.price)+' too low.':'Your current price already clears it.'}`;return[a,b]}
 </script>
 <script src="/assets/cookie-consent.js" defer></script>
