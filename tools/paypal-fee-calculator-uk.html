@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free PayPal Fee Calculator UK (£) &amp; Stripe UK Comparison | ToolAndCalculators</title>
-<meta name="description" content="Calculate PayPal UK fees in pounds, including EEA and international buyer fees, and compare the cost with Stripe UK over a month of orders.">
+<title>PayPal Fees Calculator UK - Charges, Reverse Amount &amp; Overseas Fees</title>
+<meta name="description" content="UK PayPal fees and charges, the reverse amount to ask for, and what an overseas payment costs from the EEA or the rest of the world.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolandcalculators.com/tools/paypal-fee-calculator-uk">
 <meta name="theme-color" content="#0F172A">
-<meta property="og:title" content="Free PayPal Fee Calculator UK (£) &amp; Stripe UK Comparison | ToolAndCalculators">
-<meta property="og:description" content="Calculate PayPal UK fees in pounds, including EEA and international buyer fees, and compare the cost with Stripe UK over a month of orders.">
+<meta property="og:title" content="PayPal Fees Calculator UK - Charges, Reverse Amount &amp; Overseas Fees">
+<meta property="og:description" content="UK PayPal fees and charges, the reverse amount to ask for, and what an overseas payment costs from the EEA or the rest of the world.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toolandcalculators.com/tools/paypal-fee-calculator-uk">
 <meta property="og:site_name" content="ToolAndCalculators">
@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free PayPal Fee Calculator UK (£) &amp; Stripe UK Comparison | ToolAndCalculators">
-<meta name="twitter:description" content="Calculate PayPal UK fees in pounds, including EEA and international buyer fees, and compare the cost with Stripe UK over a month of orders.">
+<meta name="twitter:title" content="PayPal Fees Calculator UK - Charges, Reverse Amount &amp; Overseas Fees">
+<meta name="twitter:description" content="UK PayPal fees and charges, the reverse amount to ask for, and what an overseas payment costs from the EEA or the rest of the world.">
 <meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
 <link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
@@ -63,7 +63,7 @@
       "name": "What extra fee applies to overseas buyers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "PayPal adds a further percentage for international buyers, commonly lower for the EEA and higher elsewhere. Enter it in the international field."
+        "text": "PayPal adds 1.29% for EEA payers and 1.99% for payers in the rest of the world. Choose the payer location in the dropdown."
       }
     },
     {
@@ -113,7 +113,10 @@
         "@type": "Answer",
         "text": "At 2.9% plus 30p it is about 45p, which is nearly 9% of the sale. The fixed 30p is the reason very small payments are so expensive."
       }
-    }
+    },
+    {"@type": "Question", "name": "How much does PayPal charge on £100 in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "On a standard UK payment the fee is £3.20 (2.9% plus £0.30), so you receive £96.80."}},
+    {"@type": "Question", "name": "Does PayPal charge extra for payments from abroad?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It adds 1.29% for EEA payers and 1.99% for the rest of the world. On £100 the total is £4.49 or £5.19, before any currency conversion."}},
+    {"@type": "Question", "name": "How much should I ask for to receive £100 after PayPal fees?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for £103.30 from a UK payer. Overseas payers cost more, so choose their location and use the reverse box."}}
   ]
 }
 </script>
@@ -193,10 +196,15 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "PayPal Fee Calculator UK (GBP)",
+  "name": "PayPal Fees Calculator UK - Charges, Reverse Amount & Overseas Fees",
   "url": "https://toolandcalculators.com/tools/paypal-fee-calculator-uk",
   "applicationCategory": "UtilityApplication",
-  "operatingSystem": "All"
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+  }
 }
 </script>
 </head>
@@ -215,46 +223,55 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <main class="container">
 <div class="tool-layout">
 <div class="tool-container">
-<h1>PayPal Fee Calculator UK (GBP)</h1>
-<p class="subtitle">See what PayPal keeps from a UK sale in pounds, how much more overseas buyers cost, and what you would save with Stripe.</p>
+<h1>PayPal Fees Calculator UK</h1>
+<p class="subtitle">Work out PayPal charges, the reverse amount to ask for and the cost of overseas payments, all in pounds.</p>
 <div class="calc-box">
 <h3>Payment Details</h3>
-<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount (£):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">PayPal Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Transaction (£):</label><input type="number" class="calc-in" id="fixed" value="0.3" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Extra International Buyer Fee (%):</label><input type="number" class="calc-in" id="intl" value="0" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div>
+<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount (£):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">PayPal Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Transaction (£):</label><input type="number" class="calc-in" id="fixed" value="0.30" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Payer Location:</label><select class="calc-in" id="intl" onchange="run()"><option value="0">UK payer (2.9% + £0.30)</option><option value="1.29">EEA payer (+1.29%)</option><option value="1.99">Rest of world payer (+1.99%)</option></select></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="want">Reverse: Amount You Want to Receive (£):</label><input type="number" class="calc-in" id="want" value="100" min="0" step="1" oninput="run()"></div>
 <button type="button" class="calc-btn" onclick="run()">Calculate PayPal Fee</button>
 <div class="result-display" id="mainResult">Calculating...</div>
+<div class="result-display" id="reverseResult">Calculating...</div>
+<p style="font-size:12px;color:var(--muted);margin-top:10px;">PayPal UK merchant fees, checked December 2026. PayPal rates differ by transaction type, so check your PayPal account.</p>
 </div>
 <div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers. Rates change, so confirm current fees with the provider.</div>
 <div class="unique-section">
 <h3>💡 Unique Feature: PayPal vs Stripe UK Monthly Cost</h3>
-<p>The Stripe fields are filled with the commonly published UK card rate. Enter your monthly orders to see the yearly cost of the gap.</p>
+<p>The Stripe fields are filled with the commonly published UK card rate. This box compares UK payer rates. Enter your monthly orders to see the yearly cost of the gap.</p>
 <div class="form-row" style="margin-top:10px;"><label for="sp" style="color:#CBD5E1;">Stripe Card Fee (%):</label><input type="number" class="calc-in" id="sp" value="1.5" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="sf" style="color:#CBD5E1;">Stripe Fixed Fee (£):</label><input type="number" class="calc-in" id="sf" value="0.2" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="orders" style="color:#CBD5E1;">Orders per Month:</label><input type="number" class="calc-in" id="orders" value="50" min="0" step="1" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div>
 <div class="unique-result" id="uniqueResult">Loading...</div>
 </div>
 </div>
 </div>
 <div class="content-section">
-<h2>PayPal Fees for UK Sellers</h2><p>UK businesses usually pay a percentage plus a fixed fee in pence on each domestic sale. When the buyer is abroad, PayPal adds a further percentage that is lower for buyers in the EEA and higher for buyers elsewhere, and converting currency adds more.</p><p>The fixed fee is the part small sellers feel most. On a £5 sale it is a big share of the price, so the effective rate can be far above the headline percentage.</p><h2>Is PayPal Worth It Against Stripe UK?</h2><p>Many UK shops offer both because some customers prefer PayPal. Stripe UK card rates are commonly lower, so the comparison box shows exactly how much extra a sale costs you through PayPal.</p><p>If the gap is large, make the cheaper option the default at checkout and keep PayPal as an alternative. Confirm both rates in your own accounts first.</p>
+<h2>PayPal Fees for UK Sellers</h2><p>This page works as a PayPal fee calculator UK sellers can use to check payment processing fees before pricing. It is also a PayPal charges calculator UK freelancers can use before sending a freelancer invoice.</p><p>UK businesses usually pay a percentage plus a fixed fee in pence on each domestic sale. When the buyer is abroad, PayPal adds a further percentage that is lower for buyers in the EEA and higher for buyers elsewhere, and converting currency adds more. These international payment fees are 1.29% for EEA payers and 1.99% for the rest of the world. A cross-border payment in another currency may also carry a charge for converting it.</p><p>The fixed fee is the part small sellers feel most. On a £5 sale it is a big share of the price, so the effective rate can be far above the headline percentage.</p><h2>Is PayPal Worth It Against Stripe UK?</h2><p>Many UK shops offer both because some customers prefer PayPal. Stripe UK card rates are commonly lower, so the comparison box shows exactly how much extra a sale costs you through PayPal.</p><p>If the gap is large, make the cheaper option the default at checkout and keep PayPal as an alternative. Confirm both rates in your own accounts first.</p>
 <h2>A Worked Example: £100 Through PayPal UK</h2><p>A £100 UK sale at 2.9% + £0.30 costs £3.20 in fees, so you receive £96.80. The same sale through Stripe UK at 1.5% + £0.20 costs £1.70, a gap of £1.50 per sale. Over 50 orders a month that is £75.00 a month, or £900.00 a year.</p><p>Now add an extra 1.99% for a buyer outside the EEA. The PayPal fee on the same £100 becomes £5.19, leaving £94.81. An EEA buyer at 1.29% extra costs £4.49.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Looking only at the headline percentage.</strong> The 30p matters a lot on small orders.</li><li><strong>Ignoring the international buyer fee.</strong> Overseas customers cost more than UK ones.</li><li><strong>Forgetting conversion.</strong> Receiving other currencies can add a charge on top.</li><li><strong>Never comparing providers.</strong> A small gap per sale becomes a large yearly number.</li></ul><h2>The Formulas Behind the Numbers</h2>
 <div class="formula-box"><strong>PayPal UK Fee Formulas:</strong>1. Fee = Amount × (PayPal % + International % + Conversion %) + Fixed Fee
 2. You Receive = Amount − Fee
-3. Yearly Gap = (PayPal Fee − Stripe Fee) × Orders per Month × 12</div>
+3. Amount to Ask = (Amount Wanted + Fixed Fee) ÷ (1 − Total %)
+4. Yearly Gap = (PayPal Fee − Stripe Fee) × Orders per Month × 12</div>
 <h2>Example Fees at Common Payment Sizes (2.9% + £0.30)</h2>
 <div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>PayPal Fee</th><th>You Receive</th><th>Effective Rate</th></tr></thead><tbody><tr><td>£10.00</td><td>£0.59</td><td>£9.41</td><td>5.90%</td></tr><tr><td>£25.00</td><td>£1.03</td><td>£23.98</td><td>4.10%</td></tr><tr><td>£50.00</td><td>£1.75</td><td>£48.25</td><td>3.50%</td></tr><tr><td>£100.00</td><td>£3.20</td><td>£96.80</td><td>3.20%</td></tr><tr><td>£500.00</td><td>£14.80</td><td>£485.20</td><td>2.96%</td></tr></tbody></table></div>
-<h2>How to Use This Calculator</h2>
-<ul><li><strong>Enter the sale amount</strong> in pounds.</li><li><strong>Check your PayPal rates</strong> in your fee schedule.</li><li><strong>Add the international buyer fee</strong> for overseas sales.</li><li><strong>Enter monthly orders</strong> to compare with Stripe.</li></ul>
+<h2>How to Use This PayPal Fees UK Calculator</h2>
+<ul><li><strong>Enter the sale amount</strong> in pounds.</li><li><strong>Check your PayPal rates</strong> in your fee schedule.</li><li><strong>Choose the payer location</strong>: UK, EEA or rest of world.</li><li><strong>Use the reverse box</strong> in this PayPal calculator UK tool to find what to ask for.</li><li><strong>Enter monthly orders</strong> to compare with Stripe.</li></ul>
 <h2>PayPal Charges UK Sellers See Across a Month</h2>
 <p>A small UK shop might take 120 orders a month at an average of £18. At 2.9% plus 30p, each order costs £0.82, so PayPal charges come to £98.64 a month. Through Stripe UK at 1.5% plus 20p the same orders cost £0.47 each, or £56.40 a month. That is £42.24 a month, or £506.88 a year, before any international buyer fees. Put your own order count in the box to see your real figure.</p>
 
 <h2>Frequently Asked Questions</h2>
-<h3>1. How much does PayPal charge UK sellers?</h3><p>Domestic sales commonly cost 2.9% plus a fixed fee of 30p. Check the current PayPal UK merchant fee page for your account.</p><h3>2. What extra fee applies to overseas buyers?</h3><p>PayPal adds a further percentage for international buyers, commonly lower for the EEA and higher elsewhere. Enter it in the international field.</p><h3>3. Why are small payments so expensive on PayPal?</h3><p>The fixed fee is charged on every transaction, so it takes a bigger share of a small sale.</p><h3>4. Are there cheaper PayPal rates?</h3><p>Some payment types, such as certain QR code payments, can be priced differently. Check the PayPal fee page for those.</p><h3>5. Does PayPal refund the fee on refunds?</h3><p>Generally it does not return the original fee, so refunds cost you. Check current PayPal terms.</p><h3>6. Is my data stored?</h3><p>No. Everything is calculated in your browser.</p>
+<h3>1. How much does PayPal charge UK sellers?</h3><p>Domestic sales commonly cost 2.9% plus a fixed fee of 30p. Check the current PayPal UK merchant fee page for your account.</p><h3>2. What extra fee applies to overseas buyers?</h3><p>PayPal adds 1.29% for EEA payers and 1.99% for payers in the rest of the world. Choose the payer location in the dropdown.</p><h3>3. Why are small payments so expensive on PayPal?</h3><p>The fixed fee is charged on every transaction, so it takes a bigger share of a small sale.</p><h3>4. Are there cheaper PayPal rates?</h3><p>Some payment types, such as certain QR code payments, can be priced differently. Check the PayPal fee page for those.</p><h3>5. Does PayPal refund the fee on refunds?</h3><p>Generally it does not return the original fee, so refunds cost you. Check current PayPal terms.</p><h3>6. Is my data stored?</h3><p>No. Everything is calculated in your browser.</p>
 <h3>7. How much are PayPal charges UK sellers pay on a £20 sale?</h3>
 <p>At 2.9% plus 30p the fee is £0.88, so you keep £19.12. The effective rate is 4.4%.</p>
 
 <h3>8. What does PayPal charge on a £5 payment?</h3>
 <p>At 2.9% plus 30p it is about 45p, which is nearly 9% of the sale. The fixed 30p is the reason very small payments are so expensive.</p>
 
+<h3>9. How much does PayPal charge on £100 in the UK?</h3>
+<p>On a standard UK payment the fee is £3.20 (2.9% plus £0.30), so you receive £96.80.</p>
+<h3>10. Does PayPal charge extra for payments from abroad?</h3>
+<p>Yes. It adds 1.29% for EEA payers and 1.99% for the rest of the world. On £100 the total is £4.49 or £5.19, before any currency conversion.</p>
+<h3>11. How much should I ask for to receive £100 after PayPal fees?</h3>
+<p>Ask for £103.30 from a UK payer. Overseas payers cost more, so choose their location and use the reverse box.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a>, <a href="etsy-fee-calculator-uk.html" style="color:var(--emerald);">Etsy Fee Calculator UK</a>, <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator (US)</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a></p>
-<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
+<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> December 2026</span></div>
 </div>
 </main>
 <footer>
@@ -290,10 +307,17 @@ function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.i
 const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
 const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
 document.addEventListener('DOMContentLoaded',()=>{run();});
-function calc(v){const ex=v.intl+v.fx;const f1=v.amount*(v.pct+ex)/100+v.fixed;const f2=v.amount*(v.sp+ex)/100+v.sf;
-const a=`<strong>PayPal Fee:</strong> ${m(f1)}<br><strong>You Receive:</strong> ${m(v.amount-f1)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?f1/v.amount*100:0)}`;
-const d=f1-f2;const w=d>0?'Stripe':d<0?'PayPal':'Both';
-const b=`✨ On a ${m(v.amount)} sale, <strong>${w==='Both'?'both cost the same':w+' is cheaper by '+m(Math.abs(d))}</strong>. Stripe fee: ${m(f2)}. Over ${v.orders} orders a month that is <strong>${m(Math.abs(d)*v.orders)}</strong> a month, or <strong>${m(Math.abs(d)*v.orders*12)}</strong> a year.`;return[a,b]}
+const r2=x=>Math.round((x+1e-9)*100)/100;
+function fees(amount,v){const base=r2(amount*v.pct/100),intl=r2(amount*v.intl/100),fx=r2(amount*v.fx/100);return{base,intl,fx,total:r2(base+intl+fx+v.fixed)}}
+function calc(v){const f=fees(v.amount,v);
+const a=`<strong>PayPal Fee (${v.pct}%):</strong> ${m(f.base)}<br><strong>International Fee (${v.intl}%):</strong> ${m(f.intl)}<br>${v.fx?`<strong>Currency Conversion (${v.fx}%):</strong> ${m(f.fx)}<br>`:''}<strong>Fixed Fee:</strong> ${m(v.fixed)}<br><strong>Total Charges:</strong> ${m(f.total)}<br><strong>You Receive:</strong> ${m(v.amount-f.total)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?f.total/v.amount*100:0)}`;
+const rate=(v.pct+v.intl+v.fx)/100;
+if(rate>=1)$('reverseResult').innerHTML='Fee rate must be below 100%.';
+else{let ask=Math.ceil((v.want+v.fixed)/(1-rate)*100-1e-7)/100;while(r2(ask-fees(ask,v).total)<v.want)ask=r2(ask+0.01);
+$('reverseResult').innerHTML=`To receive <strong>${m(v.want)}</strong>, ask for <strong>${m(ask)}</strong>.`;}
+const f1=r2(v.amount*v.pct/100+v.fixed),f2=r2(v.amount*v.sp/100+v.sf);
+const d=f1-f2;const w=d>0.001?'Stripe':d<-0.001?'PayPal':'Both';
+const b=`✨ On a ${m(v.amount)} UK sale, <strong>${w==='Both'?'both cost the same':w+' is cheaper by '+m(Math.abs(d))}</strong>. Stripe fee: ${m(f2)}. Over ${v.orders} orders a month that is <strong>${m(Math.abs(d)*v.orders)}</strong> a month, or <strong>${m(Math.abs(d)*v.orders*12)}</strong> a year.`;return[a,b]}
 </script>
 <script src="/assets/cookie-consent.js" defer></script>
 </body>
