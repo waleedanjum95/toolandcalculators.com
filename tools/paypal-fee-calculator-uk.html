@@ -227,7 +227,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <p class="subtitle">Work out PayPal charges, the reverse amount to ask for and the cost of overseas payments, all in pounds.</p>
 <div class="calc-box">
 <h3>Payment Details</h3>
-<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount (£):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">PayPal Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Transaction (£):</label><input type="number" class="calc-in" id="fixed" value="0.30" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Payer Location:</label><select class="calc-in" id="intl" onchange="run()"><option value="0">UK payer (2.9% + £0.30)</option><option value="1.29">EEA payer (+1.29%)</option><option value="1.99">Rest of world payer (+1.99%)</option></select></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="want">Reverse: Amount You Want to Receive (£):</label><input type="number" class="calc-in" id="want" value="100" min="0" step="1" oninput="run()"></div>
+<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount (£):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">PayPal Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Transaction (£):</label><input type="number" class="calc-in" id="fixed" value="0.30" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Payer Location:</label><select class="calc-in" id="intl" onchange="updateStripeRate()"><option value="0">UK payer (2.9% + £0.30)</option><option value="1.29">EEA payer (+1.29%)</option><option value="1.99">Rest of world payer (+1.99%)</option></select></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="want">Reverse: Amount You Want to Receive (£):</label><input type="number" class="calc-in" id="want" value="100" min="0" step="1" oninput="run()"></div>
 <button type="button" class="calc-btn" onclick="run()">Calculate PayPal Fee</button>
 <div class="result-display" id="mainResult">Calculating...</div>
 <div class="result-display" id="reverseResult">Calculating...</div>
@@ -236,7 +236,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers. Rates change, so confirm current fees with the provider.</div>
 <div class="unique-section">
 <h3>💡 Unique Feature: PayPal vs Stripe UK Monthly Cost</h3>
-<p>The Stripe fields are filled with the commonly published UK card rate. This box compares UK payer rates. Enter your monthly orders to see the yearly cost of the gap.</p>
+<p>Stripe card rates are set to match the selected payer location. Enter your monthly orders to see the yearly cost of the gap.</p>
 <div class="form-row" style="margin-top:10px;"><label for="sp" style="color:#CBD5E1;">Stripe Card Fee (%):</label><input type="number" class="calc-in" id="sp" value="1.5" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="sf" style="color:#CBD5E1;">Stripe Fixed Fee (£):</label><input type="number" class="calc-in" id="sf" value="0.2" min="0" step="0.01" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div><div class="form-row" style="margin-top:10px;"><label for="orders" style="color:#CBD5E1;">Orders per Month:</label><input type="number" class="calc-in" id="orders" value="50" min="0" step="1" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div>
 <div class="unique-result" id="uniqueResult">Loading...</div>
 </div>
@@ -303,6 +303,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </footer>
 <script>
 const $=i=>document.getElementById(i);const m=x=>'£'+(isFinite(x)?x:0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const p=x=>(isFinite(x)?x:0).toFixed(2)+'%';
+function updateStripeRate(){const rates={'0':1.5,'1.29':2.5,'1.99':3.15};$('sp').value=rates[$('intl').value]??1.5;run();}
 function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
 const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
 const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
@@ -315,9 +316,10 @@ const rate=(v.pct+v.intl+v.fx)/100;
 if(rate>=1)$('reverseResult').innerHTML='Fee rate must be below 100%.';
 else{let ask=Math.ceil((v.want+v.fixed)/(1-rate)*100-1e-7)/100;while(r2(ask-fees(ask,v).total)<v.want)ask=r2(ask+0.01);
 $('reverseResult').innerHTML=`To receive <strong>${m(v.want)}</strong>, ask for <strong>${m(ask)}</strong>.`;}
-const f1=r2(v.amount*v.pct/100+v.fixed),f2=r2(v.amount*v.sp/100+v.sf);
+const f1=f.total,f2=r2(v.amount*v.sp/100+v.sf);
+const payer=$('intl').selectedOptions[0].textContent.split(' (')[0];
 const d=f1-f2;const w=d>0.001?'Stripe':d<-0.001?'PayPal':'Both';
-const b=`✨ On a ${m(v.amount)} UK sale, <strong>${w==='Both'?'both cost the same':w+' is cheaper by '+m(Math.abs(d))}</strong>. Stripe fee: ${m(f2)}. Over ${v.orders} orders a month that is <strong>${m(Math.abs(d)*v.orders)}</strong> a month, or <strong>${m(Math.abs(d)*v.orders*12)}</strong> a year.`;return[a,b]}
+const b=`✨ On a ${m(v.amount)} ${payer} transaction, <strong>${w==='Both'?'both cost the same':w+' is cheaper by '+m(Math.abs(d))}</strong>. Stripe fee: ${m(f2)}. Over ${v.orders} orders a month that is <strong>${m(Math.abs(d)*v.orders)}</strong> a month, or <strong>${m(Math.abs(d)*v.orders*12)}</strong> a year.`;return[a,b]}
 </script>
 <script src="/assets/cookie-consent.js" defer></script>
 </body>
