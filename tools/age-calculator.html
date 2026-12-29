@@ -350,7 +350,7 @@ Total seconds = floor(elapsed milliseconds ÷ 1,000)
 <h3>10. Is my date of birth stored or sent anywhere?</h3>
 <p>No. Calculations run in your browser and nothing is sent to a server. Your entered dates are not submitted by this calculator.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
-Other Free Date &amp; Time Tools: <a href="../index.html#tools" style="color:var(--emerald);">Browse the tools listing</a>
+Other Free Tools: <a href="/tools/time-zone-converter" style="color:var(--emerald);">Time Zone Converter</a>, <a href="/tools/pregnancy-due-date-calculator" style="color:var(--emerald);">Pregnancy Due Date Calculator</a>, <a href="/tools/bmi-calculator" style="color:var(--emerald);">BMI Calculator</a>, <a href="/tools/bmr-tdee-calculator" style="color:var(--emerald);">BMR &amp; TDEE Calculator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
@@ -507,19 +507,20 @@ function calculateAge() {
     const totalHours = Math.floor(elapsedMs / 3600000);
     const weeks = Math.floor(totalDays / 7), remainder = totalDays % 7;
     const fullMonths = age.years * 12 + age.months;
+    const unit = (n, singular, plural = `${singular}s`) => `${fmt(n)} ${n === 1 ? singular : plural}`;
     ageResult.innerHTML = `
-      <strong>Exact age:</strong> ${age.years} years, ${age.months} months, ${age.days} days<br>
-      <strong>Total full months:</strong> ${fmt(fullMonths)}<br>
-      <strong>Total weeks:</strong> ${fmt(weeks)} weeks and ${remainder} days<br>
-      <strong>Total days:</strong> ${fmt(totalDays)}<br>
-      <strong>Total hours:</strong> ${fmt(totalHours)}<br>
-      <strong>Total minutes:</strong> ${fmt(totalMinutes)}<br>
-      <strong>Total seconds:</strong> ${fmt(totalSeconds)}<br>
+      <strong>Exact age:</strong> ${unit(age.years, 'year')}, ${unit(age.months, 'month')}, ${unit(age.days, 'day')}<br>
+      <strong>Total full months:</strong> ${unit(fullMonths, 'month')}<br>
+      <strong>Total weeks:</strong> ${unit(weeks, 'week')} and ${unit(remainder, 'day')}<br>
+      <strong>Total days:</strong> ${unit(totalDays, 'day')}<br>
+      <strong>Total hours:</strong> ${unit(totalHours, 'hour')}<br>
+      <strong>Total minutes:</strong> ${unit(totalMinutes, 'minute')}<br>
+      <strong>Total seconds:</strong> ${unit(totalSeconds, 'second')}<br>
       <strong>Born on:</strong> ${bornDay}
     `;
     const birthdayLine = next.isToday
       ? `Today is your ${fmt(next.turning)}${ordinal(next.turning)} birthday!`
-      : `${prettyDate(next.date)} (${weekday(next.date)}), turning ${fmt(next.turning)}; ${fmt(next.left)} days to go.`;
+      : `${prettyDate(next.date)} (${weekday(next.date)}), turning ${fmt(next.turning)}; ${unit(next.left, 'day')} to go.`;
     milestoneResult.innerHTML = `
       <p><strong>Next birthday:</strong> ${birthdayLine}</p>
       <p><strong>Next 1,000-day milestone:</strong> ${fmt(next1000)} days on ${prettyDate(milestoneDate)}.</p>
