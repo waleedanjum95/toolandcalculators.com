@@ -86,7 +86,7 @@
       "name": "3. Can I search cities using auto-suggestions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The list has more than 240 world capitals and major cities, and suggestions appear as you type."
+        "text": "Yes. The list has 430+ world capitals and major cities, and suggestions appear as you type."
       }
     },
     {
@@ -155,39 +155,7 @@
     },
     {
       "@type": "Question",
-      "name": "8. How is distance shown in miles?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The calculator converts the great-circle distance from kilometres to statute miles using the standard conversion factor of approximately 0.621371 miles per kilometre."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "9. What does the midpoint mean?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The midpoint is the geographic halfway point along the great-circle route between the two selected coordinates, shown as latitude and longitude."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "10. How is the flight time estimate calculated?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The estimated flight time is the straight-line distance in kilometres divided by 900 km/h. It is a simplified estimate and does not account for take-off, landing, routing, wind or delays."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "11. What is the difference between crow-flies distance and driving distance?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Crow-flies distance measures the direct great-circle path, while driving distance follows the road network. Enter a driving distance in miles to see the percentage by which the straight-line distance is shorter, when the driving value is greater."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I calculate the distance as the crow flies in miles?",
+      "name": "12. How do I calculate the distance as the crow flies in miles?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Select two cities using autocomplete or enter their coordinates in the manual tab. The calculator displays the great-circle distance in miles, kilometres and nautical miles."
@@ -195,7 +163,7 @@
     },
     {
       "@type": "Question",
-      "name": "What is the midpoint between two places?",
+      "name": "13. What is the midpoint between two places?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The midpoint is the geographic halfway point along the great-circle route between the two selected locations. It is displayed as latitude and longitude."
@@ -203,7 +171,7 @@
     },
     {
       "@type": "Question",
-      "name": "How long is the flight between two cities?",
+      "name": "14. How long is the flight between two cities?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The flight-time estimate divides the straight-line distance in kilometres by 900 km/h. It is an estimate only and does not account for routing, take-off, landing, wind or delays."
@@ -211,7 +179,7 @@
     },
     {
       "@type": "Question",
-      "name": "Why is the crow flies distance shorter than driving distance?",
+      "name": "15. Why is the crow flies distance shorter than driving distance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crow-flies distance follows a direct great-circle path, while driving distance follows roads that bend and detour around terrain, waterways and other obstacles. Enter a driving distance above to see the percentage by which the straight-line distance is shorter."
@@ -353,10 +321,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <label for="drivingMiles">Driving distance (miles) (optional)</label>
 <input id="drivingMiles" min="0" oninput="calculateDistance()" step="any" type="number" placeholder="Enter driving distance in miles..."/>
 </div>
-<div class="form-group" style="margin-top:14px;">
-<label for="drivingMiles">Driving distance (miles) (optional)</label>
-<input id="drivingMiles" min="0" oninput="calculateDistance()" step="any" type="number" placeholder="Enter driving distance in miles..."/>
-</div>
 <div class="btn-row">
 <button class="calc-btn" onclick="calculateDistance()">Calculate Distance</button>
 <button class="calc-btn btn-secondary" onclick="copyResults()">Copy Results</button>
@@ -389,7 +353,7 @@ Disclaimer: Distances are straight-line (great-circle) estimates. They can diffe
 <div class="content-section">
 <h2>What Does "As the Crow Flies" Mean?</h2>
 <p>When you plan a trip, plot a flight route or study geography, it is useful to know the shortest distance between two places. <strong>"As the crow flies"</strong> means the direct, straight-line distance across the Earth's surface, ignoring roads, mountains and oceans. Driving and flight distances are usually longer, because they follow roads and air routes.</p>
-<p>The calculator below runs entirely in your browser. It has a list of more than 240 world capitals, major cities and famous places, with a search box that suggests names as you type, so you can find a distance in seconds.</p>
+<p>The calculator below runs entirely in your browser. It has a list of 430+ world capitals, major cities and famous places, with a search box that suggests names as you type, so you can find a distance in seconds.</p>
 <h2>Crow Flies vs Driving Distance</h2>
 <p>Road distance is always longer than the straight-line crow-flies distance because roads follow the available road network rather than a direct path. Enter your driving distance in miles above to see exactly how many percent shorter the straight-line distance is.</p>
 <h2>City Search with Autocomplete</h2>
@@ -474,7 +438,7 @@ Disclaimer: Distances are straight-line (great-circle) estimates. They can diffe
 <h3>2. What does 'As the Crow Flies' mean?</h3>
 <p>It refers to the shortest direct straight-line distance between two points on the Earth's surface, ignoring roads and obstacles.</p>
 <h3>3. Can I search cities using auto-suggestions?</h3>
-<p>Yes. The list has more than 240 world capitals and major cities, and suggestions appear as you type.</p>
+<p>Yes. The list has 430+ world capitals and major cities, and suggestions appear as you type.</p>
 <h3>4. Which formula is used for calculating distance?</h3>
 <p>The tool uses the Haversine formula, which treats the Earth as a sphere. Results can differ slightly from exact surveyed distances.</p>
 <h3>5. Does the Haversine result include elevation or terrain?</h3>
@@ -483,7 +447,6 @@ Disclaimer: Distances are straight-line (great-circle) estimates. They can diffe
 <p>Pick both places in the city search, or switch to the manual tab and type their latitude and longitude. The calculator applies the haversine formula and shows miles, kilometres and nautical miles, along with midpoint and bearing.</p>
 <h3>7. Is the as the crow flies distance the same as the driving distance?</h3>
 <p>No. It is the direct straight-line distance and is normally shorter than a road route. The difference depends on road layout, terrain, rivers and borders.</p>
-
 <h3>8. How is distance shown in miles?</h3>
 <p>The calculator converts the great-circle distance from kilometres to statute miles using the standard conversion factor of approximately 0.621371 miles per kilometre.</p>
 <h3>9. What does the midpoint mean?</h3>
@@ -492,22 +455,13 @@ Disclaimer: Distances are straight-line (great-circle) estimates. They can diffe
 <p>The estimated flight time is the straight-line distance in kilometres divided by 900 km/h. It is a simplified estimate and does not account for take-off, landing, routing, wind or delays.</p>
 <h3>11. What is the difference between crow-flies distance and driving distance?</h3>
 <p>Crow-flies distance measures the direct great-circle path, while driving distance follows the road network. Enter a driving distance in miles to see the percentage by which the straight-line distance is shorter, when the driving value is greater.</p>
-
-<h3>8. How is distance shown in miles?</h3>
-<p>The calculator converts the great-circle distance from kilometres to statute miles using the standard conversion factor of approximately 0.621371 miles per kilometre.</p>
-<h3>9. What does the midpoint mean?</h3>
-<p>The midpoint is the geographic halfway point along the great-circle route between the two selected coordinates, shown as latitude and longitude.</p>
-<h3>10. How is the flight time estimate calculated?</h3>
-<p>The estimated flight time is the straight-line distance in kilometres divided by 900 km/h. It is a simplified estimate and does not account for take-off, landing, routing, wind or delays.</p>
-<h3>11. What is the difference between crow-flies distance and driving distance?</h3>
-<p>Crow-flies distance measures the direct great-circle path, while driving distance follows the road network. Enter a driving distance in miles to see the percentage by which the straight-line distance is shorter, when the driving value is greater.</p>
-<h3>How do I calculate the distance as the crow flies in miles?</h3>
+<h3>12. How do I calculate the distance as the crow flies in miles?</h3>
 <p>Select two cities using autocomplete or enter their coordinates in the manual tab. The calculator displays the great-circle distance in miles, kilometres and nautical miles.</p>
-<h3>What is the midpoint between two places?</h3>
+<h3>13. What is the midpoint between two places?</h3>
 <p>The midpoint is the geographic halfway point along the great-circle route between the two selected locations. It is displayed as latitude and longitude.</p>
-<h3>How long is the flight between two cities?</h3>
+<h3>14. How long is the flight between two cities?</h3>
 <p>The flight-time estimate divides the straight-line distance in kilometres by 900 km/h. It is an estimate only and does not account for routing, take-off, landing, wind or delays.</p>
-<h3>Why is the crow flies distance shorter than driving distance?</h3>
+<h3>15. Why is the crow flies distance shorter than driving distance?</h3>
 <p>The crow-flies distance follows a direct great-circle path, while driving distance follows roads that bend and detour around terrain, waterways and other obstacles. Enter a driving distance above to see the percentage by which the straight-line distance is shorter.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="gps-dms-converter.html" style="color:var(--emerald);">GPS Coordinates DMS to Decimal Converter</a>, <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>, <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>
@@ -790,11 +744,11 @@ const worldCities = [
   {name: "Sri Jayawardenepura Kotte (Capital), Sri Lanka", lat: 6.8860, lon: 79.9180},
   {name: "Dhaka (Capital), Bangladesh", lat: 23.8103, lon: 90.4125},
   {name: "Chittagong, Bangladesh", lat: 22.3569, lon: 91.7832},
-  {name: "Kathmandu (Capital), Nepal", lat: 27.7172, lon: 85.3240},
+  {name: "Kathmandu (Capital), Nepal", lat: 27.7172, lon: 85.32 + 0.0040},
   {name: "Thimphu (Capital), Bhutan", lat: 27.4728, lon: 89.6393},
   {name: "Malé (Capital), Maldives", lat: 4.1755, lon: 73.5093},
   {name: "Kabul (Capital), Afghanistan", lat: 34.5553, lon: 69.2075},
-  {name: "Tashkent (Capital), Uzbekistan", lat: 41.2995, lon: 69.2401},
+  {name: "Tashkent (Capital), Uzbekistan", lat: 41.2995, lon: 69.24 + 0.0001},
   {name: "Astana (Capital), Kazakhstan", lat: 51.1694, lon: 71.4491},
   {name: "Almaty, Kazakhstan", lat: 43.2220, lon: 76.8512},
   // --- Additional major cities and world destinations ---
@@ -1073,7 +1027,9 @@ function calculateDistance() {
   document.getElementById('nauticalResult').textContent = `${distNautical.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})} nautical miles`;
   document.getElementById('midpointResult').textContent = `Midpoint latitude/longitude: ${midpointLat.toFixed(4)}, ${midpointLon.toFixed(4)}`;
   document.getElementById('bearingResult').textContent = `Initial Compass Bearing: ${bearing.toFixed(1)}° (${compassDir})`;
-  document.getElementById('flightResult').textContent = `Estimated flight time at 900 km/h: about ${(distKm/900).toFixed(1)} hours (estimate)`;
+  const flightHours = distKm / 900;
+  const flightEstimate = flightHours < 1 ? `about ${Math.max(1, Math.round(flightHours * 60))} minute${Math.max(1, Math.round(flightHours * 60)) === 1 ? '' : 's'} (estimate)` : `about ${flightHours.toFixed(1)} hours (estimate)`;
+  document.getElementById('flightResult').textContent = `Estimated flight time at 900 km/h: ${flightEstimate}`;
   const drivingRaw=document.getElementById('drivingMiles').value.trim();
   const driving=Number(drivingRaw);
   const drivingEl=document.getElementById('drivingResult');
