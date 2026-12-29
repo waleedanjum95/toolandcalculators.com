@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Age Calculator - Exact Age in Years, Months, Days, Hours &amp; Seconds</title>
+<meta content="Calculate your exact age in years, months and days from your date of birth, plus total days, hours and live seconds lived, your next birthday and the day you were born." name="description"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://toolandcalculators.com/tools/age-calculator" rel="canonical"/>
+<meta content="#0F172A" name="theme-color"/>
+<!-- Social & Icons -->
+<meta content="Age Calculator - Exact Age in Years, Months, Days, Hours &amp; Seconds" property="og:title"/>
+<meta content="Calculate your exact age in years, months and days from your date of birth, plus total days, hours and live seconds lived, your next birthday and the day you were born." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://toolandcalculators.com/tools/age-calculator" property="og:url"/>
+<meta content="ToolAndCalculators" property="og:site_name"/>
+<meta content="https://toolandcalculators.com/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Age Calculator - Exact Age in Years, Months, Days, Hours &amp; Seconds" name="twitter:title"/>
+<meta content="Calculate your exact age in years, months and days from your date of birth, plus total days, hours and live seconds lived, your next birthday and the day you were born." name="twitter:description"/>
+<meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
+<link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Age Calculator",
+  "url": "https://toolandcalculators.com/tools/age-calculator",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How old am I today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter your date of birth and the calculator shows your exact age in completed years, months and days. Leave “Age at date” empty to calculate your age today."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many days have I been alive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The total is the number of complete 24-hour days between your birth date and the selected date or current moment. Your birth date is day 0, not day 1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How old am I in hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The age in hours calculator converts your elapsed time into complete hours. It updates live when you calculate up to today."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many seconds have I been alive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator shows elapsed seconds from the start of your birth date. For today's age, the seconds count updates every second; a fixed age-at date produces a static total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long have I lived?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter your birth date to see your exact calendar age and your total months, weeks, days, hours, minutes and seconds lived. You can also calculate age in seconds and view upcoming milestones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is my next birthday?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The result shows the date and weekday of your next birthday, the age you will turn and the number of days remaining. If today is your birthday, the calculator says so."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What day of the week was I born?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The “Born on” result displays the weekday for your date of birth, calculated using the Gregorian calendar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate my age on a specific date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter your date of birth, then enter the target date in “Age at date (optional)”. The calculator returns your age and elapsed-time totals as of the start of that date."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I was born on February 29?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leap years are included. A person born on 29 February has their birthday on 29 February in leap years and on 1 March in non-leap years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my date of birth stored or sent anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Calculations run in your browser and nothing is sent to a server. Your entered dates are not submitted by this calculator."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--navy)}
+.logo-shape{width:30px;height:30px;border-radius:8px;background:var(--emerald);position:relative}
+.logo-shape:after{content:"";position:absolute;width:12px;height:12px;background:var(--white);border-radius:4px;top:9px;left:9px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#475569;font-size:14px;font-weight:600}
+nav a:hover{color:var(--emerald-dark)}
+.nav-button{background:var(--emerald-dark);color:#fff!important;padding:10px 16px;border-radius:9px}
+
+.tool-layout{max-width:850px;margin:40px auto;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow)}
+.tool-container h1{font-size:24px;color:var(--navy);margin-bottom:8px}
+.tool-container p.subtitle{color:var(--muted);font-size:14px;margin-bottom:25px}
+
+.calc-box{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:20px}
+.calc-box h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.form-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.form-row label{width:100%;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.form-row input{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;outline:none}
+.form-row input:focus{border-color:var(--emerald)}
+
+.result-display{background:var(--navy);color:#fff;padding:15px;border-radius:8px;margin-top:12px;font-size:14px;line-height:1.7}
+.result-display strong{color:var(--emerald)}
+
+.unique-box{background:linear-gradient(135deg, #0F172A 0%, #1E293B 100%);color:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.unique-box h3{font-size:15px;color:var(--emerald);margin-bottom:8px}
+.unique-box p{font-size:13px;color:#CBD5E1;margin-bottom:12px}
+
+.security-badge{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--border);padding:12px 16px;border-radius:8px;margin-top:20px;font-size:13px;color:var(--muted)}
+
+.content-section{max-width:850px;margin:50px auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:35px}
+.content-section h2{font-size:20px;color:var(--navy);margin-top:24px;margin-bottom:10px}
+.content-section p{color:#475569;font-size:14px;margin-bottom:14px}
+.content-section ul{margin-left:20px;margin-bottom:14px;color:#475569;font-size:14px}
+.content-section li{margin-bottom:6px}
+
+.formula-box{background:var(--navy);color:#fff;padding:20px;border-radius:10px;margin:20px 0;font-family:monospace;font-size:13px;line-height:1.8;word-break:break-word;white-space:pre-wrap;}
+.formula-box strong{color:var(--emerald);display:block;margin-bottom:8px}
+
+.table-responsive{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;}
+.content-table{width:100%!important;border-collapse:collapse!important;font-size:14px!important;min-width:600px;}
+.content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
+.content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
+.content-table td{color:#475569!important}
+
+.author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
+footer h3{color:#fff;margin-bottom:10px;font-size:15px}
+footer p,footer a{color:#94A3B8;font-size:13px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.copyright{border-top:1px solid #1E293B;padding-top:16px;text-align:center;color:#94A3B8;font-size:12px}
+
+
+@media(max-width:768px){
+  .nav{flex-direction:column;min-height:auto;padding:15px 0;gap:15px}
+  nav{flex-wrap:wrap;justify-content:center;gap:15px}
+  .tool-layout{padding:20px;margin:20px auto}
+  .content-section{padding:20px;margin:30px auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://toolandcalculators.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Age Calculator",
+      "item": "https://toolandcalculators.com/tools/age-calculator"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="../index.html"><span class="logo-shape"></span>ToolAndCalculators</a>
+<nav>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#tools">Tools</a>
+<a href="../about.html">About</a>
+<a class="nav-button" href="../contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Calculators</a> &gt; Age Calculator
+</div>
+<div class="tool-layout">
+<div class="tool-container">
+<h1>Age Calculator</h1>
+<p class="subtitle">Enter your date of birth to see your exact age in years, months and days, how many hours and seconds you have lived, and when your next birthday is.</p>
+<div class="calc-box">
+<h3>Date of Birth Parameters</h3>
+<div class="form-row">
+<label for="dob">Date of Birth</label>
+<input id="dob" type="date" value="1995-06-15" max="9999-12-31"/>
+</div>
+<div class="form-row">
+<label for="ageAt">Age at date (optional)</label>
+<input id="ageAt" type="date" max="9999-12-31"/>
+</div>
+<p id="dateError" role="alert" aria-live="polite" style="color:#B91C1C;font-size:13px;font-weight:700;"></p>
+<div class="result-display" id="ageResult" aria-live="polite">
+<strong>Exact Age:</strong> Enter a valid date of birth to calculate your age.
+</div>
+</div>
+<div class="unique-box">
+<h3>Lived Time &amp; Birthday Milestones</h3>
+<p>See your complete time lived, your next birthday and upcoming lifetime milestones.</p>
+<div class="unique-result" id="milestoneResult" aria-live="polite">Your results will appear here.</div>
+</div>
+<div class="security-badge">
+<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
+</div>
+</div>
+</div>
+<div class="content-section">
+<h2>Why Exact Age Is Harder Than It Looks</h2>
+<p>Calculating an exact age is more than subtracting birth years. Calendar months have different lengths, leap years add an extra day, and a birthday anniversary must be handled correctly to find the remaining months and days.</p>
+<p>This age calculator online uses calendar dates to show your exact age and elapsed time. The birth date counts as day 0, so a baby born yesterday is one day old today. Leap years are included in the day count.</p>
+<h2>Days, Weeks, Hours and Seconds Lived</h2>
+<p>Knowing how long have I lived can mean more than knowing your age in years. This tool shows total full months, weeks and remaining days, total days, hours, minutes and seconds. The age in hours calculator and live seconds counter update continuously when you calculate up to today; choosing a fixed date gives static totals for the start of that date.</p>
+<h2>How to Use the Age Calculator</h2>
+<p>Using this tool takes just a few steps:</p>
+<ul>
+<li>Choose your date of birth in the Date of Birth field.</li>
+<li>Leave Age at date empty to calculate up to today, or enter a date to calculate your age on that date.</li>
+<li>Read your exact age, total lived time, weekday of birth, next birthday and milestone dates.</li>
+<li>To calculate age in seconds as of today, leave the optional date blank and keep the page open; the seconds update every second.</li>
+</ul>
+<h2>Core Age Math Formulas</h2>
+<p>The calculator uses calendar arithmetic for exact age and elapsed whole-day arithmetic for lived-time totals. For a fixed target date, the elapsed duration ends at the start of that date; for today, it runs to the current moment.</p>
+<div class="formula-box">
+<strong>Standard Formulas:</strong>
+Calendar age = completed years, then completed calendar months, then remaining days
+Total full months = (completed years × 12) + completed months
+Total days = elapsed milliseconds ÷ 86,400,000, rounded down
+Total weeks = floor(total days ÷ 7); remaining days = total days mod 7
+Total hours = floor(elapsed seconds ÷ 3,600)
+Total minutes = floor(elapsed seconds ÷ 60)
+Total seconds = floor(elapsed milliseconds ÷ 1,000)
+</div>
+<div class="table-responsive">
+<table class="content-table">
+<thead><tr><th>Calculation Metric</th><th>Formula</th><th>Variables</th><th>Example Output</th></tr></thead>
+<tbody>
+<tr><td>Calendar Age</td><td>Calendar difference from DOB to target date</td><td>DOB, target date</td><td>1995-06-15 to 2026-12-29 = 31 Y, 6 M, 14 D</td></tr>
+<tr><td>Total Full Months</td><td>(Years × 12) + Months</td><td>Completed calendar years and months</td><td>378 Months</td></tr>
+<tr><td>Total Weeks</td><td>floor(total days ÷ 7), plus remainder</td><td>Total complete days</td><td>1,645 Weeks, 5 Days</td></tr>
+<tr><td>Total Days</td><td>Elapsed milliseconds ÷ 86,400,000</td><td>Start of DOB to target date</td><td>11,520 Days</td></tr>
+<tr><td>Total Hours</td><td>floor(elapsed seconds ÷ 3,600)</td><td>Elapsed time</td><td>276,480 Hours</td></tr>
+<tr><td>Total Minutes</td><td>floor(elapsed seconds ÷ 60)</td><td>Elapsed time</td><td>16,588,800 Minutes</td></tr>
+<tr><td>Total Seconds</td><td>floor(elapsed milliseconds ÷ 1,000)</td><td>Elapsed time</td><td>995,328,000 Seconds</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Practical Worked Example</h2>
+<p>For a person born on 15 June 1995 and calculated at the start of 29 December 2026, the exact age is <strong>31 years, 6 months and 14 days</strong>. That is 378 full months, 11,520 days (1,645 weeks and 5 days), 276,480 hours, 16,588,800 minutes and 995,328,000 seconds. The person was born on Thursday; the next birthday is 15 June 2027, a Tuesday, when they turn 32, with 168 days to go.</p>
+<h2>Calendar Facts</h2>
+<p>This calculator follows Gregorian calendar dates and standard time-unit conversions:</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead><tr><th>Time Unit</th><th>Standard Conversion Value</th><th>Calendar Note</th></tr></thead>
+<tbody>
+<tr><td>1 Day</td><td>24 Hours / 1,440 Minutes / 86,400 Seconds</td><td>Birth date is day 0</td></tr>
+<tr><td>1 Week</td><td>7 Days / 168 Hours</td><td>Weeks are complete groups of seven days</td></tr>
+<tr><td>1 Common Year</td><td>365 Days</td><td>Gregorian calendar</td></tr>
+<tr><td>1 Leap Year</td><td>366 Days</td><td>Leap years are included</td></tr>
+<tr><td>29 February Birthday</td><td>29 February in leap years; 1 March in non-leap years</td><td>Same rule for age and next birthday</td></tr>
+</tbody>
+</table>
+</div>
+<p>For someone born on 29 February, the birthday anniversary is 29 February in leap years and 1 March in non-leap years. This 1 March rule is used consistently for exact age and next-birthday calculations.</p>
+<h2>Who Is This Tool For?</h2>
+<p>This tool is useful for anyone checking an age for forms, eligibility, contracts, insurance or personal milestones. It can also answer questions such as how many days have I been alive and how long have I lived in smaller time units.</p>
+<h2>Mistakes to Watch Out For</h2>
+<ul>
+<li>Do not assume every month has 30 days; calendar months have different lengths.</li>
+<li>Do not count the birth date as day 1. It is day 0.</li>
+<li>Remember that leap years contain 366 days.</li>
+<li>For a 29 February birth, use 1 March as the birthday in non-leap years.</li>
+<li>A fixed Age at date uses the start of that date, while the live calculation uses the current moment.</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>1. How old am I today?</h3>
+<p>Enter your date of birth and the calculator shows your exact age in completed years, months and days. Leave “Age at date” empty to calculate your age today.</p>
+<h3>2. How many days have I been alive?</h3>
+<p>The total is the number of complete 24-hour days between your birth date and the selected date or current moment. Your birth date is day 0, not day 1.</p>
+<h3>3. How old am I in hours?</h3>
+<p>The age in hours calculator converts your elapsed time into complete hours. It updates live when you calculate up to today.</p>
+<h3>4. How many seconds have I been alive?</h3>
+<p>The calculator shows elapsed seconds from the start of your birth date. For today's age, the seconds count updates every second; a fixed age-at date produces a static total.</p>
+<h3>5. How long have I lived?</h3>
+<p>Enter your birth date to see your exact calendar age and your total months, weeks, days, hours, minutes and seconds lived. You can also calculate age in seconds and view upcoming milestones.</p>
+<h3>6. When is my next birthday?</h3>
+<p>The result shows the date and weekday of your next birthday, the age you will turn and the number of days remaining. If today is your birthday, the calculator says so.</p>
+<h3>7. What day of the week was I born?</h3>
+<p>The “Born on” result displays the weekday for your date of birth, calculated using the Gregorian calendar.</p>
+<h3>8. How do I calculate my age on a specific date?</h3>
+<p>Enter your date of birth, then enter the target date in “Age at date (optional)”. The calculator returns your age and elapsed-time totals as of the start of that date.</p>
+<h3>9. What if I was born on February 29?</h3>
+<p>Leap years are included. A person born on 29 February has their birthday on 29 February in leap years and on 1 March in non-leap years.</p>
+<h3>10. Is my date of birth stored or sent anywhere?</h3>
+<p>No. Calculations run in your browser and nothing is sent to a server. Your entered dates are not submitted by this calculator.</p>
+<p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
+Other Free Date &amp; Time Tools: <a href="../index.html#tools" style="color:var(--emerald);">Browse the tools listing</a>
+</p>
+<div class="author-meta">
+<span>Author: Waleed Anjum</span>
+<span>Last updated: December 2026</span>
+</div>
+</div>
+</main>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>ToolAndCalculators</h3>
+<p>Smart Tools. Simple Solutions. Free online tools designed to make everyday digital tasks faster and easier.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="../index.html">Home</a>
+<a href="../about.html">About Us</a>
+<a href="../contact.html">Contact Us</a>
+</div>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="footer-links">
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms.html">Terms &amp; Conditions</a>
+<a href="../disclaimer.html">Disclaimer</a>
+</div>
+</div>
+</div>
+<div class="copyright">© 2026 ToolAndCalculators. All rights reserved.</div>
+</div>
+</footer>
+<script>
+let ageTimer = null;
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('dob').addEventListener('change', calculateAge);
+  document.getElementById('ageAt').addEventListener('change', calculateAge);
+  calculateAge();
+});
+
+const DAY_MS = 86400000;
+const SECOND_MS = 1000;
+const pad2 = n => String(n).padStart(2, '0');
+function parseDate(value) {
+  if (!value) return null;
+  const parts = value.split('-').map(Number);
+  if (parts.length !== 3) return null;
+  const [y, m, d] = parts;
+  const date = new Date(Date.UTC(y, m - 1, d));
+  return date.getUTCFullYear() === y && date.getUTCMonth() === m - 1 && date.getUTCDate() === d ? date : null;
+}
+function dateKey(d) {
+  return `${d.getUTCFullYear()}-${pad2(d.getUTCMonth()+1)}-${pad2(d.getUTCDate())}`;
+}
+function fromYMD(y, m, d) { return new Date(Date.UTC(y, m - 1, d)); }
+function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+function isLeap(y) { return y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0); }
+function birthdayInYear(birth, year) {
+  const m = birth.getUTCMonth() + 1, d = birth.getUTCDate();
+  return (m === 2 && d === 29 && !isLeap(year)) ? fromYMD(year, 3, 1) : fromYMD(year, m, d);
+}
+function addMonthsClamped(date, count) {
+  const absolute = date.getUTCFullYear() * 12 + date.getUTCMonth() + count;
+  const year = Math.floor(absolute / 12), monthIndex = absolute % 12;
+  const day = Math.min(date.getUTCDate(), daysInMonth(year, monthIndex + 1));
+  return fromYMD(year, monthIndex + 1, day);
+}
+function calendarAge(birth, target) {
+  let years = target.getUTCFullYear() - birth.getUTCFullYear();
+  while (years > 0 && birthdayInYear(birth, birth.getUTCFullYear() + years) > target) years--;
+  let anniversary = birthdayInYear(birth, birth.getUTCFullYear() + years);
+  let months = 0;
+  while (months < 11) {
+    const next = addMonthsClamped(anniversary, months + 1);
+    if (next > target) break;
+    months++;
+  }
+  const monthStart = addMonthsClamped(anniversary, months);
+  const days = Math.round((target - monthStart) / DAY_MS);
+  return {years, months, days};
+}
+function fmt(n) { return Math.floor(n).toLocaleString('en-US'); }
+function weekday(date) { return date.toLocaleDateString('en-US', {weekday:'long', timeZone:'UTC'}); }
+function prettyDate(date) {
+  return date.toLocaleDateString('en-US', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
+}
+function nextBirthday(birth, today) {
+  const y = today.getUTCFullYear();
+  let next = birthdayInYear(birth, y);
+  if (next < today) next = birthdayInYear(birth, y + 1);
+  const turning = next.getUTCFullYear() - birth.getUTCFullYear();
+  const left = Math.round((next - today) / DAY_MS);
+  return {date:next, turning, left, isToday:left === 0};
+}
+function clearTimer() {
+  if (ageTimer !== null) { clearInterval(ageTimer); ageTimer = null; }
+}
+function calculateAge() {
+  clearTimer();
+  const dobValue = document.getElementById('dob').value;
+  const ageAtValue = document.getElementById('ageAt').value;
+  const error = document.getElementById('dateError');
+  const ageResult = document.getElementById('ageResult');
+  const milestoneResult = document.getElementById('milestoneResult');
+  const birth = parseDate(dobValue);
+  const fixed = Boolean(ageAtValue);
+  const selected = fixed ? parseDate(ageAtValue) : null;
+  error.textContent = '';
+  if (!birth) {
+    error.textContent = 'Please enter a valid date of birth.';
+    ageResult.textContent = 'No results to display.';
+    milestoneResult.textContent = '';
+    return;
+  }
+  const now = new Date();
+  const today = fromYMD(now.getUTCFullYear(), now.getUTCMonth()+1, now.getUTCDate());
+  if (birth > today) {
+    error.textContent = 'Date of birth cannot be in the future.';
+    ageResult.textContent = 'No results to display.';
+    milestoneResult.textContent = '';
+    return;
+  }
+  if (fixed && !selected) {
+    error.textContent = 'Please enter a valid Age at date.';
+    ageResult.textContent = 'No results to display.';
+    milestoneResult.textContent = '';
+    return;
+  }
+  if (fixed && selected < birth) {
+    error.textContent = 'Age at date cannot be before the date of birth.';
+    ageResult.textContent = 'No results to display.';
+    milestoneResult.textContent = '';
+    return;
+  }
+  const target = fixed ? selected : today;
+  const age = calendarAge(birth, target);
+  const next = nextBirthday(birth, target);
+  const bornDay = weekday(birth);
+  const next1000 = (Math.floor(Math.round((target - birth) / DAY_MS) / 1000) + 1) * 1000;
+  const milestoneDate = new Date(birth.getTime() + next1000 * DAY_MS);
+  const billionIndex = Math.floor(Math.max(0, (target - birth) / 1000) / 1000000000) + 1;
+  const billionSeconds = billionIndex * 1000000000;
+  const billionDate = new Date(birth.getTime() + billionSeconds * SECOND_MS);
+  const label = fixed ? `At the start of ${prettyDate(target)}` : 'As of now';
+  const render = () => {
+    const endMs = fixed ? target.getTime() : Date.now();
+    const elapsedMs = Math.max(0, endMs - birth.getTime());
+    const totalDays = Math.floor(elapsedMs / DAY_MS);
+    const totalSeconds = Math.floor(elapsedMs / SECOND_MS);
+    const totalMinutes = Math.floor(elapsedMs / 60000);
+    const totalHours = Math.floor(elapsedMs / 3600000);
+    const weeks = Math.floor(totalDays / 7), remainder = totalDays % 7;
+    const fullMonths = age.years * 12 + age.months;
+    ageResult.innerHTML = `
+      <strong>Exact age:</strong> ${age.years} years, ${age.months} months, ${age.days} days<br>
+      <strong>Total full months:</strong> ${fmt(fullMonths)}<br>
+      <strong>Total weeks:</strong> ${fmt(weeks)} weeks and ${remainder} days<br>
+      <strong>Total days:</strong> ${fmt(totalDays)}<br>
+      <strong>Total hours:</strong> ${fmt(totalHours)}<br>
+      <strong>Total minutes:</strong> ${fmt(totalMinutes)}<br>
+      <strong>Total seconds:</strong> ${fmt(totalSeconds)}<br>
+      <strong>Born on:</strong> ${bornDay}
+    `;
+    const birthdayLine = next.isToday
+      ? `Today is your ${fmt(next.turning)}${ordinal(next.turning)} birthday!`
+      : `${prettyDate(next.date)} (${weekday(next.date)}), turning ${fmt(next.turning)}; ${fmt(next.left)} days to go.`;
+    milestoneResult.innerHTML = `
+      <p><strong>Next birthday:</strong> ${birthdayLine}</p>
+      <p><strong>Next 1,000-day milestone:</strong> ${fmt(next1000)} days on ${prettyDate(milestoneDate)}.</p>
+      <p><strong>Next whole billion seconds:</strong> ${fmt(billionSeconds)} seconds on ${prettyDate(billionDate)}.</p>
+      <p><small>Seconds milestone date is approximate because the exact time of birth is not entered.</small></p>
+      <p><small>${label}${fixed ? ' — totals are static for the start of the selected date.' : ' — seconds, minutes and hours update live.'}</small></p>
+    `;
+  };
+  render();
+  if (!fixed) ageTimer = setInterval(render, 1000);
+}
+function ordinal(n) {
+  const v = n % 100;
+  if (v >= 11 && v <= 13) return 'th';
+  return ({1:'st',2:'nd',3:'rd'}[n % 10] || 'th');
+}
+</script>
+<script defer="" src="/assets/cookie-consent.js"></script>
+</body>
+</html>
