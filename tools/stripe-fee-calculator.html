@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators</title>
-<meta name="description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<title>Stripe Fee Calculator - Amount to Charge &amp; Monthly Fees</title>
+<meta name="description" content="Stripe fee calculator for net payout, reverse gross-up, amount to charge, monthly fees, ACH and international cards. Uses US standard rates.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolandcalculators.com/tools/stripe-fee-calculator">
 <meta name="theme-color" content="#0F172A">
-<meta property="og:title" content="Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators">
-<meta property="og:description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<meta property="og:title" content="Stripe Fee Calculator - Amount to Charge &amp; Monthly Fees">
+<meta property="og:description" content="Stripe fee calculator for net payout, reverse gross-up, amount to charge, monthly fees, ACH and international cards. Uses US standard rates.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toolandcalculators.com/tools/stripe-fee-calculator">
 <meta property="og:site_name" content="ToolAndCalculators">
@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Stripe Fee Calculator &amp; Pass-Through Price Finder | ToolAndCalculators">
-<meta name="twitter:description" content="Calculate Stripe processing fees, your net payout and the exact price to charge so you receive the full amount. Free, private and works in your browser.">
+<meta name="twitter:title" content="Stripe Fee Calculator - Amount to Charge &amp; Monthly Fees">
+<meta name="twitter:description" content="Stripe fee calculator for net payout, reverse gross-up, amount to charge, monthly fees, ACH and international cards. Uses US standard rates.">
 <meta name="twitter:image" content="https://toolandcalculators.com/og-image.png">
 <link rel="icon" href="https://toolandcalculators.com/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="https://toolandcalculators.com/favicon.ico" sizes="48x48">
@@ -55,39 +55,15 @@
       "name": "How much does Stripe charge per transaction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stripe commonly charges a percentage plus a fixed fee per successful card charge, and the exact rates depend on your country, card type and plan. Enter your own rates in the calculator to get an accurate result."
+        "text": "Stripe charges 2.9% + $0.30 for each successful US online card payment. Manually entered cards add 0.5%, international cards add 1.5% and currency conversion adds 1%, while in-person Terminal payments cost 2.7% + $0.05."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Stripe refund its fee when I refund a customer?",
+      "name": "How much does Stripe take from $100?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stripe generally keeps the original processing fee on refunds, so a refund costs you the fee as well. Check Stripe current policy for your account."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my payment amounts stored anywhere?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. All calculations run in your browser and nothing is sent to our servers."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why is my effective Stripe rate higher than 2.9%?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The fixed fee per charge, international card fees and currency conversion all add to the percentage. The effective rate shown in the calculator includes all of them."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Stripe charge fees on tax and shipping too?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The fee is normally calculated on the full amount charged to the card, which includes any tax and shipping you add to the payment."
+        "text": "Stripe takes $3.20 from a $100 US online card payment, so you receive $96.80. The same payment costs $3.70 if the card is entered manually and $5.70 for an international card with currency conversion."
       }
     },
     {
@@ -95,7 +71,63 @@
       "name": "How do I calculate what to charge to receive exactly $100?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add the fixed fee to your target and divide by one minus the total fee percentage. With 2.9% and $0.30 that is ($100 + $0.30) ÷ 0.971, about $103.30."
+        "text": "Charge $103.30 to receive $100 from a US online card payment. Add the $0.30 fixed fee to $100 and divide by 0.971, which is one minus 2.9%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Stripe charge for international cards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe charges 4.4% + $0.30 for an international card, which is the 2.9% + $0.30 US rate plus 1.5%. If currency conversion is needed, another 1% applies, for a total of 5.4% + $0.30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Stripe ACH fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Stripe ACH Direct Debit fee is 0.8% per payment, capped at $5.00, with no fixed fee. The cap applies from $625, so a $1,000 ACH payment costs $5.00."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stripe charge a monthly fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe charges $0 in setup or monthly fees on standard pricing. You pay per successful transaction, although some optional products have their own charges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stripe refund its fee when I refund a customer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe returns $0 of the original processing fee when you refund a customer. On a refunded $100 US online card payment, you are still out the $3.20 fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much is a Stripe chargeback fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Stripe dispute fee for a chargeback is $15. If you counter the dispute there is another $15 fee, which is returned if you win."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my effective Stripe rate higher than 2.9%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your rate is higher than 2.9% mainly because of the $0.30 fixed fee charged on every card payment. On a $10 sale the total fee is $0.59, or 5.90%, and international, conversion or manual entry surcharges raise it further."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stripe charge fees on tax and shipping too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the 2.9% + $0.30 US online card rate applies to the full amount charged, including tax and shipping. For example, a $100 charge made of product, tax and shipping costs $3.20 in fees."
       }
     }
   ]
@@ -177,10 +209,15 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Stripe Fee Calculator & Pass-Through Price Finder",
+  "name": "Stripe Fee Calculator",
   "url": "https://toolandcalculators.com/tools/stripe-fee-calculator",
   "applicationCategory": "UtilityApplication",
-  "operatingSystem": "All"
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
 }
 </script>
 </head>
@@ -199,37 +236,55 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <main class="container">
 <div class="tool-layout">
 <div class="tool-container">
-<h1>Stripe Fee Calculator &amp; Pass-Through Price Finder</h1>
-<p class="subtitle">See what Stripe keeps from each payment, what lands in your bank account, and what to charge to receive an exact amount.</p>
+<h1>Stripe Fee Calculator</h1>
+<p class="subtitle">Find your net payout, use the reverse gross-up to get the amount to charge to receive an exact amount, and estimate your total monthly fees.</p>
 <div class="calc-box">
 <h3>Payment Details</h3>
-<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount ($):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="pct">Card Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Charge ($):</label><input type="number" class="calc-in" id="fixed" value="0.3" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Extra International Card Fee (%):</label><input type="number" class="calc-in" id="intl" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div>
+<div class="form-row" style="margin-top:10px;"><label for="amount">Payment Amount ($):</label><input type="number" class="calc-in" id="amount" value="100" min="0" step="1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="method">Payment Method:</label><select id="method" onchange="pick()"><option value="us">US online card - 2.9% + $0.30</option><option value="intl">International card - 4.4% + $0.30</option><option value="fx">International card + currency conversion - 5.4% + $0.30</option><option value="manual">Manually entered card - 3.4% + $0.30</option><option value="terminal">In-person (Terminal) - 2.7% + $0.05</option><option value="ach">ACH Direct Debit - 0.8%, capped at $5.00, no fixed fee</option><option value="custom">Custom rates</option></select></div>
+<div id="customFields" hidden><div class="form-row" style="margin-top:10px;"><label for="pct">Percentage Fee (%):</label><input type="number" class="calc-in" id="pct" value="2.9" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fixed">Fixed Fee per Charge ($):</label><input type="number" class="calc-in" id="fixed" value="0.3" min="0" step="0.01" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="intl">Extra International Percentage Fee (%):</label><input type="number" class="calc-in" id="intl" value="0" min="0" step="0.1" oninput="run()"></div><div class="form-row" style="margin-top:10px;"><label for="fx">Currency Conversion Fee (%):</label><input type="number" class="calc-in" id="fx" value="0" min="0" step="0.1" oninput="run()"></div></div>
+<p style="font-size:12px;color:var(--muted);">US standard rates checked December 2026 against Stripe's published pricing.</p>
 <button type="button" class="calc-btn" onclick="run()">Calculate Stripe Fee</button>
 <div class="result-display" id="mainResult">Calculating...</div>
 </div>
 <div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers. Rates change, so confirm current fees with the provider.</div>
 <div class="unique-section">
-<h3>💡 Unique Feature: Fee Pass-Through Pricing</h3>
+<h3>Reverse Calculator: Amount to Charge</h3>
 <p>Want to receive a round number after Stripe takes its cut? Enter the amount you need to net, and this works out the price to charge the customer.</p>
 <div class="form-row" style="margin-top:10px;"><label for="target" style="color:#CBD5E1;">Amount I Want to Receive ($):</label><input type="number" class="calc-in" id="target" value="100" min="0" step="1" oninput="run()" style="background:#1E293B;color:#fff;border:1px solid #334155;"></div>
 <div class="unique-result" id="uniqueResult">Loading...</div>
 </div>
+<div class="calc-box" style="margin-top:25px;">
+<h3>Compare All Payment Methods</h3>
+<p id="compareNote" style="font-size:13px;color:var(--muted);"></p>
+<div class="table-responsive"><table class="content-table" style="background:var(--white);"><thead><tr><th>Method</th><th>Rate</th><th>Fee</th><th>You Receive</th><th>Charge to Receive This Amount</th></tr></thead><tbody id="compareBody"></tbody></table></div>
+</div>
+<div class="calc-box">
+<h3>Monthly Stripe Fees</h3>
+<p style="font-size:13px;color:var(--muted);margin-bottom:12px;">Uses the payment method selected above.</p>
+<div class="form-row"><label for="orders">Orders per Month:</label><input type="number" class="calc-in" id="orders" value="100" min="0" step="1" oninput="run()"></div>
+<div class="form-row"><label for="avg">Average Order Amount ($):</label><input type="number" class="calc-in" id="avg" value="50" min="0" step="1" oninput="run()"></div>
+<div class="result-display" id="monthlyResult" aria-live="polite"></div>
+</div>
 </div>
 </div>
 <div class="content-section">
-<h2>How Much Does Stripe Really Take?</h2><p>Stripe looks cheap until you add up the extras. The headline rate is a percentage plus a small fixed fee on every charge, but international cards and currency conversion can add more on top. On a small payment the fixed fee hurts most: a few cents on a $10 sale is a much bigger share than on a $500 one.</p><p>This calculator lets you change every rate, so it keeps working when Stripe updates its pricing or when you have a custom deal. Default values are the commonly published US online card rates, so always check your own Stripe dashboard for the rates that apply to you.</p><h2>Passing the Fee to the Customer</h2><p>The Fee Pass-Through Pricing section solves the tricky part. If you want to net exactly $100, charging $102.90 is not enough, because Stripe takes its percentage from the larger total. The correct price is a little higher, and the tool calculates it for you.</p><p>Some regions and card networks restrict surcharging, so check the rules where you sell before adding a fee line. Building the cost into your normal price is usually the safer route.</p>
-<h2>A Worked Example: One $100 Payment</h2><p>Take a $100 payment at 2.9% + $0.30. The fee is $3.20, so $96.80 reaches you. Now suppose the card is from another country and your account adds 1.5% for international cards and 1% for currency conversion. The rate becomes 5.4%, the fee becomes $5.70 and you receive only $94.30. These extra rates are examples, but the lesson is real: the same sale can cost nearly twice as much.</p><p>That is why this calculator has separate fields for each fee. Check your own Stripe dashboard to see which extras apply to your customers.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Forgetting the fixed fee.</strong> On a $10 sale it is the largest part of the cost.</li><li><strong>Assuming refunds return the fee.</strong> Stripe generally keeps the processing fee, so refunds cost you.</li><li><strong>Adding the percentage to your price.</strong> Adding 2.9% to $100 does not net $100. Use the pass-through box.</li><li><strong>Ignoring dispute fees.</strong> A chargeback can carry its own fee on top of the lost sale.</li></ul><h2>The Formulas Behind the Numbers</h2>
+<h2>How Much Does Stripe Really Take?</h2><p>Stripe looks cheap until you add up the extras. The headline rate is a percentage plus a small fixed fee on every charge, but international cards and currency conversion can add more on top. On a small payment the fixed fee hurts most: a few cents on a $10 sale is a much bigger share than on a $500 one.</p><p>Pick a payment method to fill in the US standard rates, or choose Custom rates if you have a different deal. Always check your own Stripe dashboard for the rates that apply to you.</p><h2>Passing the Fee to the Customer</h2><p>The Reverse Calculator solves the tricky part. If you want to net exactly $100, charging $102.90 is not enough, because Stripe takes its percentage from the larger total. The correct price is a little higher, and the tool calculates it for you.</p><p>Some regions and card networks restrict surcharging, so check the rules where you sell before adding a fee line. Building the cost into your normal price is usually the safer route.</p>
+<h2>A Worked Example: One $100 Payment</h2><p>Take a $100 payment at 2.9% + $0.30. The fee is $3.20, so $96.80 reaches you. Now suppose the card is from another country, which adds 1.5%, and needs currency conversion, which adds 1%. The rate becomes 5.4%, the fee becomes $5.70 and you receive only $94.30. The same sale can cost nearly twice as much.</p><p>Use the Payment Method dropdown to see each case, and check your Stripe dashboard to see which extras apply to your customers.</p><h2>Common Mistakes to Avoid</h2><ul><li><strong>Forgetting the fixed fee.</strong> On a $10 sale it is the largest part of the cost.</li><li><strong>Assuming refunds return the fee.</strong> Stripe generally keeps the processing fee, so refunds cost you.</li><li><strong>Adding the percentage to your price.</strong> Adding 2.9% to $100 does not net $100. Use the Reverse Calculator.</li><li><strong>Ignoring dispute fees.</strong> A chargeback costs $15, plus $15 if you counter it (returned if you win), on top of a lost sale.</li></ul><h2>The Formulas Behind the Numbers</h2>
 <div class="formula-box"><strong>Stripe Fee Formulas:</strong>1. Fee = Amount × (Card % + International % + Conversion %) + Fixed Fee
 2. Net Payout = Amount − Fee
-3. Price to Charge = (Target Net + Fixed Fee) ÷ (1 − Total Fee %)</div>
+3. Price to Charge = (Target Net + Fixed Fee) ÷ (1 − Total Fee %)
+4. ACH Fee = minimum of (Amount × 0.8%) and $5.00
+   ACH Price to Charge = Target Net ÷ 0.992, or Target Net + $5.00 once the cap applies
+5. Monthly Fees = Orders per Month × Fee on the Average Order
+   Net per Month = Orders × Average Amount − Monthly Fees
+   Fees per Year = Monthly Fees × 12</div>
 <h2>Example Fees at Common Payment Sizes (2.9% + $0.30)</h2>
-<div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>Stripe Fee</th><th>You Receive</th><th>Effective Rate</th></tr></thead><tbody><tr><td>$10.00</td><td>$0.59</td><td>$9.41</td><td>5.90%</td></tr><tr><td>$25.00</td><td>$1.03</td><td>$23.98</td><td>4.10%</td></tr><tr><td>$50.00</td><td>$1.75</td><td>$48.25</td><td>3.50%</td></tr><tr><td>$100.00</td><td>$3.20</td><td>$96.80</td><td>3.20%</td></tr><tr><td>$500.00</td><td>$14.80</td><td>$485.20</td><td>2.96%</td></tr></tbody></table></div>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Payment</th><th>Stripe Fee</th><th>You Receive</th><th>Effective Rate</th><th>Charge to Receive This Amount</th></tr></thead><tbody><tr><td>$5.00</td><td>$0.45</td><td>$4.55</td><td>9.00%</td><td>$5.46</td></tr><tr><td>$10.00</td><td>$0.59</td><td>$9.41</td><td>5.90%</td><td>$10.61</td></tr><tr><td>$25.00</td><td>$1.03</td><td>$23.97</td><td>4.12%</td><td>$26.06</td></tr><tr><td>$50.00</td><td>$1.75</td><td>$48.25</td><td>3.50%</td><td>$51.80</td></tr><tr><td>$100.00</td><td>$3.20</td><td>$96.80</td><td>3.20%</td><td>$103.30</td></tr><tr><td>$500.00</td><td>$14.80</td><td>$485.20</td><td>2.96%</td><td>$515.24</td></tr><tr><td>$1,000.00</td><td>$29.30</td><td>$970.70</td><td>2.93%</td><td>$1,030.18</td></tr></tbody></table></div>
 <h2>How to Use This Calculator</h2>
-<ul><li><strong>Enter the payment amount</strong> the customer pays.</li><li><strong>Check the rates:</strong> change the percentage and fixed fee to match your Stripe account.</li><li><strong>Add extras</strong> for international cards or currency conversion if they apply.</li><li><strong>Use the pass-through box</strong> to find the price that nets you an exact amount.</li></ul>
+<ul><li><strong>Enter the payment amount</strong> the customer pays.</li><li><strong>Choose a payment method:</strong> the rates fill in automatically.</li><li><strong>Pick Custom rates</strong> to type your own percentage, fixed fee and extras.</li><li><strong>Use the Reverse Calculator</strong> to find the amount to charge.</li><li><strong>Add your monthly orders</strong> to estimate monthly and yearly fees.</li></ul>
 <h2>Frequently Asked Questions</h2>
-<h3>1. How much does Stripe charge per transaction?</h3><p>Stripe commonly charges a percentage plus a fixed fee per successful card charge, and the exact rates depend on your country, card type and plan. Enter your own rates in the calculator to get an accurate result.</p><h3>2. Does Stripe refund its fee when I refund a customer?</h3><p>Stripe generally keeps the original processing fee on refunds, so a refund costs you the fee as well. Check Stripe current policy for your account.</p><h3>3. Are my payment amounts stored anywhere?</h3><p>No. All calculations run in your browser and nothing is sent to our servers.</p>
-<h3>4. Why is my effective Stripe rate higher than 2.9%?</h3><p>The fixed fee per charge, international card fees and currency conversion all add to the percentage. The effective rate shown in the calculator includes all of them.</p><h3>5. Does Stripe charge fees on tax and shipping too?</h3><p>The fee is normally calculated on the full amount charged to the card, which includes any tax and shipping you add to the payment.</p><h3>6. How do I calculate what to charge to receive exactly $100?</h3><p>Add the fixed fee to your target and divide by one minus the total fee percentage. With 2.9% and $0.30 that is ($100 + $0.30) ÷ 0.971, about $103.30.</p><p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="sales-tax-calculator.html" style="color:var(--emerald);">Sales Tax Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a>, <a href="stripe-fee-calculator-canada.html" style="color:var(--emerald);">Stripe Fee Calculator Canada</a>, <a href="stripe-fee-calculator-australia.html" style="color:var(--emerald);">Stripe Fee Calculator Australia</a></p>
-<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> November 2026</span></div>
+<h3>1. How much does Stripe charge per transaction?</h3><p>Stripe charges 2.9% + $0.30 for each successful US online card payment. Manually entered cards add 0.5%, international cards add 1.5% and currency conversion adds 1%, while in-person Terminal payments cost 2.7% + $0.05.</p><h3>2. How much does Stripe take from $100?</h3><p>Stripe takes $3.20 from a $100 US online card payment, so you receive $96.80. The same payment costs $3.70 if the card is entered manually and $5.70 for an international card with currency conversion.</p><h3>3. How do I calculate what to charge to receive exactly $100?</h3><p>Charge $103.30 to receive $100 from a US online card payment. Add the $0.30 fixed fee to $100 and divide by 0.971, which is one minus 2.9%.</p><h3>4. How much does Stripe charge for international cards?</h3><p>Stripe charges 4.4% + $0.30 for an international card, which is the 2.9% + $0.30 US rate plus 1.5%. If currency conversion is needed, another 1% applies, for a total of 5.4% + $0.30.</p><h3>5. What is the Stripe ACH fee?</h3><p>The Stripe ACH Direct Debit fee is 0.8% per payment, capped at $5.00, with no fixed fee. The cap applies from $625, so a $1,000 ACH payment costs $5.00.</p><h3>6. Does Stripe charge a monthly fee?</h3><p>Stripe charges $0 in setup or monthly fees on standard pricing. You pay per successful transaction, although some optional products have their own charges.</p><h3>7. Does Stripe refund its fee when I refund a customer?</h3><p>Stripe returns $0 of the original processing fee when you refund a customer. On a refunded $100 US online card payment, you are still out the $3.20 fee.</p><h3>8. How much is a Stripe chargeback fee?</h3><p>The Stripe dispute fee for a chargeback is $15. If you counter the dispute there is another $15 fee, which is returned if you win.</p><h3>9. Why is my effective Stripe rate higher than 2.9%?</h3><p>Your rate is higher than 2.9% mainly because of the $0.30 fixed fee charged on every card payment. On a $10 sale the total fee is $0.59, or 5.90%, and international, conversion or manual entry surcharges raise it further.</p><h3>10. Does Stripe charge fees on tax and shipping too?</h3><p>Yes, the 2.9% + $0.30 US online card rate applies to the full amount charged, including tax and shipping. For example, a $100 charge made of product, tax and shipping costs $3.20 in fees.</p><p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">Other Free Tools: <a href="paypal-fee-calculator.html" style="color:var(--emerald);">PayPal Fee Calculator</a>, <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="sales-tax-calculator.html" style="color:var(--emerald);">Sales Tax Calculator</a>, <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>, <a href="stripe-fee-calculator-uk.html" style="color:var(--emerald);">Stripe Fee Calculator UK</a>, <a href="stripe-fee-calculator-canada.html" style="color:var(--emerald);">Stripe Fee Calculator Canada</a>, <a href="stripe-fee-calculator-australia.html" style="color:var(--emerald);">Stripe Fee Calculator Australia</a></p>
+<div class="author-meta"><span><strong>Written by:</strong> Waleed Anjum</span><span><strong>Last Updated:</strong> December 2026</span></div>
 </div>
 </main>
 <footer>
@@ -261,14 +316,24 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </footer>
 <script>
 const $=i=>document.getElementById(i);const m=x=>'$'+(isFinite(x)?x:0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const p=x=>(isFinite(x)?x:0).toFixed(2)+'%';
+const M={us:['US online card',2.9,.3,0,0],intl:['International card',2.9,.3,1.5,0],fx:['International + conversion',2.9,.3,1.5,1],manual:['Manually entered card',3.4,.3,0,0],terminal:['In-person (Terminal)',2.7,.05,0,0],ach:['ACH Direct Debit',.8,0,0,0,5],custom:['Custom rates']};
+const cents=x=>Math.round(x*100+1e-7)/100;
+function rates(k,v){const d=M[k];const c=k==='custom';return{name:d[0],r:(c?v.pct+v.intl+v.fx:d[1]+d[3]+d[4])/100,fixed:c?v.fixed:d[2],cap:d[5]||Infinity}}
+function feeOf(a,t){return a>0?cents(Math.min(a*t.r,t.cap)+t.fixed):0}
+function chargeFor(n,t){if(n<=0)return 0;if(t.r>=1)return NaN;let c=(n+t.fixed)/(1-t.r);if(c*t.r>t.cap)c=n+t.cap+t.fixed;c=cents(c);while(cents(c-feeOf(c,t))<n-1e-9&&c<1e12)c=cents(c+.01);return c}
+function label(t){return +(t.r*100).toFixed(2)+'%'+(t.fixed?' + '+m(t.fixed):'')+(isFinite(t.cap)?', max '+m(t.cap):'')}
+function pick(){const k=$('method').value;$('customFields').hidden=k!=='custom';if(k!=='custom'){const d=M[k];$('pct').value=d[1];$('fixed').value=d[2];$('intl').value=d[3];$('fx').value=d[4]}run()}
 function run(){const v={};document.querySelectorAll('.calc-in').forEach(e=>v[e.id]=parseFloat(e.value)||0);
-const bad=Object.values(v).some(x=>x<0);if(bad){$('mainResult').innerHTML='<span style="color:#F87171;">Please enter zero or positive values only.</span>';return}
-const r=calc(v);$('mainResult').innerHTML=r[0];$('uniqueResult').innerHTML=r[1];}
-document.addEventListener('DOMContentLoaded',()=>{run();});
-function calc(v){const r=(v.pct+v.intl+v.fx)/100;const fee=v.amount*r+v.fixed;const net=v.amount-fee;
-const a=`<strong>Total Fee:</strong> ${m(fee)}<br><strong>You Receive:</strong> ${m(net)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?fee/v.amount*100:0)}`;
-if(r>=1)return[a,'Fee rate must be below 100%.'];const ch=(v.target+v.fixed)/(1-r);
-const b=`✨ To receive <strong>${m(v.target)}</strong>, charge <strong>${m(ch)}</strong>. Stripe keeps ${m(ch-v.target)}, which is a ${p(v.target?(ch/v.target-1)*100:0)} markup on your price.`;return[a,b]}
+if(Object.values(v).some(x=>x<0)){const e='<span style="color:#F87171;">Please enter zero or positive values only.</span>';['mainResult','uniqueResult','monthlyResult'].forEach(i=>$(i).innerHTML=e);$('compareBody').innerHTML='';return}
+const k=$('method').value,t=rates(k,v),fee=feeOf(v.amount,t);
+$('mainResult').innerHTML=`<strong>Total Fee:</strong> ${m(fee)}<br><strong>You Receive:</strong> ${m(v.amount-fee)}<br><strong>Effective Fee Rate:</strong> ${p(v.amount?fee/v.amount*100:0)}`;
+const ch=chargeFor(v.target,t);
+$('uniqueResult').innerHTML=isNaN(ch)?'Fee rate must be below 100%.':`To receive <strong>${m(v.target)}</strong>, charge <strong>${m(ch)}</strong>. Stripe keeps ${m(ch-v.target)}, which is a ${p(v.target?(ch/v.target-1)*100:0)} markup on your price.`;
+$('compareNote').textContent='For an amount of '+m(v.amount)+'.';
+$('compareBody').innerHTML=Object.keys(M).map(key=>{const x=rates(key,v),f=feeOf(v.amount,x),c=chargeFor(v.amount,x);return `<tr${key===k?' style="font-weight:700"':''}><td>${x.name}</td><td>${label(x)}</td><td>${m(f)}</td><td>${m(v.amount-f)}</td><td>${isNaN(c)?'Not possible':m(c)}</td></tr>`}).join('');
+const orders=v.orders,vol=orders*v.avg,mf=cents(orders*feeOf(v.avg,t));
+$('monthlyResult').innerHTML=`<strong>Monthly Volume:</strong> ${m(vol)}<br><strong>Total Monthly Stripe Fees:</strong> ${m(mf)}<br><strong>Net Received per Month:</strong> ${m(vol-mf)}<br><strong>Fees per Year:</strong> ${m(mf*12)}`}
+document.addEventListener('DOMContentLoaded',pick);
 </script>
 <script src="/assets/cookie-consent.js" defer></script>
 </body>
