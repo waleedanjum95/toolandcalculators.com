@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>GPS Coordinates DMS to Decimal Converter | ToolAndCalculators</title>
-<meta content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown." name="description"/>
+<title>GPS DMS Converter - DMS to Decimal, DDM &amp; NMEA</title>
+<meta content="GPS DMS converter for DMS to decimal degrees, decimal to DMS, DDM and NMEA coordinates. Paste one coordinate or a list, see the step-by-step maths, and copy any format." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/gps-dms-converter" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -16,8 +16,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators" name="twitter:title"/>
-<meta content="Convert GPS coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) instantly in your browser with step-by-step math breakdown." name="twitter:description"/>
+<meta content="GPS DMS Converter - DMS to Decimal, DDM &amp; NMEA" name="twitter:title"/>
+<meta content="GPS DMS converter for DMS to decimal degrees, decimal to DMS, DDM and NMEA coordinates. Paste one coordinate or a list, see the step-by-step maths, and copy any format." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,8 +25,8 @@
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta content="GPS Coordinates DMS to Decimal Converter | ToolAndCalculators" property="og:title"/>
-<meta content="Convert GPS coordinates between DMS and Decimal Degrees securely client-side." property="og:description"/>
+<meta content="GPS DMS Converter - DMS to Decimal, DDM &amp; NMEA" property="og:title"/>
+<meta content="GPS DMS converter for DMS to decimal degrees, decimal to DMS, DDM and NMEA coordinates. Paste one coordinate or a list, see the step-by-step maths, and copy any format." property="og:description"/>
 <meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
@@ -62,66 +62,90 @@
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Are my coordinates sent to an external server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Everything runs in your browser and nothing is sent anywhere."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between DMS and Decimal Degrees?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "DMS writes a coordinate as degrees, minutes and seconds. Decimal degrees write the same location as a single decimal number."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I convert Southern or Western coordinates?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Choose South (S) or West (W) in the direction dropdown, and the tool adds the negative sign to the decimal result for you."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What standard defines geographic coordinate formatting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Coordinates are written in the common ISO 6709 style and use the WGS 84 system that GPS devices use."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does this tool convert between map datums such as WGS 84 and NAD 83?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. It changes the coordinate notation between degrees-minutes-seconds and decimal degrees. It does not transform coordinates between geodetic datums or correct a location for a different map projection. Use the datum required by your mapping or surveying workflow."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I convert DMS to decimal degrees by hand?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Divide the minutes by 60, divide the seconds by 3600, and add both to the degrees. Make the result negative for south latitudes and west longitudes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does my decimal result differ in the last digits?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rounding. Six decimal places in latitude represents roughly 0.11 metres of angular spacing, but longitude spacing gets smaller away from the equator. Display precision is not the same as GPS measurement accuracy; device, satellite and datum errors can be much larger."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I convert DMS to decimal degrees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Divide the minutes by 60 and the seconds by 3600, then add both to the degrees. For example, 40°42'46\"N is 40.712778. South and West values are negative."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I convert decimal degrees to DMS?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Keep the whole number as degrees, then multiply the remainder by 60 for minutes. Multiply the new remainder by 60 for seconds. For example, 48.8584 is 48°51'30.24\"."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I convert NMEA coordinates to decimal degrees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In 4042.768, the first 2 digits are degrees and 42.768 is minutes, so the result is 40 + 42.768 / 60 = 40.712800. Longitude uses 3 digits for degrees, and S or W makes the value negative."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between DMS, DD and DDM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "They are 3 ways to write the same angle. DMS uses degrees, minutes and seconds, DD uses one decimal number, and DDM uses degrees and decimal minutes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many decimal places should GPS coordinates have?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use 5 or 6 decimal places for most purposes. In latitude, 5 places is about 1.11 m and 6 places is about 11 cm."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are South and West coordinates negative?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Latitude is measured from 0 degrees at the equator and longitude from 0 degrees at the prime meridian. By convention, North and East are positive, so South and West are negative."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I enter GPS coordinates into Google Maps?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Type 2 numbers, latitude then longitude, such as 40.712778, -74.006000, into the search box and press Enter. You can also use the Open in Google Maps link under the result."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What coordinate format does ArcGIS use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ArcGIS accepts at least 2 common formats: decimal degrees and DMS. Decimal degrees are the usual choice for data tables, with longitude as X and latitude as Y."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How accurate is 1 second of latitude?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1 second of latitude is about 31 m. A value written to 2 decimal places of a second is about 31 cm, which does not mean your GPS device is that accurate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does this converter change my map datum?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, only the notation changes between these 4 formats. WGS 84 and NAD 83 are not transformed here, so use the datum your map or survey requires."
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -194,6 +218,13 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .grid-4{grid-template-columns:1fr 1fr;gap:8px}
   .grid-2{grid-template-columns:1fr}
 }
+#pasteBox,#batchIn{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font:14px Arial,sans-serif;background:#fff;color:var(--text)}
+.error-msg{color:#B91C1C;font-size:13px;font-weight:700;margin-top:8px}
+.res-row{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:10px 0;border-bottom:1px solid #334155}
+.res-row label{font-size:11px;color:#34D399;font-weight:700;text-transform:uppercase}
+.res-val{font:700 17px monospace;color:#fff;overflow-wrap:anywhere}
+.copy-btn{flex:0 0 auto;min-width:80px}
+.map-link{display:inline-block;margin-top:14px;color:#34D399;font-weight:700;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -215,7 +246,11 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>GPS Coordinates DMS to Decimal Converter</h1>
-<p class="subtitle">Convert geographic coordinates between Degrees, Minutes, Seconds (DMS) and Decimal Degrees (DD) safely in your browser with strict boundary validation.</p>
+<p class="subtitle">Convert GPS coordinates between DMS, decimal degrees, degrees decimal minutes and NMEA. Paste a coordinate in any format, or enter it below, and get every format at once.</p>
+<div class="disclaimer-container" style="margin:0 0 20px"><p style="font-size:14px">40°42'46"N, 74°00'21.6"W in decimal degrees is 40.712778, -74.006000. Divide the minutes by 60 and the seconds by 3600, then add both to the degrees. South and West coordinates get a minus sign.</p></div>
+<div class="calc-box"><div class="form-group" style="margin:0"><label for="pasteBox">Paste a Coordinate</label>
+<input id="pasteBox" type="text" autocomplete="off" oninput="pasteCoord()" placeholder="Paste any coordinate, for example 40°42'46.08&quot;N, 74°00'21.60&quot;W"/></div>
+<div class="error-msg" id="errorMsg" role="alert"></div></div>
 <div class="tabs">
 <button class="tab-btn active" onclick="switchTab('dmsToDd')">DMS ➔ Decimal Degrees</button>
 <button class="tab-btn" onclick="switchTab('ddToDms')">Decimal Degrees ➔ DMS</button>
@@ -269,12 +304,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 <div class="btn-row">
 <button class="calc-btn" onclick="convertDmsToDd()">Convert to Decimal</button>
-<button class="calc-btn btn-secondary" onclick="copyResult('dmsOutput')">Copy Result</button>
-</div>
-<div class="output-card">
-<div class="output-header"><label>Decimal Degrees Result</label></div>
-<div class="result-display" id="dmsOutput">40.712800°, -74.006000°</div>
-<div class="result-subtext" id="dmsSubtext">Format: Latitude, Longitude</div>
 </div>
 </div>
 </div>
@@ -293,14 +322,15 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 <div class="btn-row">
 <button class="calc-btn" onclick="convertDdToDms()">Convert to DMS</button>
-<button class="calc-btn btn-secondary" onclick="copyResult('ddOutput')">Copy Result</button>
+</div>
+</div>
 </div>
 <div class="output-card">
-<div class="output-header"><label>DMS Result</label></div>
-<div class="result-display" id="ddOutput">40° 42' 46.08" N, 74° 00' 21.60" W</div>
-<div class="result-subtext" id="ddSubtext">Format: Degrees Minutes Seconds</div>
-</div>
-</div>
+<div class="res-row"><div><label>Decimal Degrees (DD)</label><div class="res-val" id="outDD"></div></div><button class="calc-btn copy-btn" onclick="copyText(this,document.getElementById('outDD').textContent)">Copy</button></div>
+<div class="res-row"><div><label>Degrees Minutes Seconds (DMS)</label><div class="res-val" id="outDMS"></div></div><button class="calc-btn copy-btn" onclick="copyText(this,document.getElementById('outDMS').textContent)">Copy</button></div>
+<div class="res-row"><div><label>Degrees Decimal Minutes (DDM)</label><div class="res-val" id="outDDM"></div></div><button class="calc-btn copy-btn" onclick="copyText(this,document.getElementById('outDDM').textContent)">Copy</button></div>
+<div class="res-row"><div><label>NMEA</label><div class="res-val" id="outNMEA"></div></div><button class="calc-btn copy-btn" onclick="copyText(this,document.getElementById('outNMEA').textContent)">Copy</button></div>
+<a id="mapLink" class="map-link" target="_blank" rel="noopener">Open in Google Maps</a>
 </div>
 <div class="unique-box">
 <h3>Step-by-Step Math Breakdown</h3>
@@ -308,6 +338,13 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="syntax-alert" id="mathBreakdownBox">
 Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 </div>
+</div>
+<div class="calc-box" style="margin-top:20px">
+<h3 style="font-size:15px;margin-bottom:12px">Batch Convert</h3>
+<div class="form-group"><label for="batchIn">Paste up to 10 coordinates, one per line, any format.</label><textarea id="batchIn" rows="5" placeholder="Paste up to 10 coordinates, one per line, any format."></textarea></div>
+<div class="btn-row"><button class="calc-btn" onclick="convertBatch()">Convert All</button><button class="calc-btn btn-secondary" onclick="copyBatch(this)">Copy for Excel</button></div>
+<div class="error-msg" id="batchMsg"></div>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Input</th><th>Decimal Degrees</th><th>DMS</th></tr></thead><tbody id="batchBody"></tbody></table></div>
 </div>
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
@@ -347,7 +384,7 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 <td>DMS to Decimal Degrees</td>
 <td>DD = Deg + (Min / 60) + (Sec / 3600)</td>
 <td>Degrees, Minutes, Seconds</td>
-<td>40° 42' 46'' N ➔ 40.7128°</td>
+<td>40° 42' 46'' N ➔ 40.712778°</td>
 </tr>
 <tr>
 <td>Decimal Degrees to DMS</td>
@@ -358,6 +395,19 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 </tbody>
 </table>
 </div>
+<h2>The Same Place in Four Formats</h2>
+<div class="table-responsive">
+<table class="content-table">
+<thead><tr><th>Format</th><th>Coordinate</th><th>Used by</th></tr></thead>
+<tbody>
+<tr><td>Decimal Degrees</td><td>40.712800, -74.006000</td><td>Google Maps and most apps</td></tr>
+<tr><td>DMS</td><td>40°42'46.08"N, 74°00'21.60"W</td><td>Maps and property documents</td></tr>
+<tr><td>DDM</td><td>40°42.768'N, 74°00.360'W</td><td>Pilots, sailors and geocachers</td></tr>
+<tr><td>NMEA</td><td>4042.768,N,07400.360,W</td><td>Sent by GPS devices</td></tr>
+</tbody>
+</table>
+</div>
+<p>ArcGIS and other GIS software accept decimal degrees and DMS. Paste either format above into the converter to switch.</p>
 <h2>Quick Reference Table</h2>
 <p>This table shows the common ways to write a coordinate:</p>
 <div class="table-responsive">
@@ -397,29 +447,50 @@ Latitude formula: 40 + (42 / 60) + (46 / 3600) = 40.712778° N
 <h2>Mistakes to Watch Out For</h2>
 <p>One thing people often get wrong is forgetting the negative sign for South (S) and West (W) when using decimal degrees. This puts the point in the wrong part of the world.</p>
 <h2>DMS to Decimal: Worked Conversions</h2>
-<p>The rule is degrees + minutes ÷ 60 + seconds ÷ 3600, and south or west gets a minus sign. So 40°26′46″ N becomes 40 + 0.433333 + 0.012778 = 40.446111, and 79°58′56″ W becomes -79.982222. A second example: 24°51′36″ N, 67°00′04″ E converts to 24.8600, 67.001111.</p>
+<p>The rule is degrees + minutes ÷ 60 + seconds ÷ 3600, and south or west gets a minus sign. So 40°42′46″ N becomes 40 + 0.700000 + 0.012778 = 40.712778, and 74°00′21.6″ W becomes -74.006000. A second example: 24°51′36″ N, 67°00′04″ E converts to 24.8600, 67.001111.</p>
 <p>Going the other way, take 31.5204. The whole number is 31 degrees. Multiply the remainder 0.5204 by 60 to get 31.224, so 31 minutes. Multiply the new remainder by 60 again and you get about 13.4 seconds. The result is 31°31′13.4″ N.</p>
+<h2>How Many Decimal Places Do You Need?</h2>
+<div class="table-responsive">
+<table class="content-table">
+<thead><tr><th>Decimal places</th><th>Approximate distance</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>1.11 km</td></tr>
+<tr><td>3</td><td>111 m</td></tr>
+<tr><td>4</td><td>11.1 m</td></tr>
+<tr><td>5</td><td>1.11 m</td></tr>
+<tr><td>6</td><td>11 cm</td></tr>
+<tr><td>7</td><td>1.1 cm</td></tr>
+</tbody>
+</table>
+</div>
+<p>These are latitude distances. Longitude distances get smaller away from the equator. Display precision is not the same as GPS accuracy.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. Are my coordinates sent to an external server?</h3>
-<p>No. Everything runs in your browser and nothing is sent anywhere.</p>
-<h3>2. What is the difference between DMS and Decimal Degrees?</h3>
-<p>DMS writes a coordinate as degrees, minutes and seconds. Decimal degrees write the same location as a single decimal number.</p>
-<h3>3. How do I convert Southern or Western coordinates?</h3>
-<p>Choose South (S) or West (W) in the direction dropdown, and the tool adds the negative sign to the decimal result for you.</p>
-<h3>4. What standard defines geographic coordinate formatting?</h3>
-<p>Coordinates are written in the common ISO 6709 style and use the WGS 84 system that GPS devices use.</p>
-<h3>5. Does this tool convert between map datums such as WGS 84 and NAD 83?</h3>
-<p>No. It changes the coordinate notation between degrees-minutes-seconds and decimal degrees. It does not transform coordinates between geodetic datums or correct a location for a different map projection. Use the datum required by your mapping or surveying workflow.</p>
-<h3>6. How do I convert DMS to decimal degrees by hand?</h3>
-<p>Divide the minutes by 60, divide the seconds by 3600, and add both to the degrees. Make the result negative for south latitudes and west longitudes.</p>
-<h3>7. Why does my decimal result differ in the last digits?</h3>
-<p>Rounding. Six decimal places in latitude represents roughly 0.11 metres of angular spacing, but longitude spacing gets smaller away from the equator. Display precision is not the same as GPS measurement accuracy; device, satellite and datum errors can be much larger.</p>
+<h3>1. How do I convert DMS to decimal degrees?</h3>
+<p>Divide the minutes by 60 and the seconds by 3600, then add both to the degrees. For example, 40°42'46"N is 40.712778. South and West values are negative.</p>
+<h3>2. How do I convert decimal degrees to DMS?</h3>
+<p>Keep the whole number as degrees, then multiply the remainder by 60 for minutes. Multiply the new remainder by 60 for seconds. For example, 48.8584 is 48°51'30.24".</p>
+<h3>3. How do I convert NMEA coordinates to decimal degrees?</h3>
+<p>In 4042.768, the first 2 digits are degrees and 42.768 is minutes, so the result is 40 + 42.768 / 60 = 40.712800. Longitude uses 3 digits for degrees, and S or W makes the value negative.</p>
+<h3>4. What is the difference between DMS, DD and DDM?</h3>
+<p>They are 3 ways to write the same angle. DMS uses degrees, minutes and seconds, DD uses one decimal number, and DDM uses degrees and decimal minutes.</p>
+<h3>5. How many decimal places should GPS coordinates have?</h3>
+<p>Use 5 or 6 decimal places for most purposes. In latitude, 5 places is about 1.11 m and 6 places is about 11 cm.</p>
+<h3>6. Why are South and West coordinates negative?</h3>
+<p>Latitude is measured from 0 degrees at the equator and longitude from 0 degrees at the prime meridian. By convention, North and East are positive, so South and West are negative.</p>
+<h3>7. How do I enter GPS coordinates into Google Maps?</h3>
+<p>Type 2 numbers, latitude then longitude, such as 40.712778, -74.006000, into the search box and press Enter. You can also use the Open in Google Maps link under the result.</p>
+<h3>8. What coordinate format does ArcGIS use?</h3>
+<p>ArcGIS accepts at least 2 common formats: decimal degrees and DMS. Decimal degrees are the usual choice for data tables, with longitude as X and latitude as Y.</p>
+<h3>9. How accurate is 1 second of latitude?</h3>
+<p>1 second of latitude is about 31 m. A value written to 2 decimal places of a second is about 31 cm, which does not mean your GPS device is that accurate.</p>
+<h3>10. Does this converter change my map datum?</h3>
+<p>No, only the notation changes between these 4 formats. WGS 84 and NAD 83 are not transformed here, so use the datum your map or survey requires.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="length-converter.html" style="color:var(--emerald);">Length &amp; Distance Converter</a>, <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="crow-flies-distance-calculator.html" style="color:var(--emerald);">As the Crow Flies Distance Calculator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last Updated: December 2026</span>
 </div>
 </div>
 </main>
@@ -452,88 +523,154 @@ Other Free Tools: <a href="length-converter.html" style="color:var(--emerald);">
 </div>
 </footer>
 <script>
-window.addEventListener('DOMContentLoaded', () => {
-  convertDmsToDd();
-});
+window.addEventListener('DOMContentLoaded', convertDmsToDd);
+const $ = id => document.getElementById(id);
+const pad = (n, w) => String(n).padStart(w, '0');
 
 function switchTab(tabId) {
-  document.querySelectorAll('.calc-section').forEach(sec => sec.classList.remove('active'));
-  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-  document.getElementById(tabId).classList.add('active');
+  document.querySelectorAll('.calc-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  $(tabId).classList.add('active');
   event.currentTarget.classList.add('active');
+  $('pasteBox').value = '';
+  tabId === 'dmsToDd' ? convertDmsToDd() : convertDdToDms();
+}
+
+// Rounds once in the smallest unit, so 59.999 never shows as 60
+function split(v, perMin, places) {
+  const f = 10 ** places;
+  const t = Math.round(Math.abs(v) * 60 * perMin * f);
+  const d = Math.floor(t / (60 * perMin * f));
+  const rest = t - d * 60 * perMin * f;
+  const m = Math.floor(rest / (perMin * f));
+  return { d, m, s: (rest - m * perMin * f) / f, min: rest / f };
+}
+const hemi = (v, pos, neg) => v < 0 ? neg : pos;
+const dd = (lat, lon) => `${lat.toFixed(6)}, ${lon.toFixed(6)}`;
+function dms(lat, lon) {
+  const one = (v, h) => { const p = split(v, 60, 2); return `${p.d}°${pad(p.m, 2)}'${p.s.toFixed(2).padStart(5, '0')}"${h}`; };
+  return `${one(lat, hemi(lat, 'N', 'S'))}, ${one(lon, hemi(lon, 'E', 'W'))}`;
+}
+function ddm(lat, lon, nmea) {
+  const one = (v, h, w) => {
+    const p = split(v, 1, 3), m = p.min.toFixed(3).padStart(6, '0');
+    return nmea ? `${pad(p.d, w)}${m},${h}` : `${p.d}°${m}'${h}`;
+  };
+  return `${one(lat, hemi(lat, 'N', 'S'), 2)}${nmea ? ',' : ', '}${one(lon, hemi(lon, 'E', 'W'), 3)}`;
+}
+
+function show(lat, lon) {
+  $('errorMsg').textContent = '';
+  $('outDD').textContent = dd(lat, lon);
+  $('outDMS').textContent = dms(lat, lon);
+  $('outDDM').textContent = ddm(lat, lon);
+  $('outNMEA').textContent = ddm(lat, lon, true);
+  $('mapLink').href = `https://www.google.com/maps?q=${lat.toFixed(6)},${lon.toFixed(6)}`;
+  $('mapLink').style.display = '';
+  $('mathBreakdownBox').innerHTML = [['Latitude', lat, 'N', 'S'], ['Longitude', lon, 'E', 'W']].map(([n, v, a, b]) => {
+    const p = split(v, 60, 4);
+    return `<strong>${n} Calculation:</strong> ${p.d}° + (${p.m}' / 60) + (${p.s}" / 3600) = <strong>${Math.abs(v).toFixed(6)}° ${hemi(v, a, b)}</strong>`;
+  }).join('<br>');
+}
+function fail(msg) {
+  $('errorMsg').textContent = msg;
+  ['outDD', 'outDMS', 'outDDM', 'outNMEA', 'mathBreakdownBox'].forEach(i => $(i).textContent = '—');
+  $('mapLink').style.display = 'none';
+}
+const inRange = (lat, lon) => Math.abs(lat) <= 90 && Math.abs(lon) <= 180;
+
+// Returns [lat, lon], or null when the text cannot be read safely
+function parseCoord(text) {
+  const t = text.trim().toUpperCase().replace(/[′’‘]/g, "'").replace(/''/g, '"').replace(/[″“”]/g, '"').replace(/º/g, '°').replace(/−/g, '-');
+  let m = t.match(/^(\d{2})(\d{2}(?:\.\d+)?)\s*,\s*([NS])\s*,\s*(\d{3})(\d{2}(?:\.\d+)?)\s*,\s*([EW])$/);
+  let r = null;
+  if (m) {
+    if (+m[2] >= 60 || +m[5] >= 60) return null;
+    r = [(+m[1] + m[2] / 60) * (m[3] === 'S' ? -1 : 1), (+m[4] + m[5] / 60) * (m[6] === 'W' ? -1 : 1)];
+  } else if ((m = t.match(/^([+-]?\d+(?:\.\d+)?)°?(?:\s*[,;]\s*|\s+)([+-]?\d+(?:\.\d+)?)°?$/))) {
+    r = [+m[1], +m[2]];
+  } else {
+    const part = h => `(\\d+(?:\\.\\d+)?)\\s*(?:°\\s*(?:(\\d+(?:\\.\\d+)?)\\s*'\\s*(?:(\\d+(?:\\.\\d+)?)\\s*")?)?)?\\s*([${h}])`;
+    m = t.match(new RegExp(`^${part('NS')}(?:\\s*[,;]\\s*|\\s*)${part('EW')}$`));
+    if (!m) return null;
+    const val = (d, min, sec, h) => {
+      if (min && d.includes('.') || sec && min.includes('.') || +min >= 60 || +sec >= 60) return NaN;
+      return (+d + (+min || 0) / 60 + (+sec || 0) / 3600) * (h === 'S' || h === 'W' ? -1 : 1);
+    };
+    r = [val(m[1], m[2], m[3], m[4]), val(m[5], m[6], m[7], m[8])];
+  }
+  return inRange(r[0], r[1]) ? r : null;
+}
+
+function fill(lat, lon) {
+  [['lat', lat, 'N', 'S'], ['lon', lon, 'E', 'W']].forEach(([k, v, a, b]) => {
+    const p = split(v, 60, 4);
+    $(k + 'Deg').value = p.d; $(k + 'Min').value = p.m; $(k + 'Sec').value = p.s;
+    $(k + 'Dir').value = hemi(v, a, b);
+  });
+  $('decLat').value = +lat.toFixed(6);
+  $('decLon').value = +lon.toFixed(6);
+}
+function pasteCoord() {
+  const text = $('pasteBox').value;
+  if (!text.trim()) return convertDmsToDd();
+  const r = parseCoord(text);
+  if (!r) return fail('Could not read this coordinate. Check the format, hemisphere letters and ranges.');
+  fill(...r);
+  show(...r);
 }
 
 function convertDmsToDd() {
-  let latDeg = parseFloat(document.getElementById('latDeg').value) || 0;
-  let latMin = parseFloat(document.getElementById('latMin').value) || 0;
-  let latSec = parseFloat(document.getElementById('latSec').value) || 0;
-  const latDir = document.getElementById('latDir').value;
-
-  let lonDeg = parseFloat(document.getElementById('lonDeg').value) || 0;
-  let lonMin = parseFloat(document.getElementById('lonMin').value) || 0;
-  let lonSec = parseFloat(document.getElementById('lonSec').value) || 0;
-  const lonDir = document.getElementById('lonDir').value;
-
-  // Strict Boundary Validations
-  if (latDeg < 0) latDeg = 0; if (latDeg > 90) latDeg = 90;
-  if (latMin < 0) latMin = 0; if (latMin > 59) latMin = 59;
-  if (latSec < 0) latSec = 0; if (latSec >= 60) latSec = 59.99;
-
-  if (lonDeg < 0) lonDeg = 0; if (lonDeg > 180) lonDeg = 180;
-  if (lonMin < 0) lonMin = 0; if (lonMin > 59) lonMin = 59;
-  if (lonSec < 0) lonSec = 0; if (lonSec >= 60) lonSec = 59.99;
-
-  let lat = latDeg + (latMin / 60) + (latSec / 3600);
-  if (latDir === 'S') lat = -lat;
-
-  let lon = lonDeg + (lonMin / 60) + (lonSec / 3600);
-  if (lonDir === 'W') lon = -lon;
-
-  document.getElementById('dmsOutput').textContent = `${lat.toFixed(6)}°, ${lon.toFixed(6)}°`;
-  document.getElementById('dmsSubtext').textContent = `Hemispheres: Lat ${latDir}, Lon ${lonDir} (Validated)`;
-
-  document.getElementById('mathBreakdownBox').innerHTML = 
-    `<strong>Latitude Calculation:</strong> ${latDeg}° + (${latMin}' / 60) + (${latSec}" / 3600) = <strong>${lat.toFixed(6)}° ${latDir}</strong><br>` +
-    `<strong>Longitude Calculation:</strong> ${lonDeg}° + (${lonMin}' / 60) + (${lonSec}" / 3600) = <strong>${lon.toFixed(6)}° ${lonDir}</strong>`;
+  const read = (k, max, neg) => {
+    const [d, m, s] = ['Deg', 'Min', 'Sec'].map(x => Number($(k + x).value));
+    const v = d + m / 60 + s / 3600;
+    if (d < 0 || m < 0 || s < 0 || m >= 60 || s >= 60 || v > max) return NaN;
+    return $(k + 'Dir').value === neg ? -v : v;
+  };
+  const lat = read('lat', 90, 'S'), lon = read('lon', 180, 'W');
+  if (!inRange(lat, lon)) return fail('Out of range: latitude up to 90, longitude up to 180, minutes and seconds below 60.');
+  $('decLat').value = +lat.toFixed(6);
+  $('decLon').value = +lon.toFixed(6);
+  show(lat, lon);
 }
-
 function convertDdToDms() {
-  let decLat = parseFloat(document.getElementById('decLat').value);
-  let decLon = parseFloat(document.getElementById('decLon').value);
-
-  if (isNaN(decLat) || isNaN(decLon)) {
-    document.getElementById('ddOutput').textContent = 'Invalid Decimal Coordinates';
-    return;
-  }
-
-  // Strict Boundary Validations
-  if (decLat < -90) decLat = -90; if (decLat > 90) decLat = 90;
-  if (decLon < -180) decLon = -180; if (decLon > 180) decLon = 180;
-
-  const latHem = decLat >= 0 ? 'N' : 'S';
-  const absLat = Math.abs(decLat);
-  const latDeg = Math.floor(absLat);
-  const latMinFloat = (absLat - latDeg) * 60;
-  const latMin = Math.floor(latMinFloat);
-  const latSec = (latMinFloat - latMin) * 60;
-
-  const lonHem = decLon >= 0 ? 'E' : 'W';
-  const absLon = Math.abs(decLon);
-  const lonDeg = Math.floor(absLon);
-  const lonMinFloat = (absLon - lonDeg) * 60;
-  const lonMin = Math.floor(lonMinFloat);
-  const lonSec = (lonMinFloat - lonMin) * 60;
-
-  document.getElementById('ddOutput').textContent = 
-    `${latDeg}° ${latMin}' ${latSec.toFixed(2)}" ${latHem}, ${lonDeg}° ${lonMin}' ${lonSec.toFixed(2)}" ${lonHem}`;
-  document.getElementById('ddSubtext').textContent = `Converted from Decimal Degrees (Validated DD)`;
+  const a = parseFloat($('decLat').value), b = parseFloat($('decLon').value);
+  if (!inRange(a, b)) return fail('Enter a latitude from -90 to 90 and a longitude from -180 to 180.');
+  fill_dms(a, b);
+  show(a, b);
+}
+function fill_dms(lat, lon) {
+  const keep = [$('decLat').value, $('decLon').value];
+  fill(lat, lon);
+  [$('decLat').value, $('decLon').value] = keep;
 }
 
-function copyResult(elementId) {
-  const text = document.getElementById(elementId).textContent;
-  navigator.clipboard.writeText(text).then(() => {
-    alert('Copied to clipboard: ' + text);
+function copyText(btn, text) {
+  const label = btn.textContent;
+  const done = msg => { btn.textContent = msg; setTimeout(() => btn.textContent = label, 1500); };
+  navigator.clipboard.writeText(text).then(() => done('Copied'), () => done('Copy failed'));
+}
+
+let batchRows = [];
+function convertBatch() {
+  const lines = $('batchIn').value.split('\n').map(l => l.trim()).filter(Boolean);
+  $('batchMsg').textContent = lines.length > 10 ? 'Only the first 10 lines were converted.' : '';
+  batchRows = lines.slice(0, 10).map(l => {
+    const r = parseCoord(l);
+    return r ? [l, dd(...r), dms(...r)] : [l, 'Could not read this line', 'Could not read this line'];
   });
+  $('batchBody').textContent = '';
+  batchRows.forEach(row => {
+    const tr = $('batchBody').insertRow();
+    row.forEach(c => tr.insertCell().textContent = c);
+  });
+}
+function copyBatch(btn) {
+  convertBatch();
+  if (!batchRows.length) return;
+  // A leading = + - or @ in pasted text must not run as a spreadsheet formula
+  const safe = c => /^[=+@]|^-(?!\d)/.test(c) ? "'" + c : c.replace(/\t/g, ' ');
+  copyText(btn, [['Input', 'Decimal Degrees', 'DMS'], ...batchRows].map(r => r.map(safe).join('\t')).join('\n'));
 }
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
