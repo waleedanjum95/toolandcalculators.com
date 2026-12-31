@@ -4,14 +4,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators</title>
-<meta content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool." name="description"/>
+<title>Percentage Calculator - Percent Of, Increase, Change &amp; Chain</title>
+<meta content="Percentage calculator for percent of a number, increase, change, difference and reverse percentage, plus a chain of up to 5 successive percentage changes." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/percentage-calculator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
 <!-- Social & Icons -->
-<meta content="Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators" property="og:title"/>
-<meta content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool." property="og:description"/>
+<meta content="Percentage Calculator - Percent Of, Increase, Change &amp; Chain" property="og:title"/>
+<meta content="Percentage calculator for percent of a number, increase, change, difference and reverse percentage, plus a chain of up to 5 successive percentage changes." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://toolandcalculators.com/tools/percentage-calculator" property="og:url"/>
 <meta content="ToolAndCalculators" property="og:site_name"/>
@@ -19,73 +19,16 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Free Online Percentage Calculator &amp; Successive Chain Simulator | ToolAndCalculators" name="twitter:title"/>
-<meta content="Calculate percentages, find value changes, and simulate successive compound percentage chains instantly with our secure browser-based tool." name="twitter:description"/>
+<meta content="Percentage Calculator - Percent Of, Increase, Change &amp; Chain" name="twitter:title"/>
+<meta content="Percentage calculator for percent of a number, increase, change, difference and reverse percentage, plus a chain of up to 5 successive percentage changes." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
 <link href="https://toolandcalculators.com/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Percentage Calculator",
-  "url": "https://toolandcalculators.com/tools/percentage-calculator",
-  "applicationCategory": "UtilityApplication",
-  "operatingSystem": "All",
-  "browserRequirements": "Requires JavaScript. Requires HTML5."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do you calculate a percentage of a number?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "To find a percentage of a number, multiply the number by the percentage value and divide the result by 100."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is successive compound percentage calculated?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Apply the first change to the starting value, then apply the second change to the result."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my calculation inputs sent to external servers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. All calculations happen in your browser."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I calculate negative percentage drops?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, if the final value is less than the initial value, the calculator displays a negative percentage decrease."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to install any plugin to use this tool?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No installations are needed; the calculator runs directly in any standard web browser."
-      }
-    }
-  ]
-}
-</script>
+
+
 <style>
 :root{--navy:#0F172A;--navy-light:#1E293B;--emerald:#10B981;--emerald-dark:#047857;--background:#F8FAFC;--white:#FFF;--text:#0F172A;--muted:#64748B;--border:#E2E8F0;--soft:#F1F5F9;--shadow:0 10px 30px rgba(15,23,42,.07);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -154,7 +97,129 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .tool-layout{padding:20px;margin:20px auto}
   .content-section{padding:20px;margin:30px auto}
 }
+
+.mode-select{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--text);font-size:14px}
+.calc-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.calc-fields .form-row{display:block;margin:0}
+.calc-fields .form-row label{display:block;width:auto;margin-bottom:5px}
+.calc-fields input{width:100%;min-width:0}
+.calc-answer{font-size:22px;font-weight:800;color:#fff;line-height:1.35;margin-bottom:5px}
+.calc-working{font-size:13px;color:#CBD5E1;overflow-wrap:anywhere}
+.preset-line{font-size:13px;color:var(--emerald-dark);margin:8px 0 0}
+.preset-line button,.step-actions button{border:0;background:none;color:var(--emerald-dark);font-weight:700;text-decoration:underline;cursor:pointer;padding:2px}
+.step-actions{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0}
+.chain-list{margin:10px 0 0 20px;color:#CBD5E1;font-size:13px}
+.chain-list li{margin:5px 0}
+.mode-note{font-size:13px;color:var(--muted);margin-top:8px}
+.quick-answer{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:10px;padding:16px;margin:0 0 20px}
+.quick-answer h2{font-size:16px;color:var(--navy);margin:0 0 5px}
+.quick-answer p{font-size:13px;color:#334155;margin:0}
+@media(max-width:520px){.calc-answer{font-size:19px}.calc-box{padding:15px}}
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Percentage Calculator",
+  "url": "https://toolandcalculators.com/tools/percentage-calculator",
+  "applicationCategory": "CalculatorApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is percent (%) calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Part / whole x 100 = percentage. For example, 30 / 150 x 100 = 20%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I work out a percentage of a number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Percentage / 100 x number = answer. For example, 20 / 100 x 150 = 30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find what percent one number is of another?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Part / whole x 100 = percentage. For example, 30 / 150 x 100 = 20%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate percentage increase?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "(New - old) / old x 100 = percentage increase. From 100 to 125: (125 - 100) / 100 x 100 = +25%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate percentage decrease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "(New - old) / old x 100 = percentage change. From 125 to 100: (100 - 125) / 125 x 100 = -20%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate percentage difference between two numbers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "|A - B| / ((A + B) / 2) x 100 = percentage difference. For 100 and 125, the answer is 22.22%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate marks percentage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obtained marks / total marks x 100 = marks percentage. For 450 out of 600, 450 / 600 x 100 = 75%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I take a discount off a price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Price x (1 - discount / 100) = sale price. For 15% off 80, 80 x 0.85 = 68."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is adding 10% and then taking 10% off the same number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "100 x 1.10 x 0.90 = 99. The result is 1% below the starting value, so the changes do not cancel out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between percent and percentage points?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "20% - 15% = 5 percentage points. A percentage point is the arithmetic difference between two percentage rates; a percent change compares that difference with a base rate."
+      }
+    }
+  ]
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -169,6 +234,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Calculators",
+      "item": "https://toolandcalculators.com/index.html#categories"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Percentage Calculator",
       "item": "https://toolandcalculators.com/tools/percentage-calculator"
     }
@@ -195,187 +266,118 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Percentage Calculator</h1>
-<p class="subtitle">Calculate standard percentages, track value changes, and simulate successive compound percentage chains.</p>
-<div class="calc-box">
-<h3>1. Find Percentage of a Number</h3>
-<div class="form-row">
-<label for="pVal">What is percentage (%)</label>
-<input id="pVal" oninput="calcP1()" type="number" value="20"/>
-</div>
-<div class="form-row" style="margin-top:10px;">
-<label for="numberVal">Of Number:</label>
-<input id="numberVal" oninput="calcP1()" type="number" value="150"/>
-</div>
-<div class="result-display" id="res1">
-<strong>Result:</strong> 30
-</div>
+<p class="subtitle">Percent of a number, percentage increase, change and difference, reverse percentage, marks percentage and a chain of up to 5 percentage changes.</p>
+<div class="quick-answer">
+<h2>Quick Answer</h2>
+<p>20% of 150 is 30. From 100 to 125 is a 25% increase, and from 125 back to 100 is a 20% decrease. 450 marks out of 600 is 75%. Applying +20% and then -10% to 200 gives 216, a net increase of 8%, not 10%.</p>
 </div>
 <div class="calc-box">
-<h3>2. Calculate Percentage Increase / Decrease</h3>
-<div class="form-row">
-<label for="initialVal">Initial Value:</label>
-<input id="initialVal" oninput="calcP2()" type="number" value="100"/>
-</div>
-<div class="form-row" style="margin-top:10px;">
-<label for="finalVal">Final Value:</label>
-<input id="finalVal" oninput="calcP2()" type="number" value="125"/>
-</div>
-<div class="result-display" id="res2">
-<strong>Percentage Change:</strong> +25% (Increase)
-</div>
-</div>
-<!-- Interactive Unique Feature -->
-<div class="unique-box">
-<h3>Two-Step Percentage Calculator</h3>
-<p>Calculate the net combined result when two percentage changes happen one after another (e.g., price markup followed by a discount).</p>
-<div class="form-row">
-<label for="baseVal" style="color:#CBD5E1;">Base Value:</label>
-<input id="baseVal" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;" type="number" value="200"/>
-</div>
-<div class="form-row" style="margin-top:10px;">
-<label for="pct1" style="color:#CBD5E1;">First Change (+% or -%):</label>
-<input id="pct1" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;" type="number" value="20"/>
-</div>
-<div class="form-row" style="margin-top:10px;">
-<label for="pct2" style="color:#CBD5E1;">Second Change (+% or -%):</label>
-<input id="pct2" oninput="calcP3()" style="background:#1E293B;color:#fff;border:1px solid #334155;" type="number" value="-10"/>
-</div>
-<div class="result-display" id="res3">
-<strong>Net Result:</strong> 216 (Combined Net Change: +8.00%)
+<h3>Choose a calculation</h3>
+<label for="calcMode" style="display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px">Calculator mode</label>
+<select id="calcMode" class="mode-select">
+<option value="of">What is X% of Y?</option>
+<option value="part">X is what percent of Y?</option>
+<option value="change">Percentage change from X to Y</option>
+<option value="increase">Increase Y by X%</option>
+<option value="decrease">Decrease Y by X%</option>
+<option value="reverse">Reverse percentage: find the original value</option>
+<option value="difference">Percentage difference between two numbers</option>
+<option value="chain">Chain Percentage Calculator</option>
+</select>
+<div id="modeFields" class="calc-fields" style="margin-top:16px"></div>
+<div id="modePreset"></div>
+<div class="result-display" aria-live="polite">
+<div class="calc-answer" id="answerText">30</div>
+<div class="calc-working" id="workingText">20 / 100 x 150 = 30</div>
+<div id="extraText"></div>
 </div>
 </div>
-<div class="security-badge">
-<span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
-</div>
+<div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.</div>
 </div>
 </div>
 <div class="content-section">
-<h2>Why Percentages Matter Every Day</h2>
-<p>I work with percentages all the time, whether I am checking a discount in a shop, looking at how a price has grown, or planning a budget. A small mistake with a decimal point can change the answer a lot.</p>
-<p>This Percentage Calculator does the work for you in your browser. Type in your numbers and get the answer straight away, with no paper and no guessing.</p>
-<h2>Two-Step Percentage Calculator</h2>
-<p>Most percentage calculators only do one step. Real prices often change twice, for example a price goes up and then a sale takes some of it off. With this calculator you can enter a starting value and two percentage changes. It shows the value after the first change, the final value, and the total change overall.</p>
 <h2>How to Use the Percentage Calculator</h2>
-<p>Using this calculator takes just a few seconds:</p>
-<ul>
-<li>For part one, enter your target percentage rate and the base number to find the fractional value.</li>
-<li>For part two, enter your initial starting value and your final ending value to see the exact percentage growth or drop.</li>
-<li>For part three, enter a starting amount and two successive percentage adjustments to track compound changes.</li>
-<li>Results update automatically as you type each digit.</li>
-</ul>
-<h2>Core Percentage Math Formulas</h2>
-<p>If you want to work it out by hand, these are the standard formulas:</p>
-<div class="formula-box">
-<strong>Standard Formulas:</strong>
-1. Finding Percentage of a Number:
-• Formula: (Number * Percentage) / 100
-
-2. Percentage Increase / Decrease:
-• Formula: ((Final Value - Initial Value) / Initial Value) * 100
-
-3. Successive Compound Percentage:
-• Step 1 Value = Base * (1 + P1 / 100)
-• Final Value = Step 1 Value * (1 + P2 / 100)
-</div>
-<div class="table-responsive">
-<table class="content-table">
-<thead>
-<tr>
-<th>Formula Name</th>
-<th>Math Equation</th>
-<th>Variables</th>
-<th>Example Output</th>
-</tr>
-</thead>
+<ol>
+<li>Choose the calculation mode from the selector.</li>
+<li>Enter the values in the clearly labelled fields. The result updates as you type.</li>
+<li>Read the large answer first, then check the working line to see the values substituted into the formula.</li>
+<li>For a chain calculation, enter each percentage step and use Add step or Remove last step to build a sequence of up to five changes.</li>
+</ol>
+<h2>Percentage Calculator of Marks</h2>
+<p>To calculate marks percentage, divide the obtained marks by the total marks and multiply by 100. For example, 450 / 600 x 100 = 75%. Grade boundaries differ by school, board and country, so this tool gives the percentage only.</p>
+<h2>Percentage Calculator for Money</h2>
+<p>Percentages help calculate discounts, tax, tips and markups. A 15% discount on 80 gives 80 x 0.85 = 68. A 10% tax on 80 adds 8, making 88. A 10% tip on a 50 bill is 5, making 55. A 25% markup on a cost of 40 adds 10, making a selling price of 50.</p>
+<p>Reverse discounts are useful too: if a price of 68 is after 15% off, the original price was 68 / 0.85 = 80.</p>
+<h2>Chain Percentage Calculator</h2>
+<p>Successive percentage changes apply to the updated value, so their multipliers are multiplied rather than the percentages simply added. Starting with 200, a 20% increase gives 240; then a 10% decrease gives 216. The net change is +8%, not +10%: 1.20 x 0.90 = 1.08.</p>
+<p>A practical example is a price that rises before a sale discount is applied. The discount is calculated on the increased price, not the original price.</p>
+<h2>Most Common Percentage Questions</h2>
+<div class="table-responsive"><table class="content-table">
+<thead><tr><th>Question</th><th>Calculation</th><th>Answer</th></tr></thead>
 <tbody>
-<tr>
-<td>Percentage of Number</td>
-<td>(N * P) / 100</td>
-<td>N = Number, P = Percentage</td>
-<td>20% of 150 = 30</td>
-</tr>
-<tr>
-<td>Percentage Change</td>
-<td>((Final - Initial) / Initial) * 100</td>
-<td>Initial, Final values</td>
-<td>100 to 125 = +25%</td>
-</tr>
-<tr>
-<td>Successive Chain</td>
-<td>Base * (1 + P1/100) * (1 + P2/100)</td>
-<td>Base, P1, P2 percentages</td>
-<td>200 with +20% and -10% = 216</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h2>Practical Worked Examples</h2>
-<p>Here are two real examples:</p>
-<ul>
-<li><strong>Example 1 (Part of a Number):</strong> To find 20% of 150, you multiply 150 by 20 (150 * 20 = 3000), then divide by 100 (3000 / 100 = 30). The resulting answer is 30.</li>
-<li><strong>Example 2 (Percentage Increase):</strong> When an item's price increases from 100 to 125, I find the difference (125 - 100 = 25), divide by the initial value (25 / 100 = 0.25), and multiply by 100 to get a 25% increase.</li>
-</ul>
+<tr><td>What is 18% of 240?</td><td>18 / 100 x 240</td><td>43.2</td></tr>
+<tr><td>30 is what percent of 120?</td><td>30 / 120 x 100</td><td>25%</td></tr>
+<tr><td>Increase 80 by 15%</td><td>80 x 1.15</td><td>92</td></tr>
+<tr><td>Decrease 80 by 15%</td><td>80 x 0.85</td><td>68</td></tr>
+<tr><td>50 is 20% of what?</td><td>50 / 0.20</td><td>250</td></tr>
+<tr><td>What is the percentage change from 100 to 125?</td><td>(125 - 100) / 100 x 100</td><td>+25%</td></tr>
+<tr><td>What is the percentage difference between 100 and 125?</td><td>25 / 112.5 x 100</td><td>22.22%</td></tr>
+</tbody></table></div>
+<h2>Percentage Formulas and Excel Formulas</h2>
+<div class="table-responsive"><table class="content-table">
+<thead><tr><th>Question</th><th>Formula</th><th>Example</th><th>Answer</th><th>Excel formula</th></tr></thead>
+<tbody>
+<tr><td>What is X% of Y?</td><td>X / 100 x Y</td><td>20% of 150</td><td>30</td><td>=20/100*150</td></tr>
+<tr><td>X is what percent of Y?</td><td>X / Y x 100</td><td>30 of 150</td><td>20%</td><td>=30/150*100</td></tr>
+<tr><td>Percentage change from X to Y</td><td>(Y - X) / X x 100</td><td>100 to 125</td><td>+25%</td><td>=(125-100)/100*100</td></tr>
+<tr><td>Increase Y by X%</td><td>Y x (1 + X / 100)</td><td>200 by 20%</td><td>240</td><td>=200*(1+20/100)</td></tr>
+<tr><td>Decrease Y by X%</td><td>Y x (1 - X / 100)</td><td>200 by 10%</td><td>180</td><td>=200*(1-10/100)</td></tr>
+<tr><td>Reverse percentage</td><td>Final / (1 +/- X / 100)</td><td>240 after +20%</td><td>200</td><td>=240/(1+20/100)</td></tr>
+<tr><td>Percentage difference</td><td>|A - B| / AVERAGE(A,B) x 100</td><td>100 and 125</td><td>22.22%</td><td>=ABS(100-125)/AVERAGE(100,125)*100</td></tr>
+<tr><td>Chain percentage</td><td>Start x product of each (1 + P / 100)</td><td>200, +20%, -10%</td><td>216</td><td>=200*(1+20/100)*(1-10/100)</td></tr>
+</tbody></table></div>
 <h2>Common Fraction to Percentage Reference Table</h2>
-<p>This table shows common fractions and their percentage values:</p>
-<div class="table-responsive">
-<table class="content-table">
-<thead>
-<tr>
-<th>Fraction</th>
-<th>Decimal</th>
-<th>Percentage</th>
-</tr>
-</thead>
+<div class="table-responsive"><table class="content-table">
+<thead><tr><th>Fraction</th><th>Percentage</th></tr></thead>
 <tbody>
-<tr>
-<td>1 / 4</td>
-<td>0.25</td>
-<td>25%</td>
-</tr>
-<tr>
-<td>1 / 2</td>
-<td>0.50</td>
-<td>50%</td>
-</tr>
-<tr>
-<td>3 / 4</td>
-<td>0.75</td>
-<td>75%</td>
-</tr>
-<tr>
-<td>1 / 10</td>
-<td>0.10</td>
-<td>10%</td>
-</tr>
-<tr>
-<td>1 / 100</td>
-<td>0.01</td>
-<td>1%</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h2>Who Is This Tool For?</h2>
-<p>Students use it for homework, shoppers use it to work out discounts, and small business owners use it for margins, tax and markups.</p>
-<h2>Mistakes to Watch Out For</h2>
-<p>A common mistake is dividing by the wrong base number. Another is adding two percentages together. For example, +20% and then -10% is not +10% overall, because the second change applies to the new value.</p>
+<tr><td>1/2</td><td>50%</td></tr><tr><td>1/3</td><td>33.33%</td></tr><tr><td>1/4</td><td>25%</td></tr><tr><td>1/5</td><td>20%</td></tr><tr><td>1/8</td><td>12.5%</td></tr><tr><td>1/10</td><td>10%</td></tr><tr><td>3/4</td><td>75%</td></tr><tr><td>2/3</td><td>66.67%</td></tr>
+</tbody></table></div>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Dividing by the wrong base:</strong> percentage change uses the old value as its base.</li>
+<li><strong>Adding successive percentages:</strong> each step applies to the current value, so multiply the step factors.</li>
+<li><strong>Confusing percentage change with percentage difference:</strong> change uses a starting value; difference uses the average of both values.</li>
+<li><strong>Assuming +25% then -25% returns to the start:</strong> 100 becomes 125, then 93.75, because the decrease is taken from 125.</li>
+</ul>
 <h2>Frequently Asked Questions</h2>
-<h3>1. How do you calculate a percentage of a number?</h3>
-<p>To find a percentage of a number, multiply the number by the percentage value and divide the result by 100.</p>
-<h3>2. How is successive compound percentage calculated?</h3>
-<p>Apply the first change to the starting value, then apply the second change to the result.</p>
-<h3>3. Are my calculation inputs sent to external servers?</h3>
-<p>No. All calculations happen in your browser.</p>
-<h3>4. Can I calculate negative percentage drops?</h3>
-<p>Yes, if the final value is less than the initial value, the calculator displays a negative percentage decrease.</p>
-<h3>5. Do I need to install any plugin to use this tool?</h3>
-<p>No installations are needed; the calculator runs directly in any standard web browser.</p>
+<h3>1. How is percent (%) calculated?</h3>
+<p>Part / whole x 100 = percentage. For example, 30 / 150 x 100 = 20%.</p>
+<h3>2. How do I work out a percentage of a number?</h3>
+<p>Percentage / 100 x number = answer. For example, 20 / 100 x 150 = 30.</p>
+<h3>3. How do I find what percent one number is of another?</h3>
+<p>Part / whole x 100 = percentage. For example, 30 / 150 x 100 = 20%.</p>
+<h3>4. How do I calculate percentage increase?</h3>
+<p>(New - old) / old x 100 = percentage increase. From 100 to 125: (125 - 100) / 100 x 100 = +25%.</p>
+<h3>5. How do I calculate percentage decrease?</h3>
+<p>(New - old) / old x 100 = percentage change. From 125 to 100: (100 - 125) / 125 x 100 = -20%.</p>
+<h3>6. How do I calculate percentage difference between two numbers?</h3>
+<p>|A - B| / ((A + B) / 2) x 100 = percentage difference. For 100 and 125, the answer is 22.22%.</p>
+<h3>7. How do I calculate marks percentage?</h3>
+<p>Obtained marks / total marks x 100 = marks percentage. For 450 out of 600, 450 / 600 x 100 = 75%.</p>
+<h3>8. How do I take a discount off a price?</h3>
+<p>Price x (1 - discount / 100) = sale price. For 15% off 80, 80 x 0.85 = 68.</p>
+<h3>9. Is adding 10% and then taking 10% off the same number?</h3>
+<p>100 x 1.10 x 0.90 = 99. The result is 1% below the starting value, so the changes do not cancel out.</p>
+<h3>10. What is the difference between percent and percentage points?</h3>
+<p>20% - 15% = 5 percentage points. A percentage point is the arithmetic difference between two percentage rates; a percent change compares that difference with a base rate.</p>
+<div class="author-meta"><span>Written by Waleed Anjum</span></div>
+</div>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Age Calculator</a>, <a href="discount-calculator.html" style="color:var(--emerald);">Discount Calculator</a>, <a href="gst-calculator.html" style="color:var(--emerald);">GST Calculator</a>, <a href="currency-converter.html" style="color:var(--emerald);">Currency Converter</a>
 , <a href="markup-vs-margin-calculator.html" style="color:var(--emerald);">Markup vs Margin Calculator</a>, <a href="break-even-calculator.html" style="color:var(--emerald);">Break-Even Calculator</a>, <a href="car-loan-vs-lease-calculator.html" style="color:var(--emerald);">Car Loan vs Lease Calculator</a></p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+
 </div>
 </div>
 </main>
@@ -407,61 +409,111 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
 </div>
 </footer>
 <script>
-document.addEventListener('DOMContentLoaded', () => {
-  calcP1();
-  calcP2();
-  calcP3();
-});
+(() => {
+  const mode = document.getElementById('calcMode');
+  const fields = document.getElementById('modeFields');
+  const preset = document.getElementById('modePreset');
+  const answer = document.getElementById('answerText');
+  const working = document.getElementById('workingText');
+  const extra = document.getElementById('extraText');
+  let chainSteps = [20, -10];
 
-function calcP1() {
-  const p = parseFloat(document.getElementById('pVal').value);
-  const n = parseFloat(document.getElementById('numberVal').value);
-  
-  if (isNaN(p) || isNaN(n)) {
-    document.getElementById('res1').innerHTML = `<strong>Result:</strong> Please enter valid numbers.`;
-    return;
+  const configs = {
+    of: [['percent','Percentage (%)',20],['number','Number',150]],
+    part: [['part','Part / obtained value',30],['whole','Whole / total value',150]],
+    change: [['old','Old value',100],['new','New value',125]],
+    increase: [['number','Number to increase',200],['percent','Increase by (%)',20]],
+    decrease: [['number','Number to decrease',200],['percent','Decrease by (%)',10]],
+    reverse: [['final','Final value',240],['percent','Percentage (%)',20]],
+    difference: [['a','First number (A)',100],['b','Second number (B)',125]],
+    chain: [['start','Starting value',200]]
+  };
+  const labels = {
+    of:'What is X% of Y?',part:'X is what percent of Y?',change:'Percentage change from X to Y',
+    increase:'Increase Y by X%',decrease:'Decrease Y by X%',
+    reverse:'Reverse percentage: find the original value',
+    difference:'Percentage difference between two numbers',chain:'Chain Percentage Calculator'
+  };
+  const fmt = n => Number(n).toLocaleString('en-US',{maximumFractionDigits:4});
+  const signed = n => (n > 0 ? '+' : '') + fmt(n);
+  const val = id => {
+    const el = document.getElementById('v_' + id);
+    return el && el.value.trim() !== '' ? Number(el.value) : NaN;
+  };
+  const field = ([id,label,value]) => `<div class="form-row"><label for="v_${id}">${label}</label><input id="v_${id}" type="number" step="any" value="${value}" inputmode="decimal"></div>`;
+  function renderFields() {
+    const m = mode.value;
+    fields.innerHTML = configs[m].map(field).join('');
+    preset.innerHTML = '';
+    if (m === 'reverse') {
+      preset.innerHTML = '<div class="form-row" style="margin-top:12px"><label for="reverseDirection">Final value is</label><select id="reverseDirection" class="mode-select"><option value="increase">after an increase</option><option value="decrease">after a decrease</option></select></div>';
+    }
+    if (m === 'chain') {
+      preset.innerHTML = '<div id="chainInputs"></div><div class="step-actions"><button type="button" id="addStep">Add step</button><button type="button" id="removeStep">Remove last step</button></div>';
+      renderChainInputs();
+    }
+    if (m === 'part') {
+      preset.innerHTML = '<p class="preset-line">Marks example: obtained 450 out of total 600 = 75%. <button type="button" id="marksPreset">Use marks example</button></p>';
+    }
+    fields.querySelectorAll('input').forEach(el => el.addEventListener('input', calculate));
+    const direction = document.getElementById('reverseDirection');
+    if (direction) direction.addEventListener('change', calculate);
+    const marks = document.getElementById('marksPreset');
+    if (marks) marks.addEventListener('click', () => {
+      document.getElementById('v_part').value = 450;
+      document.getElementById('v_whole').value = 600;
+      calculate();
+    });
+    calculate();
   }
-  
-  const res = (n * p) / 100;
-  document.getElementById('res1').innerHTML = `<strong>Result:</strong> ${res.toLocaleString(undefined, {maximumFractionDigits:4})}`;
-}
-
-function calcP2() {
-  const init = parseFloat(document.getElementById('initialVal').value);
-  const final = parseFloat(document.getElementById('finalVal').value);
-  
-  if (isNaN(init) || isNaN(final)) {
-    document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> Please enter valid numbers.`;
-    return;
+  function renderChainInputs() {
+    const host = document.getElementById('chainInputs');
+    if (!host) return;
+    host.innerHTML = chainSteps.map((v,i) => `<div class="form-row" style="margin-top:10px"><label for="chain_${i}">Step ${i+1} percentage (+ or -)</label><input id="chain_${i}" type="number" step="any" value="${v}" inputmode="decimal"></div>`).join('');
+    host.querySelectorAll('input').forEach(el => el.addEventListener('input', calculate));
+    document.getElementById('addStep').disabled = chainSteps.length >= 5;
+    document.getElementById('removeStep').disabled = chainSteps.length <= 1;
+    document.getElementById('addStep').onclick = () => { if(chainSteps.length<5){chainSteps.push(0);renderChainInputs();calculate();} };
+    document.getElementById('removeStep').onclick = () => { if(chainSteps.length>1){chainSteps.pop();renderChainInputs();calculate();} };
   }
-  
-  if (init === 0) {
-    document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> Initial value cannot be zero.`;
-    return;
+  function show(msg, line='') { answer.textContent = msg; working.textContent = line; extra.textContent = ''; }
+  function calculate() {
+    const m = mode.value;
+    const nums = configs[m].map(x => val(x[0]));
+    if (nums.some(n => !Number.isFinite(n))) return show('Please enter a number in every field.');
+    let a,b,r,line,detail='';
+    if (m==='of') { [a,b]=nums; r=a/100*b; line=`${fmt(a)} / 100 x ${fmt(b)} = ${fmt(r)}`; }
+    else if (m==='part') { [a,b]=nums; if(b===0)return show('The whole value cannot be zero.'); r=a/b*100; line=`${fmt(a)} / ${fmt(b)} x 100 = ${fmt(r)}%`; }
+    else if (m==='change') { [a,b]=nums; if(a===0)return show('The old value cannot be zero.'); const d=b-a; r=d/a*100; line=`(${fmt(b)} - ${fmt(a)}) / ${fmt(a)} x 100 = ${signed(r)}%`; detail=`Difference: ${signed(d)} · ${r>=0?'Increase':'Decrease'}`; }
+    else if (m==='increase' || m==='decrease') { [b,a]=nums; const factor=m==='increase'?1+a/100:1-a/100; r=b*factor; const amount=Math.abs(r-b); line=`${fmt(b)} x ${fmt(factor)} = ${fmt(r)}`; detail=`Amount ${m==='increase'?'added':'removed'}: ${fmt(amount)} · Final value: ${fmt(r)}`; }
+    else if (m==='reverse') { [b,a]=nums; const direction=document.getElementById('reverseDirection').value; if(direction==='decrease' && a===100)return show('A 100% decrease leaves zero, so the original value cannot be recovered.'); const factor=direction==='increase'?1+a/100:1-a/100; if(factor===0)return show('These values do not produce a recoverable original value.'); r=b/factor; line=`${fmt(b)} / ${fmt(factor)} = ${fmt(r)}`; detail=`Amount of change: ${fmt(Math.abs(b-r))} · Original value: ${fmt(r)}`; }
+    else if (m==='difference') { [a,b]=nums; const avg=(a+b)/2; if(avg===0)return show('The average of the two numbers is zero, so percentage difference cannot be calculated.'); r=Math.abs(a-b)/Math.abs(avg)*100; line=`|${fmt(a)} - ${fmt(b)}| / (${fmt(avg)}) x 100 = ${fmt(r)}%`; detail='This is not the same as percentage change: percentage change uses the old value as the base.'; }
+    else {
+      const start=nums[0]; let current=start; const lines=[];
+      for(let i=0;i<chainSteps.length;i++){
+        const input=document.getElementById('chain_'+i);
+        if(!input || input.value.trim()==='')return show('Please enter a percentage for every chain step.');
+        const p=Number(input.value); if(!Number.isFinite(p))return show('Please enter valid percentages for every chain step.');
+        const next=current*(1+p/100);
+        lines.push(`Step ${i+1}: ${fmt(current)} ${p>=0?'+':''}${fmt(p)}% = ${fmt(next)}`);
+        current=next;
+      }
+      if(start===0) { answer.textContent=`Final value ${fmt(current)}`; working.textContent=lines.join(' · '); extra.textContent='Net percentage change is undefined when the starting value is zero.'; return; }
+      const net=(current-start)/start*100;
+      answer.textContent=`Final value ${fmt(current)} · Net change ${signed(net)}%`;
+      working.textContent=lines.join(' | ');
+      extra.textContent=`Successive percentages do not add up: ${chainSteps.map((p)=>`${p>=0?'+':''}${fmt(p)}%`).join(' then ')} gives ${signed(net)}% overall, not ${fmt(chainSteps.reduce((s,p)=>s+p,0))}%.`;
+      return;
+    }
+    if (!Number.isFinite(r)) return show('This calculation is outside the supported numeric range.');
+    answer.textContent=fmt(r)+(m==='part'||m==='difference'?'%':'');
+    working.textContent=line;
+    extra.textContent=detail;
   }
-  
-  const diff = final - init;
-  const pct = (diff / init) * 100;
-  const type = pct >= 0 ? 'Increase' : 'Decrease';
-  document.getElementById('res2').innerHTML = `<strong>Percentage Change:</strong> ${pct > 0 ? '+' : ''}${pct.toFixed(2)}% (${type})`;
-}
-
-function calcP3() {
-  const base = parseFloat(document.getElementById('baseVal').value);
-  const p1 = parseFloat(document.getElementById('pct1').value);
-  const p2 = parseFloat(document.getElementById('pct2').value);
-  
-  if (isNaN(base) || isNaN(p1) || isNaN(p2)) {
-    document.getElementById('res3').innerHTML = `<strong>Net Result:</strong> Please enter valid numbers.`;
-    return;
-  }
-  
-  const step1 = base * (1 + p1 / 100);
-  const final = step1 * (1 + p2 / 100);
-  const netPct = ((final - base) / base) * 100;
-  
-  document.getElementById('res3').innerHTML = `<strong>Net Result:</strong> ${final.toLocaleString(undefined, {maximumFractionDigits:2})} (Combined Net Change: ${netPct > 0 ? '+' : ''}${netPct.toFixed(2)}%)`;
-}</script>
+  mode.addEventListener('change',renderFields);
+  renderFields();
+})();
+</script>
 <script defer="" src="/assets/cookie-consent.js"></script>
 </body>
 </html>
