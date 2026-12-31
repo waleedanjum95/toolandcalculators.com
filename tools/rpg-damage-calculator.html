@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>RPG Game Stat &amp; Damage Calculator (Build Planner) | ToolAndCalculators</title>
-<meta content="Calculate RPG character build stats, weapon damage output, critical strike efficiency, and armor mitigation instantly with our free client-side damage calculator." name="description"/>
+<title>RPG Damage Calculator - DPS, Crit &amp; Build Compare</title>
+<meta content="RPG damage calculator for average hit, crit damage and DPS against enemy armor. Compare two builds, see time to kill, and find which stat upgrade gives the biggest DPS gain." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/rpg-damage-calculator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -16,8 +16,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="RPG Game Stat &amp; Damage Calculator (Build Planner) | ToolAndCalculators" name="twitter:title"/>
-<meta content="Calculate RPG character build stats, weapon damage output, critical strike efficiency, and armor mitigation instantly with our free client-side damage calculator." name="twitter:description"/>
+<meta content="RPG Damage Calculator - DPS, Crit &amp; Build Compare" name="twitter:title"/>
+<meta content="RPG damage calculator for average hit, crit damage and DPS against enemy armor. Compare two builds, see time to kill, and find which stat upgrade gives the biggest DPS gain." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,8 +25,8 @@
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta content="RPG Game Stat &amp; Damage Calculator (Build Planner) | ToolAndCalculators" property="og:title"/>
-<meta content="Optimize your RPG character stats, critical damage, and DPS securely client-side." property="og:description"/>
+<meta content="RPG Damage Calculator - DPS, Crit &amp; Build Compare" property="og:title"/>
+<meta content="RPG damage calculator for average hit, crit damage and DPS against enemy armor. Compare two builds, see time to kill, and find which stat upgrade gives the biggest DPS gain." property="og:description"/>
 <meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
@@ -45,67 +45,113 @@
   },{
     "@type": "ListItem",
     "position": 3,
-    "name": "RPG Game Stat & Damage Calculator",
+    "name": "RPG Damage Calculator",
     "item": "https://toolandcalculators.com/tools/rpg-damage-calculator"
   }]
 }
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "RPG Game Stat & Damage Calculator",
-  "url": "https://toolandcalculators.com/tools/rpg-damage-calculator",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "All"
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "RPG Damage Calculator",
+ "url": "https://toolandcalculators.com/tools/rpg-damage-calculator",
+ "description": "RPG damage calculator for average hit, crit damage and DPS against enemy armor. Compare two builds, see time to kill, and find which stat upgrade gives the biggest DPS gain.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "All",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
 }
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How is critical damage calculated in RPGs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Average DPS with crits uses your base damage, your critical chance and your critical multiplier."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does enemy armor reduce incoming damage?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Armor reduces damage by a percentage that depends on the enemy's armor and your penetration. Each game uses its own formula, so treat the result as an estimate."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does the calculator include buffs, elemental effects or skill-specific bonuses?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. It models the base damage, attack speed, critical chance, critical multiplier, enemy armor and armor penetration entered in the form. It does not simulate every game-specific buff, resistance, skill modifier, damage cap or random effect, so compare its results as a simplified build estimate."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is DPS calculated in this RPG damage calculator?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Average hit = base damage × (1 + crit chance × (crit multiplier − 1)). Armor then reduces it by armor ÷ (armor + 600), and attacks per second turns the hit into DPS."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will this match the damage formula in my game?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Only if the game uses the same armor curve. Many do, but some use flat reduction or different caps, so use the tool to compare builds rather than to predict exact numbers."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How is DPS calculated in RPGs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DPS is average hit × attacks per second, so 134.4 × 1.5 = 201.6 DPS at the default numbers. The average hit already includes crits and enemy armor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is critical damage calculated?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 150% crit multiplier means a critical hit deals 1.5 times a normal hit. Average hit before armor is base damage × (1 + crit chance × (multiplier − 1)), which gives 172.5 at 150 base damage and 30% crit chance."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is crit chance or crit multiplier better?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At the defaults, +20 crit multiplier gives 212.1 DPS and +10 crit chance gives 210.4 DPS. The higher your crit chance, the more each multiplier point is worth, so check the upgrade table with your own stats."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does enemy armor reduce damage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At 200 armor, damage is reduced by 25% before penetration. The calculator uses effective armor ÷ (effective armor + 600), so each extra point of armor matters a little less."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much armor penetration do I need?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no fixed target, but going from 15% to 30% penetration raises the default DPS from 201.6 to 209.8. Penetration is worth more against heavily armored enemies and does nothing against 0 armor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does it take to kill a 10,000 HP boss?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With the default Build A it takes about 49.6 seconds, or 75 average hits. The time is enemy HP ÷ DPS and assumes you attack the whole time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a good crit chance in RPGs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no single best number, but 50% crit chance with a 200% multiplier adds 50% to your average damage. Compare it with other upgrades, since the value depends on your multiplier and your game’s caps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does attack speed matter more than base damage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 10% increase in either one raises DPS by the same 10% in this formula. In the upgrade table, +10% base damage (221.8 DPS) beats +0.1 attacks per second (215.1 DPS) because 0.1 is only about a 6.7% speed increase at 1.5."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why is my DPS lower in game than in this calculator?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The calculator assumes 100% uptime, with no misses, movement or downtime. Buffs, elemental effects, resistances, damage caps and random rolls are not included."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will this match the damage formula in my game?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only if your game uses the same armor curve with a constant of 600. Some games use flat reduction or different caps, so use this tool to compare builds rather than to predict exact numbers."
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -149,6 +195,14 @@ nav a:hover{color:var(--emerald-dark)}
 .content-table th,.content-table td{border:1px solid var(--border)!important;padding:10px 12px!important;text-align:left!important}
 .content-table th{background:var(--soft)!important;color:var(--navy)!important;font-weight:700!important}
 .content-table td{color:#475569!important}
+.quick{border-left:4px solid var(--emerald);background:var(--soft);border-radius:8px;padding:14px 16px;margin-bottom:20px;font-size:14px}
+.calc-box h2{font-size:17px;margin-bottom:12px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;font-size:13px;color:#CBD5E1}
+.result-grid b{display:block;color:#fff;font-size:17px}
+.calc-box .content-table{background:#fff;min-width:420px}
+.best td{background:#ECFDF5;font-weight:700}
+.content-section h3{font-size:15px;margin:18px 0 6px}
+.content-section ol{color:#475569;font-size:14px;margin:0 0 14px 20px}
 .author-meta{font-size:13px;color:var(--muted);margin-top:25px;border-top:1px solid var(--border);padding-top:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer{background:#020617;color:#CBD5E1;padding:40px 0 20px;margin-top:60px}
 .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:30px}
@@ -172,13 +226,15 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </header>
 <main class="container">
 <div style="font-size:13px;color:var(--muted);margin:20px 0 10px;">
-<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Gaming Tools</a> &gt; RPG Game Stat &amp; Damage Calculator
+<a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Gaming Tools</a> &gt; RPG Damage Calculator
 </div>
 <div class="tool-layout">
 <div class="tool-container">
-<h1>RPG Game Stat &amp; Damage Calculator</h1>
-<p class="subtitle">Optimize character builds, evaluate critical strike efficiency, and calculate mitigated damage output.</p>
+<h1>RPG Damage Calculator</h1>
+<p class="subtitle">Enter your weapon damage, attack speed, crit stats and enemy armor to see your average hit, your DPS, how long a boss takes to kill, and which upgrade gives you the most damage next.</p>
+<div class="quick">With 150 base damage, 1.5 attacks per second, 30% crit chance at a 150% crit multiplier against 200 enemy armor with 15% armor penetration, your average hit is 134.4 and your DPS is 201.6. A 10,000 HP boss takes about 49.6 seconds to kill.</div>
 <div class="calc-box">
+<h2>Build A</h2>
 <div class="row-controls">
 <div class="form-group">
 <label for="baseDmg">Base Weapon Damage</label>
@@ -209,11 +265,53 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <input id="armorPen" max="100" min="0" oninput="calculateRPG()" type="number" value="15"/>
 </div>
 </div>
+<div class="form-group">
+<label for="enemyHp">Enemy HP</label>
+<input id="enemyHp" max="100000000" min="1" oninput="calculateRPG()" step="any" type="number" value="10000"/>
+</div>
 <div class="output-card">
 <div class="output-header">Calculated Output DPS</div>
-<div class="result-display" id="dpsResult">344.3 DPS</div>
-<div class="result-subtext" id="dpsSubtext">Average Hit: 229.5 | Effective Armor Mitigation: 23.5%</div>
+<div class="result-display" id="dpsResult">201.6 DPS</div>
+<div class="result-grid">
+<div>Average Hit<b id="avgHit">134.4</b></div>
+<div>Normal Hit (after armor)<b id="normalHit">116.9</b></div>
+<div>Crit Hit (after armor)<b id="critHit">175.3</b></div>
+<div>Effective Armor Mitigation<b id="mitig">22.1%</b></div>
+<div>Time to Kill<b id="ttk">49.6 seconds</b></div>
+<div>Hits to Kill<b id="htk">75</b></div>
 </div>
+</div>
+</div>
+<div class="calc-box">
+<h2>Which Upgrade Gives You the Most DPS?</h2>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Upgrade</th><th>New DPS</th><th>DPS Gain</th><th>Gain %</th></tr></thead><tbody id="upgrades"></tbody></table></div>
+<p class="result-subtext" style="color:var(--muted)">Gains are worked out from your current numbers. The best upgrade changes as your build changes, so check again after each gear change.</p>
+</div>
+<div class="calc-box">
+<h2>Compare Build A vs Build B</h2>
+<div class="row-controls">
+<div class="form-group">
+<label for="bDmg">Build B Base Weapon Damage</label>
+<input id="bDmg" max="10000" min="1" oninput="calculateRPG()" step="any" type="number" value="180"/>
+</div>
+<div class="form-group">
+<label for="bAps">Build B Attacks Per Second</label>
+<input id="bAps" max="10" min="0.1" oninput="calculateRPG()" step="0.1" type="number" value="1.2"/>
+</div>
+</div>
+<div class="row-controls">
+<div class="form-group">
+<label for="bCrit">Build B Crit Chance (%)</label>
+<input id="bCrit" max="100" min="0" oninput="calculateRPG()" step="any" type="number" value="50"/>
+</div>
+<div class="form-group">
+<label for="bMult">Build B Crit Multiplier (%)</label>
+<input id="bMult" max="500" min="100" oninput="calculateRPG()" step="any" type="number" value="200"/>
+</div>
+</div>
+<p class="result-subtext" style="color:var(--muted)">Enemy armor, armor penetration and enemy HP are shared with Build A.</p>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Build A DPS</th><th>Build B DPS</th></tr></thead><tbody><tr><td id="cmpA">201.6</td><td id="cmpB">252.5</td></tr></tbody></table></div>
+<p id="verdict" aria-live="polite"><strong>Build B is stronger by 50.8 DPS (25.2% more damage) and kills the target in 39.6 seconds instead of 49.6.</strong></p>
 </div>
 <div class="unique-box">
 <h3>DPS &amp; Armor Mitigation Estimator</h3>
@@ -227,7 +325,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="content-section">
 <h2>Getting More Damage in RPGs</h2>
 <p>In action RPGs, MMORPGs and dungeon crawlers, damage per second (DPS) matters for beating raid bosses and clearing hard dungeons. Just stacking raw attack power is rarely the best way. A good balance of <strong>Critical Strike Chance</strong>, <strong>Critical Multiplier</strong> and <strong>Armor Penetration</strong> usually gives you more damage over time.</p>
-<p>The calculator below runs entirely in your browser. When you are comparing gear or testing a skill tree idea, it works out your average hit and your DPS in seconds.</p>
+<p>The calculator above runs entirely in your browser. When you are comparing gear or testing a skill tree idea, it works out your average hit and your DPS in seconds.</p>
 <h2>How Combat Stats Work Together</h2>
 <p>Here is how the main attack stats work together in most RPG combat systems.</p>
 <div class="table-responsive">
@@ -253,7 +351,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <tr>
 <td>Critical Multiplier</td>
 <td>The bonus damage factor applied when a critical hit occurs (e.g. 150% = 1.5x).</td>
-<td>Scales exponentially with high critical chance.</td>
+<td>Adds more damage as critical chance rises.</td>
 </tr>
 <tr>
 <td>Armor Penetration</td>
@@ -270,50 +368,63 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <thead>
 <tr>
 <th>Effective Enemy Armor</th>
-<th>Approximate Damage Reduction</th>
+<th>Damage Reduction</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>50 Armor</td>
-<td>~8% Reduction</td>
-</tr>
-<tr>
-<td>200 Armor</td>
-<td>~24% Reduction</td>
-</tr>
-<tr>
-<td>500 Armor</td>
-<td>~45% Reduction</td>
-</tr>
-<tr>
-<td>1000+ Armor</td>
-<td>~65%+ Reduction (Penetration Required)</td>
-</tr>
+<tr><td>0 Armor</td><td>0% reduction</td></tr>
+<tr><td>50 Armor</td><td>7.7% reduction</td></tr>
+<tr><td>100 Armor</td><td>14.3% reduction</td></tr>
+<tr><td>200 Armor</td><td>25.0% reduction</td></tr>
+<tr><td>500 Armor</td><td>45.5% reduction</td></tr>
+<tr><td>1000 Armor</td><td>62.5% reduction</td></tr>
 </tbody>
 </table>
 </div>
+<p>Armor has diminishing returns. Going from 0 to 200 armor cuts damage by 25%, but 800 more armor only takes the total to 62.5%.</p>
 <h2>A Worked Example With the Default Numbers</h2>
-<p>The calculator starts with 150 base damage, 1.5 attacks per second, 30% crit chance, a 150% crit multiplier, 200 enemy armor and 15% armor penetration. Penetration cuts the armor to 170, and 170 ÷ (170 + 600) means the enemy blocks 22.1% of your damage. A crit-adjusted hit is 150 × (1 + 0.30 × 0.5) = 172.5, which becomes 134.4 after armor. At 1.5 attacks a second that is 201.6 DPS.</p>
+<p>The calculator starts with 150 base damage, 1.5 attacks per second, 30% crit chance, a 150% crit multiplier, 200 enemy armor and 15% armor penetration. Penetration cuts the armor to 170, and 170 ÷ (170 + 600) means the enemy blocks 22.1% of your damage. A crit-adjusted hit is 150 × (1 + 0.30 × 0.5) = 172.5, which becomes 134.4 after armor. At 1.5 attacks a second that is 201.6 DPS. After armor, a normal hit is 116.9 and a crit hit is 175.3, so a 10,000 HP target takes 49.6 seconds to kill.</p>
 <h2>Which Upgrade Is Worth More?</h2>
 <p>Starting from 201.6 DPS, compare three upgrades. Ten more points of crit chance gives 210.4 DPS. Raising the crit multiplier by 20 points gives 212.1. Doubling armor penetration to 30% gives 209.8. The three are close here, so the cheapest one to get on your gear is usually the right pick. Against a boss with 600 armor, penetration becomes more valuable because there is more armor to cut through.</p>
+<p>See the live upgrade table above to check this with your own numbers.</p>
+<h2>Average Hit From 100 Base Damage</h2>
+<div class="table-responsive"><table class="content-table"><thead><tr><th>Crit Chance</th><th>150% Multiplier</th><th>200% Multiplier</th><th>250% Multiplier</th></tr></thead><tbody><tr><td>10%</td><td>105</td><td>110</td><td>115</td></tr><tr><td>25%</td><td>112.5</td><td>125</td><td>137.5</td></tr><tr><td>50%</td><td>125</td><td>150</td><td>175</td></tr><tr><td>75%</td><td>137.5</td><td>175</td><td>212.5</td></tr><tr><td>100%</td><td>150</td><td>200</td><td>250</td></tr></tbody></table></div>
+<p>Before enemy armor. Armor then reduces every hit by the same percentage.</p>
+<h2>How to Use This Calculator</h2>
+<ol>
+<li>Enter your Build A damage, attack speed and crit stats.</li>
+<li>Add the enemy’s armor, HP and your armor penetration.</li>
+<li>Read your DPS, hit values and time to kill.</li>
+<li>Check the upgrade table to see which boost gains the most.</li>
+<li>Enter a second setup under Build B and read the verdict.</li>
+</ol>
 <h2>Frequently Asked Questions</h2>
-<h3>1. How is critical damage calculated in RPGs?</h3>
-<p>Average DPS with crits uses your base damage, your critical chance and your critical multiplier.</p>
-<h3>2. How does enemy armor reduce incoming damage?</h3>
-<p>Armor reduces damage by a percentage that depends on the enemy's armor and your penetration. Each game uses its own formula, so treat the result as an estimate.</p>
-<h3>3. Does the calculator include buffs, elemental effects or skill-specific bonuses?</h3>
-<p>No. It models the base damage, attack speed, critical chance, critical multiplier, enemy armor and armor penetration entered in the form. It does not simulate every game-specific buff, resistance, skill modifier, damage cap or random effect, so compare its results as a simplified build estimate.</p>
-<h3>4. How is DPS calculated in this RPG damage calculator?</h3>
-<p>Average hit = base damage × (1 + crit chance × (crit multiplier − 1)). Armor then reduces it by armor ÷ (armor + 600), and attacks per second turns the hit into DPS.</p>
-<h3>5. Will this match the damage formula in my game?</h3>
-<p>Only if the game uses the same armor curve. Many do, but some use flat reduction or different caps, so use the tool to compare builds rather than to predict exact numbers.</p>
+<h3>1. How is DPS calculated in RPGs?</h3>
+<p>DPS is average hit × attacks per second, so 134.4 × 1.5 = 201.6 DPS at the default numbers. The average hit already includes crits and enemy armor.</p>
+<h3>2. How is critical damage calculated?</h3>
+<p>A 150% crit multiplier means a critical hit deals 1.5 times a normal hit. Average hit before armor is base damage × (1 + crit chance × (multiplier − 1)), which gives 172.5 at 150 base damage and 30% crit chance.</p>
+<h3>3. Is crit chance or crit multiplier better?</h3>
+<p>At the defaults, +20 crit multiplier gives 212.1 DPS and +10 crit chance gives 210.4 DPS. The higher your crit chance, the more each multiplier point is worth, so check the upgrade table with your own stats.</p>
+<h3>4. How does enemy armor reduce damage?</h3>
+<p>At 200 armor, damage is reduced by 25% before penetration. The calculator uses effective armor ÷ (effective armor + 600), so each extra point of armor matters a little less.</p>
+<h3>5. How much armor penetration do I need?</h3>
+<p>There is no fixed target, but going from 15% to 30% penetration raises the default DPS from 201.6 to 209.8. Penetration is worth more against heavily armored enemies and does nothing against 0 armor.</p>
+<h3>6. How long does it take to kill a 10,000 HP boss?</h3>
+<p>With the default Build A it takes about 49.6 seconds, or 75 average hits. The time is enemy HP ÷ DPS and assumes you attack the whole time.</p>
+<h3>7. What is a good crit chance in RPGs?</h3>
+<p>There is no single best number, but 50% crit chance with a 200% multiplier adds 50% to your average damage. Compare it with other upgrades, since the value depends on your multiplier and your game’s caps.</p>
+<h3>8. Does attack speed matter more than base damage?</h3>
+<p>A 10% increase in either one raises DPS by the same 10% in this formula. In the upgrade table, +10% base damage (221.8 DPS) beats +0.1 attacks per second (215.1 DPS) because 0.1 is only about a 6.7% speed increase at 1.5.</p>
+<h3>9. Why is my DPS lower in game than in this calculator?</h3>
+<p>The calculator assumes 100% uptime, with no misses, movement or downtime. Buffs, elemental effects, resistances, damage caps and random rolls are not included.</p>
+<h3>10. Will this match the damage formula in my game?</h3>
+<p>Only if your game uses the same armor curve with a constant of 600. Some games use flat reduction or different caps, so use this tool to compare builds rather than to predict exact numbers.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="percentage-calculator.html" style="color:var(--emerald);">Percentage Calculator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: December 2026</span>
 </div>
 </div>
 </main>
@@ -346,37 +457,53 @@ Other Free Tools: <a href="percentage-calculator.html" style="color:var(--emeral
 </div>
 </footer>
 <script>
-function calculateRPG() {
-  const baseDmg = parseFloat(document.getElementById('baseDmg').value) || 0;
-  const atkSpeed = parseFloat(document.getElementById('atkSpeed').value) || 1;
-  const critChance = parseFloat(document.getElementById('critChance').value) || 0;
-  const critMult = parseFloat(document.getElementById('critMult').value) || 100;
-  const enemyArmor = parseFloat(document.getElementById('enemyArmor').value) || 0;
-  const armorPen = parseFloat(document.getElementById('armorPen').value) || 0;
-
-  // Effective Armor after penetration
-  const effectiveArmor = Math.max(0, enemyArmor * (1 - (armorPen / 100)));
-
-  // Standard armor mitigation formula: Armor / (Armor + 600)
-  const armorReduction = effectiveArmor / (effectiveArmor + 600);
-  const damageMultiplier = 1 - armorReduction;
-
-  // Average hit factoring in critical chance and multiplier
-  // Crit Multiplier is input as percentage (e.g. 150 meaning 1.5x bonus or total 2.5x? Standard RPG: 150% means 1.5x total damage or +50%. Let's treat critMult as total damage percentage where 100% is normal, 150% is 1.5x damage).
-  const critChanceDecimal = Math.min(1, Math.max(0, critChance / 100));
-  const critMultDecimal = Math.max(1, critMult / 100);
-
-  const avgHitBeforeArmor = baseDmg * (1 + critChanceDecimal * (critMultDecimal - 1));
-  const finalAvgHit = avgHitBeforeArmor * damageMultiplier;
-  const finalDps = finalAvgHit * atkSpeed;
-
-  document.getElementById('dpsResult').textContent = `${finalDps.toFixed(1)} DPS`;
-  document.getElementById('dpsSubtext').textContent = `Average Hit: ${finalAvgHit.toFixed(1)} | Effective Armor Mitigation: ${(armorReduction * 100).toFixed(1)}%`;
+const val = (id, min, max) => Math.min(max, Math.max(min, parseFloat(document.getElementById(id).value) || 0));
+const f = x => (Math.round((x + 1e-9) * 10) / 10).toFixed(1);
+const set = (id, text) => document.getElementById(id).textContent = text;
+function stats(b, e) {
+  const chance = Math.min(100, b.chance) / 100, mult = Math.max(100, b.mult) / 100;
+  const armor = e.armor * (1 - Math.min(100, e.pen) / 100);
+  const mit = armor / (armor + 600);
+  const normal = b.dmg * (1 - mit);
+  const avg = b.dmg * (1 + chance * (mult - 1)) * (1 - mit);
+  return { mit, normal, crit: normal * mult, avg, dps: avg * b.aps };
 }
-
-window.addEventListener('DOMContentLoaded', () => {
-  calculateRPG();
-});
+function calculateRPG() {
+  const e = { armor: val('enemyArmor', 0, Infinity), pen: val('armorPen', 0, 100), hp: val('enemyHp', 0, Infinity) };
+  const a = { dmg: val('baseDmg', 0, Infinity), aps: val('atkSpeed', 0, Infinity), chance: val('critChance', 0, 100), mult: val('critMult', 100, Infinity) };
+  const b = { dmg: val('bDmg', 0, Infinity), aps: val('bAps', 0, Infinity), chance: val('bCrit', 0, 100), mult: val('bMult', 100, Infinity) };
+  const A = stats(a, e), B = stats(b, e);
+  const time = d => d > 0 ? f(e.hp / d) : '—';
+  set('dpsResult', f(A.dps) + ' DPS');
+  set('avgHit', f(A.avg));
+  set('normalHit', f(A.normal));
+  set('critHit', f(A.crit));
+  set('mitig', f(A.mit * 100) + '%');
+  set('ttk', A.dps > 0 ? time(A.dps) + ' seconds' : '—');
+  set('htk', A.avg > 0 ? Math.ceil(e.hp / A.avg - 1e-9) : '—');
+  const rows = [
+    ['+10% Base Damage', { dmg: a.dmg * 1.1 }],
+    ['+0.1 Attacks Per Second', { aps: a.aps + 0.1 }],
+    ['+10 Crit Chance', { chance: Math.min(100, a.chance + 10) }],
+    ['+20 Crit Multiplier', { mult: a.mult + 20 }],
+    ['+15 Armor Penetration', {}, { pen: Math.min(100, e.pen + 15) }]
+  ].map(([name, x, y]) => ({ name, dps: stats({ ...a, ...x }, { ...e, ...y }).dps }))
+   .sort((p, q) => q.dps - p.dps);
+  document.getElementById('upgrades').innerHTML = rows.map((r, i) => {
+    const gain = r.dps - A.dps, best = i === 0 && gain > 1e-9;
+    return `<tr${best ? ' class="best"' : ''}><td>${r.name}${best ? '<br><small>Best next upgrade</small>' : ''}</td><td>${f(r.dps)}</td><td>${f(gain)}</td><td>${A.dps > 0 ? f(gain / A.dps * 100) + '%' : '—'}</td></tr>`;
+  }).join('');
+  set('cmpA', f(A.dps));
+  set('cmpB', f(B.dps));
+  let text = 'Both builds are equal: they deal the same DPS.';
+  if (f(A.dps) !== f(B.dps)) {
+    const bWins = B.dps > A.dps, win = bWins ? B.dps : A.dps, lose = bWins ? A.dps : B.dps;
+    text = `Build ${bWins ? 'B' : 'A'} is stronger by ${f(win - lose)} DPS`;
+    text += lose > 0 ? ` (${f((win - lose) / lose * 100)}% more damage) and kills the target in ${time(win)} seconds instead of ${time(lose)}.` : '.';
+  }
+  document.querySelector('#verdict strong').textContent = text;
+}
+window.addEventListener('DOMContentLoaded', calculateRPG);
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
 </body>
