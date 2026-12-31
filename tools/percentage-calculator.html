@@ -114,11 +114,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 .quick-answer{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:10px;padding:16px;margin:0 0 20px}
 .quick-answer h2{font-size:16px;color:var(--navy);margin:0 0 5px}
 .quick-answer p{font-size:13px;color:#334155;margin:0}
-.difference-box{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:10px;padding:14px 16px;margin:0 0 20px}
-.difference-box h2{font-size:16px;color:var(--navy);margin:0 0 9px}
-.difference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}
-.difference-point{font-size:13px;line-height:1.45;color:#334155;margin:0}
-@media(max-width:520px){.difference-grid{grid-template-columns:1fr}}
+.extra-result{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px;padding:12px 15px;margin-top:12px;color:#1E3A8A;font-size:13px;line-height:1.55}
+.extra-result h4{font-size:13px;color:#1E40AF;margin:0 0 5px}
+.extra-result p{margin:3px 0}
+.extra-result strong{color:#1E3A8A}
 @media(max-width:520px){.calc-answer{font-size:19px}.calc-box{padding:15px}}
 </style>
 
@@ -276,15 +275,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <h2>Quick Answer</h2>
 <p>20% of 150 is 30. From 100 to 125 is a 25% increase, and from 125 back to 100 is a 20% decrease. 450 marks out of 600 is 75%. Applying +20% and then -10% to 200 gives 216, a net increase of 8%, not 10%.</p>
 </div>
-<div class="difference-box">
-<h2>What Makes This Percentage Calculator Different</h2>
-<div class="difference-grid">
-<p class="difference-point"><strong>Chain of 5 changes:</strong> Apply up to 5 successive percentage increases or decreases and see every step plus the net change. +20% then -10% on 200 gives 216, a net +8%.</p>
-<p class="difference-point"><strong>Reverse percentage:</strong> Find the original value before an increase or decrease. 240 after a 20% increase was originally 200.</p>
-<p class="difference-point"><strong>Change vs difference:</strong> Percentage change and percentage difference are separate modes, because 100 to 125 is +25% change but 22.22% difference.</p>
-<p class="difference-point"><strong>Excel formulas included:</strong> Every formula in the table below comes with a ready Excel formula you can copy, for example =200*(1+20/100)*(1-10/100).</p>
-</div>
-</div>
 <div class="calc-box">
 <h3>Choose a calculation</h3>
 <label for="calcMode" style="display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px">Calculator mode</label>
@@ -305,6 +295,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-working" id="workingText">20 / 100 x 150 = 30</div>
 <div id="extraText"></div>
 </div>
+<div id="extraResult" class="extra-result" aria-live="polite" hidden></div>
 </div>
 <div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.</div>
 </div>
@@ -430,6 +421,7 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
   const answer = document.getElementById('answerText');
   const working = document.getElementById('workingText');
   const extra = document.getElementById('extraText');
+  const extraResult = document.getElementById('extraResult');
   let chainSteps = [20, -10];
 
   const configs = {
@@ -450,6 +442,19 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
   };
   const fmt = n => Number(n).toLocaleString('en-US',{maximumFractionDigits:4});
   const signed = n => (n > 0 ? '+' : '') + fmt(n);
+  const valid = (...values) => values.every(Number.isFinite);
+  const extraLine = (label, value) => `<p>${label} <strong>${value}</strong></p>`;
+  function showExtra(lines) {
+    if (!lines || !lines.length || lines.some(x => !x)) { extraResult.hidden = true; extraResult.innerHTML = ''; return; }
+    extraResult.innerHTML = '<h4>Extra result</h4>' + lines.join('');
+    extraResult.hidden = false;
+  }
+  function gcd(a,b) { while (b) { const t=b; b=a%b; a=t; } return Math.abs(a); }
+  function ratioText(a,b) {
+    const scale=1000000, ai=Math.round(Math.abs(a)*scale), bi=Math.round(Math.abs(b)*scale);
+    if (!ai || !bi) return `${fmt(a)} : ${fmt(b)}`;
+    const g=gcd(ai,bi); return `${fmt(ai/g)} : ${fmt(bi/g)}`;
+  }
   const val = id => {
     const el = document.getElementById('v_' + id);
     return el && el.value.trim() !== '' ? Number(el.value) : NaN;
@@ -490,7 +495,7 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
     document.getElementById('addStep').onclick = () => { if(chainSteps.length<5){chainSteps.push(0);renderChainInputs();calculate();} };
     document.getElementById('removeStep').onclick = () => { if(chainSteps.length>1){chainSteps.pop();renderChainInputs();calculate();} };
   }
-  function show(msg, line='') { answer.textContent = msg; working.textContent = line; extra.textContent = ''; }
+  function show(msg, line='') { answer.textContent = msg; working.textContent = line; extra.textContent = ''; showExtra([]); }
   function calculate() {
     const m = mode.value;
     const nums = configs[m].map(x => val(x[0]));
@@ -512,17 +517,31 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
         lines.push(`Step ${i+1}: ${fmt(current)} ${p>=0?'+':''}${fmt(p)}% = ${fmt(next)}`);
         current=next;
       }
-      if(start===0) { answer.textContent=`Final value ${fmt(current)}`; working.textContent=lines.join(' · '); extra.textContent='Net percentage change is undefined when the starting value is zero.'; return; }
+      if(start===0) { answer.textContent=`Final value ${fmt(current)}`; working.textContent=lines.join(' · '); extra.textContent='Net percentage change is undefined when the starting value is zero.'; showExtra([]); return; }
       const net=(current-start)/start*100;
       answer.textContent=`Final value ${fmt(current)} · Net change ${signed(net)}%`;
       working.textContent=lines.join(' | ');
       extra.textContent=`Successive percentages do not add up: ${chainSteps.map((p)=>`${p>=0?'+':''}${fmt(p)}%`).join(' then ')} gives ${signed(net)}% overall, not ${fmt(chainSteps.reduce((s,p)=>s+p,0))}%.`;
+      const product=chainSteps.reduce((v,p)=>v*(1+p/100),1);
+      const sum=chainSteps.reduce((v,p)=>v+p,0);
+      const pp=Math.abs(sum-net);
+      if (valid(net,product,sum,pp)) showExtra([extraLine('Net change =',`${signed(net)}%`),extraLine('Combined multiplier =','x'+fmt(product)),extraLine('Adding the steps directly gives',`${signed(sum)}%, which is ${fmt(pp)} percentage points ${sum>net?'more':'less'} than the real net change`)]); else showExtra([]);
       return;
     }
     if (!Number.isFinite(r)) return show('This calculation is outside the supported numeric range.');
     answer.textContent=fmt(r)+(m==='part'||m==='difference'?'%':'');
     working.textContent=line;
     extra.textContent=detail;
+    let extraLines=[];
+    if (m==='of') { extraLines=[extraLine(`Remaining (${fmt(100-a)}%) of ${fmt(b)} =`,fmt(b-r)),extraLine(`${fmt(a)}% as a decimal =`,fmt(a/100))]; }
+    else if (m==='part') { const remaining=b-a; extraLines=[extraLine('Remaining =',`${fmt(remaining)}, which is ${fmt(100-r)}%`)]; if(remaining>0) extraLines.push(extraLine('Ratio of part to remaining =',ratioText(a,remaining))); }
+    else if (m==='change') { const back=(a-b)/b*100; extraLines=valid(back)?[extraLine('Multiplier =','x'+fmt(b/a)),extraLine(`To go back from ${fmt(b)} to ${fmt(a)} you need`,`${signed(back)}%`)]:[]; }
+    else if (m==='increase') { const undo=-(a/(100+a)*100); extraLines=valid(undo)?[extraLine('Multiplier =','x'+fmt(1+a/100)),extraLine('To undo this increase you need',`${fmt(undo)}%`)]:[]; }
+    else if (m==='decrease') { extraLines=[extraLine('Multiplier =','x'+fmt(1-a/100))]; if(a<100) extraLines.push(extraLine('To undo this decrease you need',`+${fmt(a/(100-a)*100)}%`)); }
+    else if (m==='reverse') { const direction=document.getElementById('reverseDirection').value; const original=r; const diff=b-original; const finalCheck=original*(direction==='increase'?1+a/100:1-a/100); extraLines=[extraLine(`Check: ${fmt(original)} ${direction==='increase'?'increased':'decreased'} by ${fmt(a)}% =`,fmt(finalCheck)),extraLine('Amount of change =',fmt(Math.abs(diff)))]; }
+    else if (m==='difference') { const ab=a===0?NaN:(b-a)/a*100; const ba=b===0?NaN:(a-b)/b*100; extraLines=[valid(ab)?extraLine(`Change from ${fmt(a)} to ${fmt(b)} =`,`${signed(ab)}%`):'',valid(ba)?extraLine(`Change from ${fmt(b)} to ${fmt(a)} =`,`${signed(ba)}%`):'']; }
+    if (extraLines.some(x=>x && /NaN|Infinity/.test(x))) extraLines=[];
+    showExtra(extraLines);
   }
   mode.addEventListener('change',renderFields);
   renderFields();
