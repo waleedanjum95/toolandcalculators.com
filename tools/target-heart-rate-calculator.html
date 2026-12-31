@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Target Heart Rate Zone Calculator | ToolAndCalculators</title>
-<meta content="Calculate your optimal heart rate training zones (fat burn, cardio, peak) based on your age and resting pulse using the Karvonen formula." name="description"/>
+<title>Target Heart Rate Calculator - Fat Burning Zone &amp; Thresholds</title>
+<meta content="Calculate your fat burning heart rate zone, aerobic threshold, anaerobic threshold and all 5 training zones by age, with Fox, Tanaka, Nes and Karvonen methods." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/target-heart-rate-calculator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -16,8 +16,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Free Target Heart Rate Zone Calculator | ToolAndCalculators" name="twitter:title"/>
-<meta content="Calculate your optimal heart rate training zones (fat burn, cardio, peak) based on your age and resting pulse using the Karvonen formula." name="twitter:description"/>
+<meta content="Target Heart Rate Calculator - Fat Burning Zone &amp; Thresholds" name="twitter:title"/>
+<meta content="Calculate your fat burning heart rate zone, aerobic threshold, anaerobic threshold and all 5 training zones by age, with Fox, Tanaka, Nes and Karvonen methods." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,8 +25,8 @@
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta content="Free Target Heart Rate Zone Calculator | ToolAndCalculators" property="og:title"/>
-<meta content="Calculate optimal heart rate training zones for cardio, fat burn, and endurance securely client-side." property="og:description"/>
+<meta content="Target Heart Rate Calculator - Fat Burning Zone &amp; Thresholds" property="og:title"/>
+<meta content="Calculate your fat burning heart rate zone, aerobic threshold, anaerobic threshold and all 5 training zones by age, with Fox, Tanaka, Nes and Karvonen methods." property="og:description"/>
 <meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
@@ -54,8 +54,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Target Heart Rate Zone Calculator",
+  "name": "Target Heart Rate Calculator",
   "url": "https://toolandcalculators.com/tools/target-heart-rate-calculator",
+  "description": "Calculate your fat burning heart rate zone, aerobic threshold, anaerobic threshold and all 5 training zones by age, with Fox, Tanaka, Nes and Karvonen methods.",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "All"
 }
@@ -67,18 +68,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is my personal heart rate data sent to an external server?",
+      "name": "What is my fat burning heart rate zone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything runs in your browser and nothing is sent anywhere."
+        "text": "It is Zone 2, or 60% to 70% intensity. At age 30 that is 114 to 133 bpm from maximum heart rate alone, or 142 to 154 bpm with a resting pulse of 70."
       }
     },
     {
       "@type": "Question",
-      "name": "How is maximum heart rate calculated?",
+      "name": "What is a good target heart rate for my age?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximum heart rate is commonly estimated as 220 minus your age."
+        "text": "At 40, roughly 90 to 153 bpm covers 50% to 85% of an estimated 180 bpm maximum. Pick the lower end for easy sessions and the upper end for hard ones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate my anaerobic threshold heart rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply maximum heart rate by 0.85. A 190 bpm maximum gives about 162 bpm, within a likely band of 152 to 171 bpm. A lactate or field test can measure your own figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate my aerobic threshold heart rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subtract your age from 180. A 30-year-old gets 150 bpm. This is the Maffetone estimate, so treat it as a training ceiling to try, not a lab result."
       }
     },
     {
@@ -86,15 +103,7 @@
       "name": "What is the Karvonen formula?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Karvonen formula uses both your maximum and your resting heart rate (your Heart Rate Reserve) to set your zones."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why are heart rate training zones important?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Zones help you train at the right intensity for your goal, so you avoid overtraining and burnout."
+        "text": "Target = (maximum − resting) × intensity + resting. With 190 maximum, 70 resting and 60% intensity, the target is 142 bpm."
       }
     },
     {
@@ -102,15 +111,31 @@
       "name": "Is 220 minus age an exact maximum heart rate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It is a population-level estimate and an individual's actual maximum can differ substantially. The resulting training zones are guides, not medical targets. Medication, health conditions and fitness history can affect heart rate; seek qualified advice if you are unsure whether a zone is appropriate."
+        "text": "No. It is an average across many people, and your true maximum may be 10 bpm or more above or below it. Tanaka and Nes give other estimates, not measurements."
       }
     },
     {
       "@type": "Question",
-      "name": "What is my fat burning heart rate zone?",
+      "name": "What heart rate zone burns the most fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most people it is 60% to 70% of maximum heart rate. Enter your age, and your resting heart rate if you know it, and the calculator shows the beats per minute for that range."
+        "text": "Zone 2 is the usual choice, as fat supplies a large share of the energy there. Harder zones burn more calories per minute, so total fat loss depends on your whole diet and activity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use my measured maximum heart rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose “I know my maximum heart rate” and type a value from 100 to 230 bpm. All zones and the anaerobic estimate then use your number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my Karvonen zone higher than 60% to 70% of maximum heart rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because Karvonen adds your resting pulse back after taking a percentage of the reserve. At 190 maximum and 70 resting, you get 142 to 154 bpm instead of 114 to 133."
       }
     },
     {
@@ -118,7 +143,7 @@
       "name": "Can I trust a heart rate zone calculator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use it as a starting point. The 220 minus age rule can be off by 10 bpm or more for an individual. If you have a heart condition or take medication that affects your pulse, ask a doctor before training by these numbers."
+        "text": "Trust it as a starting guide only. Fitness, heat, stress and some medicines change heart rate. If you have a heart condition or take pulse-affecting medicine, ask a doctor first."
       }
     }
   ]
@@ -190,6 +215,24 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .tool-layout{padding:20px;margin:20px auto}
   .content-section{padding:20px;margin:30px auto}
 }
+select,input{min-width:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.card{background:var(--navy);border-radius:10px;padding:16px 8px;text-align:center;color:#CBD5E1;font-size:12px}
+.card b{display:block;color:#34D399;font-size:22px;font-family:monospace;margin:6px 0}
+.card strong{color:#fff;font-size:13px}
+.error{display:none;background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;border-radius:8px;padding:10px 14px;font-size:13px;margin-top:14px}
+.quick{border:1px solid var(--emerald);background:#ECFDF5;border-radius:10px;padding:14px 16px;margin-top:20px;font-size:14px}
+.content-section h3{font-size:16px;color:var(--navy);margin:20px 0 8px}
+.zone-table-container{max-height:none;overflow-x:auto}
+@media(max-width:768px){
+  .row-controls,.cards{grid-template-columns:1fr}
+  .unique-box{padding:12px}
+  .zone-table{font-size:11px}
+  .zone-table th,.zone-table td{padding:6px 3px}
+  .content-section{padding:20px 12px}
+  .content-table{min-width:0;font-size:11px!important}
+  .content-table th,.content-table td{padding:6px 3px!important;overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
@@ -210,8 +253,8 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 <div class="tool-layout">
 <div class="tool-container">
-<h1>Target Heart Rate Zone Calculator</h1>
-<p class="subtitle">Calculate your best heart rate training zones for exercise, fat burn, and cardiovascular endurance.</p>
+<h1>Target Heart Rate Calculator</h1>
+<p class="subtitle">Find your fat burning zone, aerobic threshold, anaerobic threshold and all 5 training zones from your age.</p>
 <div class="calc-box">
 <div class="row-controls">
 <div class="form-group">
@@ -223,6 +266,19 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <input id="restingHrInput" max="120" min="30" oninput="calculateHRZones()" type="number" value="70"/>
 </div>
 </div>
+<div class="form-group">
+<label for="methodInput">Maximum Heart Rate Method</label>
+<select id="methodInput" onchange="calculateHRZones()">
+<option value="fox">Fox: 220 − age</option>
+<option value="tanaka">Tanaka: 208 − 0.7 × age</option>
+<option value="nes">Nes: 211 − 0.64 × age</option>
+<option value="known">I know my maximum heart rate</option>
+</select>
+</div>
+<div class="form-group" id="knownGroup" style="display:none">
+<label for="knownInput">Your Maximum Heart Rate (bpm)</label>
+<input id="knownInput" type="number" min="100" max="230" oninput="calculateHRZones()"/>
+</div>
 <div class="btn-row">
 <button class="calc-btn" onclick="calculateHRZones()">Calculate Heart Rate Zones</button>
 <button class="calc-btn btn-secondary" onclick="copyResults()">Copy Results</button>
@@ -232,6 +288,12 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="result-display" id="maxHrResult">190 bpm</div>
 <div class="result-subtext" id="hrSubtext">Karvonen Method Active</div>
 </div>
+</div>
+<div class="error" id="errorBox" role="alert"></div>
+<div class="cards" aria-live="polite">
+<div class="card"><strong>Fat Burning Zone</strong><b id="fatCard">–</b><span id="fatCardNote">Zone 2</span></div>
+<div class="card"><strong>Aerobic Threshold</strong><b id="aeroCard">–</b><span id="aeroCardNote">Maffetone estimate (180 − age)</span></div>
+<div class="card"><strong>Anaerobic Threshold</strong><b id="anaCard">–</b><span id="anaCardNote">85% of maximum</span></div>
 </div>
 <div class="unique-box">
 <h3>Training Zone Intensity Breakdown</h3>
@@ -247,7 +309,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </tr>
 </thead>
 <tbody>
-<tr><td>Zone 1 (Recovery)</td><td>50% - 60%</td><td>130 - 142 bpm</td><td>Warm up &amp; recovery</td></tr>
 </tbody>
 </table>
 </div>
@@ -255,6 +316,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 Heart rate training zones computed successfully using the Karvonen formula.
 </div>
 </div>
+<div class="quick"><strong>Quick answer:</strong> At age 30 with a resting heart rate of 70 bpm, estimated maximum heart rate is 190 bpm. Fat burning zone is 142 to 154 bpm by Karvonen, aerobic threshold is about 150 bpm by the 180 minus age method, and anaerobic threshold is about 162 bpm at 85% of maximum heart rate. These are estimates, not measured thresholds.</div>
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
 </div>
@@ -266,18 +328,79 @@ Heart rate training zones computed successfully using the Karvonen formula.
 </div>
 </div>
 <div class="content-section">
-<h2>Why Heart Rate Zones Matter</h2>
-<p>When you want to burn fat, build endurance or get faster, the intensity of your workout matters. Training at your maximum every time can lead to exhaustion and injury. Training too gently may not improve your heart health or stamina.</p>
-<p>Your pulse shows how hard your body is working, and it can be split into heart rate zones. The Target Heart Rate Zone Calculator below runs entirely in your browser. Runners, cyclists and gym-goers can see their beats-per-minute ranges in the browser.</p>
-<h2>Why Maximum Heart Rate Alone Is Not Enough</h2>
-<p>Many calculators only show a maximum heart rate from a flat percentage, and ignore your resting pulse. This one also uses the <strong>Karvonen Formula (Heart Rate Reserve method)</strong>, and shows a <strong>Real-Time Training Zone Intensity Breakdown</strong> with all five standard zones fitted to your own fitness level.</p>
-<h2>How to Use the Target Heart Rate Zone Calculator</h2>
-<p>Using the calculator is simple:</p>
-<p><strong>Step 1:</strong> Enter your age in years.</p>
-<p><strong>Step 2:</strong> If you know it, enter your resting heart rate to use the Karvonen method.</p>
-<p><strong>Step 3:</strong> See your estimated maximum heart rate and all 5 training zones.</p>
+<h2>Fat Burning Heart Rate Zone</h2>
+<p>At age 35 with a resting pulse of 65, the fat burning zone is 137 to 149 bpm.</p>
+<p><strong>Formula:</strong> (maximum − resting) × 60% to 70% + resting. Here, 220 − 35 = 185 and the reserve is 120, so the zone is 137 to 149 bpm. Without a resting pulse, 60% to 70% of 185 gives 111 to 130 bpm.</p>
+<p>A larger share of energy comes from fat in this zone, but you burn fewer calories per minute than in harder zones. Longer sessions help make up the difference.</p>
+<h2>Anaerobic Threshold Calculator</h2>
+<p>At age 30, the estimated anaerobic threshold is 162 bpm (range 152 to 171).</p>
+<p><strong>Formula:</strong> maximum heart rate × 0.85. With 220 − 30 = 190, that is 161.5, rounded to 162. This formula only estimates your threshold; a lactate test or field test measures it.</p>
+<h2>Aerobic Threshold Calculator</h2>
+<p>At age 30, the estimated aerobic threshold is 150 bpm.</p>
+<p><strong>Formula:</strong> 180 − age (Maffetone estimate). Here, 180 − 30 = 150. This formula only estimates your threshold; a lactate test or field test measures it.</p>
+<h2>Heart Rate Zones by Age</h2>
+<p>All values are in bpm and use 220 − age for maximum heart rate.</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead><tr><th>Age</th><th>Maximum Heart Rate (220-age)</th><th>Fat Burning Zone (60-70% of max)</th><th>Aerobic Threshold (180-age)</th><th>Anaerobic Threshold (85% of max)</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>200</td><td>120-140</td><td>160</td><td>170</td></tr>
+<tr><td>25</td><td>195</td><td>117-137</td><td>155</td><td>166</td></tr>
+<tr><td>30</td><td>190</td><td>114-133</td><td>150</td><td>162</td></tr>
+<tr><td>35</td><td>185</td><td>111-130</td><td>145</td><td>157</td></tr>
+<tr><td>40</td><td>180</td><td>108-126</td><td>140</td><td>153</td></tr>
+<tr><td>45</td><td>175</td><td>105-123</td><td>135</td><td>149</td></tr>
+<tr><td>50</td><td>170</td><td>102-119</td><td>130</td><td>145</td></tr>
+<tr><td>55</td><td>165</td><td>99-116</td><td>125</td><td>140</td></tr>
+<tr><td>60</td><td>160</td><td>96-112</td><td>120</td><td>136</td></tr>
+<tr><td>65</td><td>155</td><td>93-109</td><td>115</td><td>132</td></tr>
+<tr><td>70</td><td>150</td><td>90-105</td><td>110</td><td>128</td></tr>
+</tbody>
+</table>
+</div>
+<h3>The five training zones</h3>
+<p>The percentages apply to heart rate reserve when you enter a resting pulse, and to maximum heart rate when you leave it blank.</p>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr>
+<th>Training Zone</th>
+<th>Intensity Range</th>
+<th>Primary Physiological Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zone 1 (Recovery)</td>
+<td>50% - 60%</td>
+<td>Active recovery, warm-ups, and cool-downs.</td>
+</tr>
+<tr>
+<td>Zone 2 (Fat Burn)</td>
+<td>60% - 70%</td>
+<td>Aerobic endurance, fat oxidation, stamina.</td>
+</tr>
+<tr>
+<td>Zone 3 (Cardio / Aerobic)</td>
+<td>70% - 80%</td>
+<td>Aerobic fitness, cardiovascular capacity.</td>
+</tr>
+<tr>
+<td>Zone 4 (Anaerobic Threshold)</td>
+<td>80% - 90%</td>
+<td>Speed endurance, lactate threshold.</td>
+</tr>
+<tr>
+<td>Zone 5 (Peak / Maximum)</td>
+<td>90% - 100%</td>
+<td>Maximum sprint effort, explosive power.</td>
+</tr>
+</tbody>
+</table>
+</div>
 <h2>How Maximum Heart Rate and the Karvonen Formula Work</h2>
-<p>The calculator follows the standard guidelines used by organizations like the American Heart Association. If you enter your resting heart rate, it works out your Heart Rate Reserve (HRR = Max HR minus Resting HR) to give you more personal zones. These are estimates. If you have a heart condition, take medication that affects your pulse, or are new to exercise, please check with your doctor before training hard.</p>
+<p>Maximum heart rate can be estimated three ways: Fox (220 − age), Tanaka (208 − 0.7 × age) and Nes (211 − 0.64 × age). At age 30 they give 190, 187 and 192 bpm. If you know a measured maximum, use that instead.</p>
+<p>Karvonen subtracts your resting pulse from the maximum to get heart rate reserve, takes a percentage of it, then adds the resting pulse back.</p>
 <div class="table-responsive">
 <table class="content-table">
 <thead>
@@ -310,78 +433,37 @@ Heart rate training zones computed successfully using the Karvonen formula.
 </tbody>
 </table>
 </div>
-<h2>Cardiovascular Training Zone Reference Table</h2>
-<p>Use this table as a quick guide to the five heart rate zones and what each one does for you:</p>
-<div class="table-responsive">
-<table class="content-table">
-<thead>
-<tr>
-<th>Training Zone</th>
-<th>Intensity Range</th>
-<th>Primary Physiological Focus</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Zone 1 (Recovery)</td>
-<td>50% - 60% of HRR</td>
-<td>Active recovery, warm-ups, and cool-downs.</td>
-</tr>
-<tr>
-<td>Zone 2 (Fat Burn)</td>
-<td>60% - 70% of HRR</td>
-<td>Aerobic endurance, fat oxidation, stamina.</td>
-</tr>
-<tr>
-<td>Zone 3 (Cardio / Aerobic)</td>
-<td>70% - 80% of HRR</td>
-<td>Aerobic fitness, cardiovascular capacity.</td>
-</tr>
-<tr>
-<td>Zone 4 (Anaerobic Threshold)</td>
-<td>80% - 90% of HRR</td>
-<td>Speed endurance, lactate threshold.</td>
-</tr>
-<tr>
-<td>Zone 5 (Peak / Maximum)</td>
-<td>90% - 100% of HRR</td>
-<td>Maximum sprint effort, explosive power.</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h2>Two Worked Examples</h2>
-<p>To see how this works in real life, here are two examples:</p>
-<p><strong>Example 1 (With Resting HR):</strong> A 30-year-old user with a max HR of 190 bpm and a resting HR of 70 bpm has an HRR of 120 bpm. Their Zone 2 fat burn range becomes (120 × 0.60) + 70 = 142 bpm up to (120 × 0.70) + 70 = 154 bpm.</p>
-<p><strong>Example 2 (Without Resting HR):</strong> If you leave the resting heart rate blank, the tool uses simple percentages of your maximum heart rate instead, which gives a quick estimate.</p>
-<h2>Who Is This Tool For?</h2>
-<p>Distance runners, cyclists, triathletes and personal trainers use it to plan the intensity of their weekly training, avoid overtraining and make the most of fat burning workouts.</p>
-<h2>Mistakes to Watch Out For</h2>
-<p>A common mistake is thinking harder is always better. Spending all your time in Zone 4 or 5 leads to burnout. A good plan includes plenty of easy Zone 2 training to build your base.</p>
-<h2>Fat Burning Heart Rate Zone: A Worked Example</h2>
-<p>Take a 35-year-old with a resting pulse of 65. Maximum heart rate is 220 minus 35, which is 185 bpm. This calculator's Zone 2 (Fat Burn) sits at 60% to 70%. With the plain percentage method that is 111 to 130 bpm. With the Karvonen method the heart rate reserve is 185 minus 65, or 120, so the same zone becomes 137 to 149 bpm. Karvonen gives higher numbers because it starts from your own resting pulse.</p>
-<p>Zone 2 is where a larger share of the energy comes from fat, but you also burn fewer calories per minute than in harder zones. Longer sessions make up the difference. Both formulas are estimates, and real maximum heart rate varies from person to person.</p>
+<h3>How to use the calculator</h3>
+<p>Enter your age, add your resting heart rate if you know it, and choose a maximum heart rate method. The result cards and zone table update as you type.</p>
+<h3>Who it helps and a common mistake</h3>
+<p>Runners, cyclists, triathletes, gym-goers and trainers can use these numbers to plan weekly intensity. Harder is not always better: too much time in Zones 4 and 5 can lead to burnout, so include plenty of easy Zone 2 work.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. Is my personal heart rate data sent to an external server?</h3>
-<p>No. Everything runs in your browser and nothing is sent anywhere.</p>
-<h3>2. How is maximum heart rate calculated?</h3>
-<p>Maximum heart rate is commonly estimated as 220 minus your age.</p>
-<h3>3. What is the Karvonen formula?</h3>
-<p>The Karvonen formula uses both your maximum and your resting heart rate (your Heart Rate Reserve) to set your zones.</p>
-<h3>4. Why are heart rate training zones important?</h3>
-<p>Zones help you train at the right intensity for your goal, so you avoid overtraining and burnout.</p>
-<h3>5. Is 220 minus age an exact maximum heart rate?</h3>
-<p>No. It is a population-level estimate and an individual's actual maximum can differ substantially. The resulting training zones are guides, not medical targets. Medication, health conditions and fitness history can affect heart rate; seek qualified advice if you are unsure whether a zone is appropriate.</p>
-<h3>6. What is my fat burning heart rate zone?</h3>
-<p>For most people it is 60% to 70% of maximum heart rate. Enter your age, and your resting heart rate if you know it, and the calculator shows the beats per minute for that range.</p>
-<h3>7. Can I trust a heart rate zone calculator?</h3>
-<p>Use it as a starting point. The 220 minus age rule can be off by 10 bpm or more for an individual. If you have a heart condition or take medication that affects your pulse, ask a doctor before training by these numbers.</p>
+<h3>What is my fat burning heart rate zone?</h3>
+<p>It is Zone 2, or 60% to 70% intensity. At age 30 that is 114 to 133 bpm from maximum heart rate alone, or 142 to 154 bpm with a resting pulse of 70.</p>
+<h3>What is a good target heart rate for my age?</h3>
+<p>At 40, roughly 90 to 153 bpm covers 50% to 85% of an estimated 180 bpm maximum. Pick the lower end for easy sessions and the upper end for hard ones.</p>
+<h3>How do I calculate my anaerobic threshold heart rate?</h3>
+<p>Multiply maximum heart rate by 0.85. A 190 bpm maximum gives about 162 bpm, within a likely band of 152 to 171 bpm. A lactate or field test can measure your own figure.</p>
+<h3>How do I calculate my aerobic threshold heart rate?</h3>
+<p>Subtract your age from 180. A 30-year-old gets 150 bpm. This is the Maffetone estimate, so treat it as a training ceiling to try, not a lab result.</p>
+<h3>What is the Karvonen formula?</h3>
+<p>Target = (maximum − resting) × intensity + resting. With 190 maximum, 70 resting and 60% intensity, the target is 142 bpm.</p>
+<h3>Is 220 minus age an exact maximum heart rate?</h3>
+<p>No. It is an average across many people, and your true maximum may be 10 bpm or more above or below it. Tanaka and Nes give other estimates, not measurements.</p>
+<h3>What heart rate zone burns the most fat?</h3>
+<p>Zone 2 is the usual choice, as fat supplies a large share of the energy there. Harder zones burn more calories per minute, so total fat loss depends on your whole diet and activity.</p>
+<h3>Can I use my measured maximum heart rate?</h3>
+<p>Yes. Choose “I know my maximum heart rate” and type a value from 100 to 230 bpm. All zones and the anaerobic estimate then use your number.</p>
+<h3>Why is my Karvonen zone higher than 60% to 70% of maximum heart rate?</h3>
+<p>Because Karvonen adds your resting pulse back after taking a percentage of the reserve. At 190 maximum and 70 resting, you get 142 to 154 bpm instead of 114 to 133.</p>
+<h3>Can I trust a heart rate zone calculator?</h3>
+<p>Trust it as a starting guide only. Fitness, heat, stress and some medicines change heart rate. If you have a heart condition or take pulse-affecting medicine, ask a doctor first.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="bmi-calculator.html" style="color:var(--emerald);">BMI &amp; Healthy Weight Calculator</a>, <a href="bmr-tdee-calculator.html" style="color:var(--emerald);">BMR &amp; TDEE Calorie Calculator</a>, <a href="body-fat-calculator.html" style="color:var(--emerald);">Body Fat Percentage Calculator</a>, <a href="pregnancy-due-date-calculator.html" style="color:var(--emerald);">Pregnancy Due Date &amp; Ovulation Calculator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: December 2026</span>
 </div>
 </div>
 </main>
@@ -413,78 +495,63 @@ Other Free Tools: <a href="bmi-calculator.html" style="color:var(--emerald);">BM
 </div>
 </footer>
 <script>
-window.addEventListener('DOMContentLoaded', () => {
+const ZONES=[['Zone 1 (Recovery)',50,60,'Warm up & active recovery'],['Zone 2 (Fat Burn)',60,70,'Aerobic endurance & fat use'],['Zone 3 (Cardio)',70,80,'Cardiovascular fitness'],['Zone 4 (Threshold)',80,90,'Speed endurance'],['Zone 5 (Peak)',90,100,'Maximum effort']];
+const NAMES={fox:'Fox (220 - age)',tanaka:'Tanaka (208 - 0.7 x age)',nes:'Nes (211 - 0.64 x age)',known:'Known maximum'};
+let copyText='';
+const $=id=>document.getElementById(id);
+function read(id,min,max,label,optional){
+  const el=$(id),v=el.value.trim();
+  if(v===''&&optional&&!el.validity.badInput)return null;
+  const n=Number(v);
+  if(v===''||!Number.isFinite(n)||n<min||n>max)throw new Error(label+' must be between '+min+' and '+max+'.');
+  return n;
+}
+function calculateHRZones(){
+  const method=$('methodInput').value;
+  $('knownGroup').style.display=method==='known'?'block':'none';
+  try{
+    const age=read('ageInput',10,100,'Age');
+    const rest=read('restingHrInput',30,120,'Resting heart rate',true);
+    const max=method==='known'?read('knownInput',100,230,'Maximum heart rate'):
+      Math.round(method==='tanaka'?208-0.7*age:method==='nes'?211-0.64*age:220-age);
+    if(rest!==null&&rest>=max)throw new Error('Resting heart rate must be lower than maximum heart rate.');
+    const karv=rest!==null,base=karv?rest:0;
+    const at=p=>Math.round((max-base)*p/100+base);
+    const label=karv?'Karvonen (heart rate reserve)':'Percentage of maximum heart rate';
+    const fat=at(60)+'-'+at(70),aero=180-age,ana=Math.round(max*85/100);
+    const range=Math.round(max*80/100)+'-'+Math.round(max*90/100);
+    $('errorBox').style.display='none';
+    $('maxHrResult').textContent=max+' bpm';
+    $('hrSubtext').textContent=NAMES[method]+' | Zones: '+label;
+    $('fatCard').textContent=fat;
+    $('fatCardNote').textContent='bpm, Zone 2 ('+(karv?'Karvonen':'% of max')+')';
+    $('aeroCard').textContent=aero+' bpm';
+    $('anaCard').textContent=ana+' bpm';
+    $('anaCardNote').textContent='85% of max. Range (80-90%): '+range+' bpm';
+    const zones=ZONES.map(z=>[z[0],z[1]+'-'+z[2]+'%',at(z[1])+'-'+at(z[2]),z[3]]);
+    document.querySelector('#zoneTable tbody').innerHTML=zones.map(z=>'<tr><td>'+z[0]+'</td><td>'+z[1]+'</td><td>'+z[2]+' bpm</td><td>'+z[3]+'</td></tr>').join('');
+    $('syntaxAlertBox').textContent='Zones calculated using: '+label+'.';
+    copyText=['Maximum heart rate: '+max+' bpm','Method: '+NAMES[method]+'; zones by '+label,'Fat burning zone: '+fat+' bpm','Aerobic threshold (Maffetone estimate): '+aero+' bpm','Anaerobic threshold (estimate): '+ana+' bpm (range '+range+' bpm)'].concat(zones.map(z=>z[0]+': '+z[2]+' bpm')).join('\n');
+  }catch(e){
+    copyText='';
+    $('errorBox').textContent=e.message;
+    $('errorBox').style.display='block';
+    ['maxHrResult','fatCard','aeroCard','anaCard'].forEach(i=>$(i).textContent='–');
+    $('hrSubtext').textContent='Check your inputs';
+    $('fatCardNote').textContent='Zone 2';
+    $('anaCardNote').textContent='85% of maximum';
+    document.querySelector('#zoneTable tbody').innerHTML='';
+    $('syntaxAlertBox').textContent='No results until the error above is fixed.';
+  }
+}
+function copyResults(){
   calculateHRZones();
-});
-
-function calculateHRZones() {
-  const age = parseInt(document.getElementById('ageInput').value) || 0;
-  const restingHr = parseFloat(document.getElementById('restingHrInput').value);
-  const alertBox = document.getElementById('syntaxAlertBox');
-
-  if (age <= 0 || age > 120) {
-    document.getElementById('maxHrResult').textContent = 'Invalid Age';
-    document.getElementById('hrSubtext').textContent = 'Please enter a valid age between 10 and 100.';
-    return;
-  }
-
-  const maxHr = 220 - age;
-  document.getElementById('maxHrResult').textContent = `${maxHr} bpm`;
-
-  // Check if valid resting HR is provided to use Karvonen Formula (HRR)
-  const useKarvonen = !isNaN(restingHr) && restingHr > 0 && restingHr < maxHr;
-
-  if (useKarvonen) {
-    document.getElementById('hrSubtext').textContent = `Karvonen Method (Max: ${maxHr} bpm, Rest: ${restingHr} bpm)`;
-  } else {
-    document.getElementById('hrSubtext').textContent = `Standard Formula: 220 minus Age (${age}) [Resting HR blank/invalid]`;
-  }
-
-  // Zones definition using Karvonen if resting HR is provided, else standard percentage
-  const percentages = [
-    { name: 'Zone 1 (Recovery)', range: '50% - 60%', minPct: 0.50, maxPct: 0.60, benefit: 'Warm up & active recovery' },
-    { name: 'Zone 2 (Fat Burn)', range: '60% - 70%', minPct: 0.60, maxPct: 0.70, benefit: 'Aerobic endurance & fat oxidation' },
-    { name: 'Zone 3 (Cardio)', range: '70% - 80%', minPct: 0.70, maxPct: 0.80, benefit: 'Cardiovascular capacity & fitness' },
-    { name: 'Zone 4 (Threshold)', range: '80% - 90%', minPct: 0.80, maxPct: 0.90, benefit: 'Speed endurance & anaerobic threshold' },
-    { name: 'Zone 5 (Peak)', range: '90% - 100%', minPct: 0.90, maxPct: 1.00, benefit: 'Maximum sprint effort & power' }
-  ];
-
-  const tbody = document.querySelector('#zoneTable tbody');
-  tbody.innerHTML = '';
-
-  percentages.forEach(p => {
-    let minBpm, maxBpm;
-    if (useKarvonen) {
-      const hrr = maxHr - restingHr;
-      minBpm = Math.round((hrr * p.minPct) + restingHr);
-      maxBpm = Math.round((hrr * p.maxPct) + restingHr);
-    } else {
-      minBpm = Math.round(maxHr * p.minPct);
-      maxBpm = Math.round(maxHr * p.maxPct);
-    }
-
-    const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${p.name}</td><td>${p.range}</td><td>${minBpm} - ${maxBpm} bpm</td><td>${p.benefit}</td>`;
-    tbody.appendChild(tr);
-  });
-
-  if (alertBox) {
-    alertBox.innerHTML = `🟢 <strong>Zones Computed:</strong> Using ${useKarvonen ? 'Karvonen Heart Rate Reserve Method' : 'Standard Percentage Method'}.`;
-  }
+  if(!copyText)return;
+  const done=ok=>$('syntaxAlertBox').textContent=ok?'Results copied to clipboard.':'Copy failed. Please select and copy the results manually.';
+  if(!navigator.clipboard)return done(false);
+  navigator.clipboard.writeText(copyText).then(()=>done(true),()=>done(false));
 }
-
-function copyResults() {
-  const maxHr = document.getElementById('maxHrResult').textContent;
-  const subtext = document.getElementById('hrSubtext').textContent;
-  const text = `Target Heart Rate Result: Max HR ${maxHr} | ${subtext}`;
-  
-  const alertBox = document.getElementById('syntaxAlertBox');
-  navigator.clipboard.writeText(text).then(() => {
-    if (alertBox) {
-      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Heart rate zones successfully copied.`;
-    }
-  });
-}
+window.addEventListener('DOMContentLoaded',calculateHRZones);
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
 </body>
