@@ -270,7 +270,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Percentage Calculator</h1>
-<p class="subtitle">Percent of a number, percentage increase, change and difference, reverse percentage, marks percentage and a chain of up to 5 percentage changes.</p>
+<p class="subtitle">Percent of a number, percentage increase, change and difference, reverse percentage and marks percentage. Unique Value: a chain of up to 5 percentage changes with net change, plus undo and remaining values for every calculation.</p>
 <div class="quick-answer">
 <h2>Quick Answer</h2>
 <p>20% of 150 is 30. From 100 to 125 is a 25% increase, and from 125 back to 100 is a 20% decrease. 450 marks out of 600 is 75%. Applying +20% and then -10% to 200 gives 216, a net increase of 8%, not 10%.</p>
@@ -313,7 +313,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <h2>Percentage Calculator for Money</h2>
 <p>Percentages help calculate discounts, tax, tips and markups. A 15% discount on 80 gives 80 x 0.85 = 68. A 10% tax on 80 adds 8, making 88. A 10% tip on a 50 bill is 5, making 55. A 25% markup on a cost of 40 adds 10, making a selling price of 50.</p>
 <p>Reverse discounts are useful too: if a price of 68 is after 15% off, the original price was 68 / 0.85 = 80.</p>
-<h2>Chain Percentage Calculator</h2>
+<h2>Unique Value: Chain Percentage Calculator With Net Change</h2>
 <p>Successive percentage changes apply to the updated value, so their multipliers are multiplied rather than the percentages simply added. Starting with 200, a 20% increase gives 240; then a 10% decrease gives 216. The net change is +8%, not +10%: 1.20 x 0.90 = 1.08.</p>
 <p>A practical example is a price that rises before a sale discount is applied. The discount is calculated on the increased price, not the original price.</p>
 <h2>Most Common Percentage Questions</h2>
@@ -446,7 +446,7 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
   const extraLine = (label, value) => `<p>${label} <strong>${value}</strong></p>`;
   function showExtra(lines) {
     if (!lines || !lines.length || lines.some(x => !x)) { extraResult.hidden = true; extraResult.innerHTML = ''; return; }
-    extraResult.innerHTML = '<h4>Extra result</h4>' + lines.join('');
+    extraResult.innerHTML = '<h4>Unique Value</h4>' + lines.join('');
     extraResult.hidden = false;
   }
   function gcd(a,b) { while (b) { const t=b; b=a%b; a=t; } return Math.abs(a); }
@@ -529,7 +529,7 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
       return;
     }
     if (!Number.isFinite(r)) return show('This calculation is outside the supported numeric range.');
-    answer.textContent=fmt(r)+(m==='part'||m==='difference'?'%':'');
+    answer.textContent=m==='change'?`${signed(r)}%`:fmt(r)+(m==='part'||m==='difference'?'%':'');
     working.textContent=line;
     extra.textContent=detail;
     let extraLines=[];
