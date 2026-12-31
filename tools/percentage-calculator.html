@@ -114,10 +114,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 .quick-answer{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:10px;padding:16px;margin:0 0 20px}
 .quick-answer h2{font-size:16px;color:var(--navy);margin:0 0 5px}
 .quick-answer p{font-size:13px;color:#334155;margin:0}
-.extra-result{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px;padding:12px 15px;margin-top:12px;color:#1E3A8A;font-size:13px;line-height:1.55}
-.extra-result h4{font-size:13px;color:#1E40AF;margin:0 0 5px}
-.extra-result p{margin:3px 0}
-.extra-result strong{color:#1E3A8A}
 @media(max-width:520px){.calc-answer{font-size:19px}.calc-box{padding:15px}}
 </style>
 
@@ -286,7 +282,6 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <option value="decrease">Decrease Y by X%</option>
 <option value="reverse">Reverse percentage: find the original value</option>
 <option value="difference">Percentage difference between two numbers</option>
-<option value="chain">Chain Percentage Calculator</option>
 </select>
 <div id="modeFields" class="calc-fields" style="margin-top:16px"></div>
 <div id="modePreset"></div>
@@ -295,9 +290,18 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="calc-working" id="workingText">20 / 100 x 150 = 30</div>
 <div id="extraText"></div>
 </div>
-<div id="extraResult" class="extra-result" aria-live="polite" hidden></div>
 </div>
 <div class="security-badge"><span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.</div>
+<div class="unique-feature" style="background:var(--navy);color:#fff;border-radius:8px;padding:15px;margin-top:16px">
+<h3 style="color:var(--emerald);font-size:15px;margin:0 0 8px">💡 Unique Feature: Chain Percentage With Net Change</h3>
+<p style="color:#CBD5E1;font-size:13px;margin:0 0 12px">Apply up to 5 successive percentage increases or decreases to one starting value and see every step plus the net change.</p>
+<div class="calc-fields" id="uniqueChainFields">
+<div class="form-row"><label for="uniqueChainStart" style="color:#fff">Starting value</label><input id="uniqueChainStart" type="number" step="any" value="200"></div>
+<div id="uniqueChainSteps" style="display:contents"></div>
+</div>
+<div class="step-actions"><button type="button" id="uniqueAddStep">Add step</button><button type="button" id="uniqueRemoveStep">Remove step</button></div>
+<div id="uniqueChainResult" aria-live="polite" style="margin-top:12px;color:#fff;line-height:1.7"></div>
+</div>
 </div>
 </div>
 <div class="content-section">
@@ -421,8 +425,6 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
   const answer = document.getElementById('answerText');
   const working = document.getElementById('workingText');
   const extra = document.getElementById('extraText');
-  const extraResult = document.getElementById('extraResult');
-  let chainSteps = [20, -10];
 
   const configs = {
     of: [['percent','Percentage (%)',20],['number','Number',150]],
@@ -431,24 +433,18 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
     increase: [['number','Number to increase',200],['percent','Increase by (%)',20]],
     decrease: [['number','Number to decrease',200],['percent','Decrease by (%)',10]],
     reverse: [['final','Final value',240],['percent','Percentage (%)',20]],
-    difference: [['a','First number (A)',100],['b','Second number (B)',125]],
-    chain: [['start','Starting value',200]]
+    difference: [['a','First number (A)',100],['b','Second number (B)',125]]
   };
   const labels = {
     of:'What is X% of Y?',part:'X is what percent of Y?',change:'Percentage change from X to Y',
     increase:'Increase Y by X%',decrease:'Decrease Y by X%',
     reverse:'Reverse percentage: find the original value',
-    difference:'Percentage difference between two numbers',chain:'Chain Percentage Calculator'
+    difference:'Percentage difference between two numbers'
   };
   const fmt = n => Number(n).toLocaleString('en-US',{maximumFractionDigits:4});
   const signed = n => (n > 0 ? '+' : '') + fmt(n);
   const valid = (...values) => values.every(Number.isFinite);
   const extraLine = (label, value) => `<p>${label} <strong>${value}</strong></p>`;
-  function showExtra(lines) {
-    if (!lines || !lines.length || lines.some(x => !x)) { extraResult.hidden = true; extraResult.innerHTML = ''; return; }
-    extraResult.innerHTML = '<h4>Unique Value</h4>' + lines.join('');
-    extraResult.hidden = false;
-  }
   function gcd(a,b) { while (b) { const t=b; b=a%b; a=t; } return Math.abs(a); }
   function ratioText(a,b) {
     const scale=1000000, ai=Math.round(Math.abs(a)*scale), bi=Math.round(Math.abs(b)*scale);
@@ -467,10 +463,6 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
     if (m === 'reverse') {
       preset.innerHTML = '<div class="form-row" style="margin-top:12px"><label for="reverseDirection">Final value is</label><select id="reverseDirection" class="mode-select"><option value="increase">after an increase</option><option value="decrease">after a decrease</option></select></div>';
     }
-    if (m === 'chain') {
-      preset.innerHTML = '<div id="chainInputs"></div><div class="step-actions"><button type="button" id="addStep">Add step</button><button type="button" id="removeStep">Remove last step</button></div>';
-      renderChainInputs();
-    }
     if (m === 'part') {
       preset.innerHTML = '<p class="preset-line">Marks example: obtained 450 out of total 600 = 75%. <button type="button" id="marksPreset">Use marks example</button></p>';
     }
@@ -485,17 +477,7 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
     });
     calculate();
   }
-  function renderChainInputs() {
-    const host = document.getElementById('chainInputs');
-    if (!host) return;
-    host.innerHTML = chainSteps.map((v,i) => `<div class="form-row" style="margin-top:10px"><label for="chain_${i}">Step ${i+1} percentage (+ or -)</label><input id="chain_${i}" type="number" step="any" value="${v}" inputmode="decimal"></div>`).join('');
-    host.querySelectorAll('input').forEach(el => el.addEventListener('input', calculate));
-    document.getElementById('addStep').disabled = chainSteps.length >= 5;
-    document.getElementById('removeStep').disabled = chainSteps.length <= 1;
-    document.getElementById('addStep').onclick = () => { if(chainSteps.length<5){chainSteps.push(0);renderChainInputs();calculate();} };
-    document.getElementById('removeStep').onclick = () => { if(chainSteps.length>1){chainSteps.pop();renderChainInputs();calculate();} };
-  }
-  function show(msg, line='') { answer.textContent = msg; working.textContent = line; extra.textContent = ''; showExtra([]); }
+  function show(msg, line='') { answer.textContent = msg; working.textContent = line; extra.textContent = ''; }
   function calculate() {
     const m = mode.value;
     const nums = configs[m].map(x => val(x[0]));
@@ -507,44 +489,69 @@ Other Free Tools: <a href="age-calculator.html" style="color:var(--emerald);">Ag
     else if (m==='increase' || m==='decrease') { [b,a]=nums; const factor=m==='increase'?1+a/100:1-a/100; r=b*factor; const amount=Math.abs(r-b); line=`${fmt(b)} x ${fmt(factor)} = ${fmt(r)}`; detail=`Amount ${m==='increase'?'added':'removed'}: ${fmt(amount)} · Final value: ${fmt(r)}`; }
     else if (m==='reverse') { [b,a]=nums; const direction=document.getElementById('reverseDirection').value; if(direction==='decrease' && a===100)return show('A 100% decrease leaves zero, so the original value cannot be recovered.'); const factor=direction==='increase'?1+a/100:1-a/100; if(factor===0)return show('These values do not produce a recoverable original value.'); r=b/factor; line=`${fmt(b)} / ${fmt(factor)} = ${fmt(r)}`; detail=`Amount of change: ${fmt(Math.abs(b-r))} · Original value: ${fmt(r)}`; }
     else if (m==='difference') { [a,b]=nums; const avg=(a+b)/2; if(avg===0)return show('The average of the two numbers is zero, so percentage difference cannot be calculated.'); r=Math.abs(a-b)/Math.abs(avg)*100; line=`|${fmt(a)} - ${fmt(b)}| / (${fmt(avg)}) x 100 = ${fmt(r)}%`; detail='This is not the same as percentage change: percentage change uses the old value as the base.'; }
-    else {
-      const start=nums[0]; let current=start; const lines=[];
-      for(let i=0;i<chainSteps.length;i++){
-        const input=document.getElementById('chain_'+i);
-        if(!input || input.value.trim()==='')return show('Please enter a percentage for every chain step.');
-        const p=Number(input.value); if(!Number.isFinite(p))return show('Please enter valid percentages for every chain step.');
-        const next=current*(1+p/100);
-        lines.push(`Step ${i+1}: ${fmt(current)} ${p>=0?'+':''}${fmt(p)}% = ${fmt(next)}`);
-        current=next;
-      }
-      if(start===0) { answer.textContent=`Final value ${fmt(current)}`; working.textContent=lines.join(' · '); extra.textContent='Net percentage change is undefined when the starting value is zero.'; showExtra([]); return; }
-      const net=(current-start)/start*100;
-      answer.textContent=`Final value ${fmt(current)} · Net change ${signed(net)}%`;
-      working.textContent=lines.join(' | ');
-      extra.textContent=`Successive percentages do not add up: ${chainSteps.map((p)=>`${p>=0?'+':''}${fmt(p)}%`).join(' then ')} gives ${signed(net)}% overall, not ${fmt(chainSteps.reduce((s,p)=>s+p,0))}%.`;
-      const product=chainSteps.reduce((v,p)=>v*(1+p/100),1);
-      const sum=chainSteps.reduce((v,p)=>v+p,0);
-      const pp=Math.abs(sum-net);
-      if (valid(net,product,sum,pp)) showExtra([extraLine('Net change =',`${signed(net)}%`),extraLine('Combined multiplier =','x'+fmt(product)),extraLine('Adding the steps directly gives',`${signed(sum)}%, which is ${fmt(pp)} percentage points ${sum>net?'more':'less'} than the real net change`)]); else showExtra([]);
-      return;
-    }
+    
     if (!Number.isFinite(r)) return show('This calculation is outside the supported numeric range.');
     answer.textContent=m==='change'?`${signed(r)}%`:fmt(r)+(m==='part'||m==='difference'?'%':'');
     working.textContent=line;
     extra.textContent=detail;
-    let extraLines=[];
-    if (m==='of') { extraLines=[extraLine(`Remaining (${fmt(100-a)}%) of ${fmt(b)} =`,fmt(b-r)),extraLine(`${fmt(a)}% as a decimal =`,fmt(a/100))]; }
-    else if (m==='part') { const remaining=b-a; extraLines=[extraLine('Remaining =',`${fmt(remaining)}, which is ${fmt(100-r)}%`)]; if(remaining>0) extraLines.push(extraLine('Ratio of part to remaining =',ratioText(a,remaining))); }
-    else if (m==='change') { const back=(a-b)/b*100; extraLines=valid(back)?[extraLine('Multiplier =','x'+fmt(b/a)),extraLine(`To go back from ${fmt(b)} to ${fmt(a)} you need`,`${signed(back)}%`)]:[]; }
-    else if (m==='increase') { const undo=-(a/(100+a)*100); extraLines=valid(undo)?[extraLine('Multiplier =','x'+fmt(1+a/100)),extraLine('To undo this increase you need',`${fmt(undo)}%`)]:[]; }
-    else if (m==='decrease') { extraLines=[extraLine('Multiplier =','x'+fmt(1-a/100))]; if(a<100) extraLines.push(extraLine('To undo this decrease you need',`+${fmt(a/(100-a)*100)}%`)); }
-    else if (m==='reverse') { const direction=document.getElementById('reverseDirection').value; const original=r; const diff=b-original; const finalCheck=original*(direction==='increase'?1+a/100:1-a/100); extraLines=[extraLine(`Check: ${fmt(original)} ${direction==='increase'?'increased':'decreased'} by ${fmt(a)}% =`,fmt(finalCheck)),extraLine('Amount of change =',fmt(Math.abs(diff)))]; }
-    else if (m==='difference') { const ab=a===0?NaN:(b-a)/a*100; const ba=b===0?NaN:(a-b)/b*100; extraLines=[valid(ab)?extraLine(`Change from ${fmt(a)} to ${fmt(b)} =`,`${signed(ab)}%`):'',valid(ba)?extraLine(`Change from ${fmt(b)} to ${fmt(a)} =`,`${signed(ba)}%`):'']; }
-    if (extraLines.some(x=>x && /NaN|Infinity/.test(x))) extraLines=[];
-    showExtra(extraLines);
+
   }
   mode.addEventListener('change',renderFields);
   renderFields();
+})();
+</script>
+<script>
+(() => {
+  const startInput = document.getElementById('uniqueChainStart');
+  const stepsHost = document.getElementById('uniqueChainSteps');
+  const result = document.getElementById('uniqueChainResult');
+  const add = document.getElementById('uniqueAddStep');
+  const remove = document.getElementById('uniqueRemoveStep');
+  if (!startInput || !stepsHost || !result || !add || !remove) return;
+  let steps = [20, -10];
+  const fmt = n => Number(n).toLocaleString('en-US', {maximumFractionDigits:4});
+  const signed = n => (n > 0 ? '+' : '') + fmt(n);
+  function render() {
+    stepsHost.innerHTML = steps.map((v,i) => `<div class="form-row"><label for="uniqueChainStep${i}" style="color:#fff">Step ${i+1} %</label><input id="uniqueChainStep${i}" type="number" step="any" value="${v}" inputmode="decimal"></div>`).join('');
+    stepsHost.querySelectorAll('input').forEach(input => input.addEventListener('input', calculate));
+    add.disabled = steps.length >= 5;
+    remove.disabled = steps.length <= 1;
+    calculate();
+  }
+  function calculate() {
+    const start = Number(startInput.value);
+    const percentages = steps.map((_,i) => {
+      const el = document.getElementById('uniqueChainStep'+i);
+      return el && el.value.trim() !== '' ? Number(el.value) : NaN;
+    });
+    if (startInput.value.trim() === '' || !Number.isFinite(start) || percentages.some(v => !Number.isFinite(v))) {
+      result.textContent = '';
+      return;
+    }
+    let current = start;
+    const lines = [];
+    for (let i=0;i<percentages.length;i++) {
+      const p = percentages[i];
+      const next = current * (1 + p/100);
+      if (!Number.isFinite(next)) { result.textContent = ''; return; }
+      lines.push(`Step ${i+1}: ${fmt(current)} ${p >= 0 ? '+' : ''}${fmt(p)}% = ${fmt(next)}`);
+      current = next;
+    }
+    if (start === 0) {
+      result.innerHTML = lines.join('<br>') + `<br><strong>Final value: ${fmt(current)}. Net change: undefined (starting value is zero).</strong>`;
+      return;
+    }
+    const net = (current-start)/start*100;
+    const sum = percentages.reduce((total,p)=>total+p,0);
+    const diff = Math.abs(sum-net);
+    if (![net,sum,diff].every(Number.isFinite)) { result.textContent=''; return; }
+    const comparison = `Adding the steps directly gives ${signed(sum)}%, which is ${fmt(diff)} percentage points ${sum >= net ? 'more' : 'less'} than the real net change of ${signed(net)}%.`;
+    result.innerHTML = lines.join('<br>') + `<br><strong>Final value: ${fmt(current)}. Net change: ${signed(net)}%.</strong><br>${comparison}`;
+  }
+  startInput.addEventListener('input', calculate);
+  add.addEventListener('click', () => { if (steps.length < 5) { steps.push(0); render(); } });
+  remove.addEventListener('click', () => { if (steps.length > 1) { steps.pop(); render(); } });
+  render();
 })();
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
