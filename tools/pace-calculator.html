@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Running &amp; Walking Pace Calculator | ToolAndCalculators</title>
-<meta content="Calculate your running or walking pace, speed, and finish times easily. Get dynamic mile and kilometer split projections securely in your browser." name="description"/>
+<title>Running Pace Calculator - Pace per km &amp; Mile, km/h Speed | ToolAndCalculators</title>
+<meta content="Running pace calculator for 5K, 10K, half marathon and marathon. Get pace per km, pace per mile, speed in km/h, split times and race finish projection. 5:00/km = 8:03/mile = 12 km/h." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/pace-calculator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -67,18 +67,66 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is my running data stored on a server?",
+      "name": "How do I calculate my pace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything runs in your browser and nothing is sent anywhere."
+        "text": "5:00 per km is the pace for 10 km in 50 minutes. Divide your total time by your distance, so 50 minutes ÷ 10 km = 5:00 per km."
       }
     },
     {
       "@type": "Question",
-      "name": "How is running pace calculated?",
+      "name": "Is 7 km in 40 minutes a good pace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pace is calculated by dividing your total finish time by the total distance covered, expressed in minutes per kilometer or minutes per mile."
+        "text": "5:43 per km is your pace, which is 9:12 per mile at 10.5 km/h. That is a solid recreational running pace, faster than the 6:00 to 7:30 per km beginner jogging range."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pace is 21km in 2 hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5:43 per km, which is 9:12 per mile. A half marathon is 21.0975 km, so finishing in exactly 2 hours needs 5:41 per km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a 7:30 pace in km?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "4:40 per km if 7:30 is your pace per mile. If 7:30 is your pace per km, that equals 12:04 per mile and 8.0 km/h."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert pace to km/h?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "12 km/h equals 5:00 per km. Divide 60 by your pace in minutes, so 60 ÷ 5 = 12 km/h, and 60 ÷ 6 = 10 km/h for 6:00 per km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pace do I need for a sub-4 marathon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5:41 per km, which is 9:09 per mile. A marathon is 42.195 km, and 4 hours ÷ 42.195 km = 5:41 per km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pace do I need for a sub-2 half marathon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5:41 per km, which is 9:09 per mile. A half marathon is 21.0975 km, and 2 hours ÷ 21.0975 km = 5:41 per km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What treadmill speed is 6:00 per km?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "10 km/h on the treadmill equals 6:00 per km. Set 12 km/h for 5:00 per km and 8 km/h for 7:30 per km."
       }
     },
     {
@@ -86,23 +134,7 @@
       "name": "What is a good average walking pace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An average brisk walking pace is roughly 5 kilometers per hour, or about 12 minutes per kilometer (20 minutes per mile)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why are split times important for runners?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Split times help you keep an even pace, or finish faster than you start, so you do not burn out early."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does the calculator predict my race finish time from one training run?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It can project a finish time by extending the pace you enter, but it does not model fatigue, hills, weather, hydration, training or race conditions. A short-distance pace is not a reliable guarantee of marathon performance; use longer training data and treat projections as estimates."
+        "text": "19:19 per mile equals 12:00 per km at 5 km/h, a moderate walking pace. Brisk walking is closer to 10:00 per km, which is 6 km/h and 16:06 per mile."
       }
     },
     {
@@ -110,7 +142,7 @@
       "name": "Is pace the same as speed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Pace is time per distance (minutes per km) and speed is distance per time (km per hour). A 5:30 pace is about 10.9 km/h."
+        "text": "5:30 per km is a pace, and 10.9 km/h is the same effort written as speed. Pace is time per distance, speed is distance per time."
       }
     }
   ]
@@ -204,7 +236,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Running &amp; Walking Pace Calculator</h1>
-<p class="subtitle">Calculate your running or walking pace, speed, and finish times in seconds.</p>
+<p class="subtitle">Calculate your average running pace per km and per mile, speed in km/h, split times for every kilometre, and your 5K to marathon finish time at the same pace.</p>
+<div class="calc-box" style="font-size:14px;">
+<strong>Quick Answer:</strong> 5:00 per km is 8:03 per mile and 12 km/h, so 10 km takes 50:00. 6:00 per km is 9:39 per mile and 10 km/h. Running 7 km in 40 minutes is 5:43 per km.
+</div>
 <div class="calc-box">
 <div class="row-controls">
 <div class="form-group">
@@ -251,7 +286,7 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 <div class="unique-box">
-<h3>Split Time Projection Table</h3>
+<h3>💡 Unique Feature: Split Time Projection Table</h3>
 <p>This tool generates a complete interval split table for your entire run or walk:</p>
 <div class="split-table-container">
 <table class="split-table" id="splitTable">
@@ -266,6 +301,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <tr><td>1.0 km</td><td>5:00</td><td>5:00</td></tr>
 </tbody>
 </table>
+</div>
+<div id="raceProjection" aria-live="polite" style="margin-top:14px;">
+<h3>Race Finish Projection at This Pace</h3>
+<p style="margin-bottom:0;">5K: <strong id="proj5">25:00</strong><br/>10K: <strong id="proj10">50:00</strong><br/>Half Marathon: <strong id="projHalf">1:45:29</strong><br/>Marathon: <strong id="projFull">3:30:58</strong></p>
 </div>
 <div class="syntax-alert" id="syntaxAlertBox">
 Pace and split projections computed successfully.
@@ -360,6 +399,25 @@ Pace and split projections computed successfully.
 </tbody>
 </table>
 </div>
+<h2>Pace Calculator Chart</h2>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr><th>Pace per km</th><th>Pace per mile</th><th>Speed km/h</th><th>5K</th><th>10K</th><th>Half Marathon</th><th>Marathon</th></tr>
+</thead>
+<tbody>
+<tr><td>4:00/km</td><td>6:26/mile</td><td>15.0 km/h</td><td>20:00</td><td>40:00</td><td>1:24:23</td><td>2:48:47</td></tr>
+<tr><td>4:30/km</td><td>7:15/mile</td><td>13.3 km/h</td><td>22:30</td><td>45:00</td><td>1:34:56</td><td>3:09:53</td></tr>
+<tr><td>5:00/km</td><td>8:03/mile</td><td>12.0 km/h</td><td>25:00</td><td>50:00</td><td>1:45:29</td><td>3:30:58</td></tr>
+<tr><td>5:30/km</td><td>8:51/mile</td><td>10.9 km/h</td><td>27:30</td><td>55:00</td><td>1:56:02</td><td>3:52:04</td></tr>
+<tr><td>6:00/km</td><td>9:39/mile</td><td>10.0 km/h</td><td>30:00</td><td>1:00:00</td><td>2:06:35</td><td>4:13:10</td></tr>
+<tr><td>6:30/km</td><td>10:28/mile</td><td>9.2 km/h</td><td>32:30</td><td>1:05:00</td><td>2:17:08</td><td>4:34:16</td></tr>
+<tr><td>7:00/km</td><td>11:16/mile</td><td>8.6 km/h</td><td>35:00</td><td>1:10:00</td><td>2:27:41</td><td>4:55:22</td></tr>
+<tr><td>7:30/km</td><td>12:04/mile</td><td>8.0 km/h</td><td>37:30</td><td>1:15:00</td><td>2:38:14</td><td>5:16:28</td></tr>
+<tr><td>8:00/km</td><td>12:52/mile</td><td>7.5 km/h</td><td>40:00</td><td>1:20:00</td><td>2:48:47</td><td>5:37:34</td></tr>
+</tbody>
+</table>
+</div>
 <h2>Two Worked Examples</h2>
 <p>To see how this works in real life, here are two examples:</p>
 <p><strong>Example 1 (10K Run):</strong> You run 10 km in 50 minutes. 3,000 seconds divided by 10 gives a pace of exactly 5:00 per kilometer (about 8:03 per mile), and an average speed of 12.0 km/h.</p>
@@ -371,24 +429,32 @@ Pace and split projections computed successfully.
 <h2>A Worked Example</h2>
 <p>Running 5 km in 27 minutes 30 seconds is 27.5 ÷ 5 = 5.5 minutes per kilometre, or 5:30 per km. In miles that is 5.5 × 1.609344 = 8.85 minutes, or about 8:51 per mile. At 5:30 per km, a 10 km run takes 55 minutes. Predicting a marathon from a 5 km pace is unreliable, because pace drops over longer distances, so treat longer predictions as a rough guide.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. Is my running data stored on a server?</h3>
-<p>No. Everything runs in your browser and nothing is sent anywhere.</p>
-<h3>2. How is running pace calculated?</h3>
-<p>Pace is calculated by dividing your total finish time by the total distance covered, expressed in minutes per kilometer or minutes per mile.</p>
-<h3>3. What is a good average walking pace?</h3>
-<p>An average brisk walking pace is roughly 5 kilometers per hour, or about 12 minutes per kilometer (20 minutes per mile).</p>
-<h3>4. Why are split times important for runners?</h3>
-<p>Split times help you keep an even pace, or finish faster than you start, so you do not burn out early.</p>
-<h3>5. Does the calculator predict my race finish time from one training run?</h3>
-<p>It can project a finish time by extending the pace you enter, but it does not model fatigue, hills, weather, hydration, training or race conditions. A short-distance pace is not a reliable guarantee of marathon performance; use longer training data and treat projections as estimates.</p>
-<h3>6. Is pace the same as speed?</h3>
-<p>No. Pace is time per distance (minutes per km) and speed is distance per time (km per hour). A 5:30 pace is about 10.9 km/h.</p>
+<h3>1. How do I calculate my pace?</h3>
+<p>5:00 per km is the pace for 10 km in 50 minutes. Divide your total time by your distance, so 50 minutes ÷ 10 km = 5:00 per km.</p>
+<h3>2. Is 7 km in 40 minutes a good pace?</h3>
+<p>5:43 per km is your pace, which is 9:12 per mile at 10.5 km/h. That is a solid recreational running pace, faster than the 6:00 to 7:30 per km beginner jogging range.</p>
+<h3>3. What pace is 21km in 2 hours?</h3>
+<p>5:43 per km, which is 9:12 per mile. A half marathon is 21.0975 km, so finishing in exactly 2 hours needs 5:41 per km.</p>
+<h3>4. What is a 7:30 pace in km?</h3>
+<p>4:40 per km if 7:30 is your pace per mile. If 7:30 is your pace per km, that equals 12:04 per mile and 8.0 km/h.</p>
+<h3>5. How do I convert pace to km/h?</h3>
+<p>12 km/h equals 5:00 per km. Divide 60 by your pace in minutes, so 60 ÷ 5 = 12 km/h, and 60 ÷ 6 = 10 km/h for 6:00 per km.</p>
+<h3>6. What pace do I need for a sub-4 marathon?</h3>
+<p>5:41 per km, which is 9:09 per mile. A marathon is 42.195 km, and 4 hours ÷ 42.195 km = 5:41 per km.</p>
+<h3>7. What pace do I need for a sub-2 half marathon?</h3>
+<p>5:41 per km, which is 9:09 per mile. A half marathon is 21.0975 km, and 2 hours ÷ 21.0975 km = 5:41 per km.</p>
+<h3>8. What treadmill speed is 6:00 per km?</h3>
+<p>10 km/h on the treadmill equals 6:00 per km. Set 12 km/h for 5:00 per km and 8 km/h for 7:30 per km.</p>
+<h3>9. What is a good average walking pace?</h3>
+<p>19:19 per mile equals 12:00 per km at 5 km/h, a moderate walking pace. Brisk walking is closer to 10:00 per km, which is 6 km/h and 16:06 per mile.</p>
+<h3>10. Is pace the same as speed?</h3>
+<p>5:30 per km is a pace, and 10.9 km/h is the same effort written as speed. Pace is time per distance, speed is distance per time.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="pregnancy-due-date-calculator.html" style="color:var(--emerald);">Pregnancy Due Date &amp; Ovulation Calculator</a>, <a href="target-heart-rate-calculator.html" style="color:var(--emerald);">Target Heart Rate Zone Calculator</a>, <a href="bmi-calculator.html" style="color:var(--emerald);">BMI &amp; Healthy Weight Calculator</a>, <a href="macro-calculator.html" style="color:var(--emerald);">Macro &amp; Protein Calculator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: January 2027</span>
 </div>
 </div>
 </main>
@@ -465,9 +531,10 @@ function applyPreset() {
 
 function formatTime(totalSeconds) {
   if (isNaN(totalSeconds) || totalSeconds <= 0) return "0:00";
+  totalSeconds = Math.ceil(totalSeconds - 0.5 - 1e-6); // round once, so no "4:60"
   const hrs = Math.floor(totalSeconds / 3600);
   const mins = Math.floor((totalSeconds % 3600) / 60);
-  const secs = Math.round(totalSeconds % 60);
+  const secs = totalSeconds % 60;
   
   if (hrs > 0) {
     return `${hrs}:${mins < 10 ? '0' : ''}${mins}:${secs < 10 ? '0' : ''}${secs}`;
@@ -486,6 +553,8 @@ function calculatePace() {
   if (distance <= 0) {
     document.getElementById('paceResult').textContent = 'Invalid Distance';
     document.getElementById('speedResult').textContent = 'Please enter a distance greater than zero.';
+    document.querySelector('#splitTable tbody').innerHTML = '';
+    showProjection(0);
     return;
   }
 
@@ -493,6 +562,8 @@ function calculatePace() {
   if (totalSeconds <= 0) {
     document.getElementById('paceResult').textContent = 'Invalid Time';
     document.getElementById('speedResult').textContent = 'Please enter a valid time duration.';
+    document.querySelector('#splitTable tbody').innerHTML = '';
+    showProjection(0);
     return;
   }
 
@@ -501,12 +572,12 @@ function calculatePace() {
   let distMiles = distance;
 
   if (unit === 'miles') {
-    distKm = distance * 1.60934;
+    distKm = distance * 1.609344;
   } else if (unit === 'meters') {
     distKm = distance / 1000;
-    distMiles = distance / 1609.34;
+    distMiles = distance / 1609.344;
   } else {
-    distMiles = distance / 1.60934;
+    distMiles = distance / 1.609344;
   }
 
   const secondsPerKm = totalSeconds / distKm;
@@ -524,23 +595,32 @@ function calculatePace() {
 
   // Generate Split Table
   const tbody = document.querySelector('#splitTable tbody');
-  tbody.innerHTML = '';
 
-  let splitInterval = 1; // default 1 km or 1 mile
-  let totalIntervals = Math.floor(unit === 'miles' ? distMiles : distKm);
-  if (unit === 'meters') totalIntervals = Math.floor(distKm);
-
-  if (totalIntervals > 30) totalIntervals = 30; // cap rows for performance
-
-  for (let i = 1; i <= totalIntervals; i++) {
-    const cumulativeSecs = (totalSeconds / (unit === 'miles' ? distMiles : distKm)) * i;
-    const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${i} ${unit === 'miles' ? 'mi' : 'km'}</td><td>${paceKmStr}</td><td>${formatTime(cumulativeSecs)}</td>`;
-    tbody.appendChild(tr);
+  const splitDist = unit === 'miles' ? distMiles : distKm;
+  const splitLabel = unit === 'miles' ? 'mi' : 'km';
+  const perUnit = totalSeconds / splitDist;
+  // One row per full marker, plus a final row for any remaining part
+  const rowCount = Math.min(Math.ceil(splitDist - 1e-6), 10000);
+  let rows = '';
+  for (let i = 1; i <= rowCount; i++) {
+    const isLast = i === rowCount;
+    const marker = isLast ? parseFloat(splitDist.toFixed(4)) : i;
+    const cumulative = isLast ? totalSeconds : perUnit * i;
+    const split = isLast ? totalSeconds - perUnit * (i - 1) : perUnit;
+    rows += `<tr><td>${marker} ${splitLabel}</td><td>${formatTime(split)}</td><td>${formatTime(cumulative)}</td></tr>`;
   }
+  tbody.innerHTML = rows;
+  showProjection(secondsPerKm);
 
   if (alertBox) {
     alertBox.innerHTML = `🟢 <strong>Pace Computed Successfully:</strong> Pace set to ${paceKmStr} min/km (${speedKmh.toFixed(1)} km/h).`;
+  }
+}
+
+function showProjection(secondsPerKm) {
+  const races = { proj5: 5, proj10: 10, projHalf: 21.0975, projFull: 42.195 };
+  for (const id in races) {
+    document.getElementById(id).textContent = secondsPerKm ? formatTime(secondsPerKm * races[id]) : '-';
   }
 }
 
