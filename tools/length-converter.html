@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Online Length &amp; Distance Converter &amp; Cosmic Speed Simulator</title>
-<meta name="description" content="Convert seamlessly between meters, kilometers, miles, feet, yards, inches, centimeters, and millimeters instantly with our secure, client-side converter.">
+<title>Length Converter - cm, Inches, Feet, Meters &amp; Miles | ToolAndCalculators</title>
+<meta name="description" content="Convert length instantly: cm to inches, feet to meters, km to miles and more. 1 inch = 2.54 cm exactly. Includes a length converter chart and height converter.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolandcalculators.com/tools/length-converter">
 <meta name="theme-color" content="#0F172A">
@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Length & Distance Converter",
-  "url": "https://toolandcalculators.com/tools/length-distance-converter",
+  "url": "https://toolandcalculators.com/tools/length-converter",
   "applicationCategory": "UtilityApplication",
   "operatingSystem": "All",
   "browserRequirements": "Requires JavaScript. Requires HTML5."
@@ -45,26 +45,58 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How are metric and imperial length units converted accurately?",
+      "name": "How many cm are in 1 inch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The tool converts your value to meters first, then to the unit you picked."
+        "text": "2.54 cm exactly. Multiply cm by 0.393701 to get inches, so 10 cm is 3.94 inches."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the Cosmic Light-Speed & Earth Laps Simulator feature?",
+      "name": "How do I convert cm to inches?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The simulator shows how long light takes to travel your distance and how many times that distance wraps around Earth's equator."
+        "text": "175 cm ÷ 2.54 = 68.90 inches. Divide any cm value by 2.54 to get inches."
       }
     },
     {
       "@type": "Question",
-      "name": "Are my distance inputs tracked or saved externally?",
+      "name": "How many meters are in 1 foot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All computations run in your browser, so your data stays private."
+        "text": "0.3048 meters exactly. Multiply feet by 0.3048, so 10 feet is 3.048 meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How tall is 5 feet 9 inches in cm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "175.26 cm. 5 feet 9 inches is 69 inches, and 69 × 2.54 = 175.26 cm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many feet are in 1 meter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3.28084 feet. Multiply meters by 3.28084, so 10 meters is 32.81 feet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many km are in 1 mile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1.609344 km exactly. Multiply miles by 1.609344, so 26.2 miles (a marathon) is 42.16 km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many inches are in 1 foot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "12 inches exactly. Multiply feet by 12, so 6 feet is 72 inches."
       }
     },
     {
@@ -72,7 +104,23 @@
       "name": "Is a nautical mile the same as a mile?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A nautical mile is 1,852 metres, about 1.15 statute miles."
+        "text": "1,852 meters is 1 nautical mile, which is 1.15 statute miles, so no, they are not the same."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is 1 Smoot in cm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "170.18 cm. 1 Smoot is 5 feet 7 inches, a unit named after Oliver Smoot at MIT."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Cosmic Light-Speed & Earth Laps Simulator feature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "299,792,458 meters per second is the speed of light. The simulator shows how long light takes to cross your distance and how many times it wraps around Earth's equator, so 40,000 km takes about 133.43 milliseconds."
       }
     }
   ]
@@ -180,7 +228,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Length &amp; Distance Converter</h1>
-<p class="subtitle">Convert smoothly between meters, kilometers, miles, feet, yards, inches, centimeters, and millimeters in seconds.</p>
+<p class="subtitle">Convert cm to inches, feet to meters, km to miles and more, see every unit at once, and try the Light-Speed &amp; Earth Laps Simulator below.</p>
+<div class="calc-box" style="font-size:14px;">
+<strong>Quick Answer:</strong> 1 inch is exactly 2.54 cm. 1 foot is exactly 0.3048 meters. 5 feet 9 inches is 175.26 cm. 1 mile is exactly 1.609344 km, so 10 km is 6.21 miles.
+</div>
 <div class="calc-box">
 <h3>Select Length Units</h3>
 <div class="form-row">
@@ -221,9 +272,27 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <strong>Converted Value:</strong> Loading...<br>
 <strong>Conversion Ratio:</strong> Loading...
 </div>
+<div class="table-responsive" style="margin:15px 0 0;background:#fff;">
+<table class="content-table" style="min-width:0;">
+<thead>
+<tr><th>All Units</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Kilometers</td><td id="all-km">-</td></tr>
+<tr><td>Meters</td><td id="all-m">-</td></tr>
+<tr><td>Centimeters</td><td id="all-cm">-</td></tr>
+<tr><td>Millimeters</td><td id="all-mm">-</td></tr>
+<tr><td>Miles</td><td id="all-mi">-</td></tr>
+<tr><td>Yards</td><td id="all-yd">-</td></tr>
+<tr><td>Feet</td><td id="all-ft">-</td></tr>
+<tr><td>Inches</td><td id="all-in">-</td></tr>
+<tr><td>Feet + Inches</td><td id="all-ftin">-</td></tr>
+</tbody>
+</table>
+</div>
 </div>
 <div class="unique-box">
-<h3>Cosmic Light-Speed &amp; Earth Laps Simulator</h3>
+<h3>💡 Unique Feature: Cosmic Light-Speed &amp; Earth Laps Simulator</h3>
 <p>Ever wondered how long it takes a beam of light to travel a specific distance, or how many times it wraps around Earth's equator? Enter any distance below to simulate cosmic travel times!</p>
 <div class="form-row" style="margin-bottom:10px;">
 <label for="cosmicValue" style="color:#CBD5E1;">Distance Value:</label>
@@ -295,6 +364,44 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 </table>
 </div>
 
+<h2>Length Converter Chart</h2>
+<h3 style="font-size:15px;color:var(--navy);">Centimeters to Inches Chart</h3>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr><th>Centimeters</th><th>Inches</th></tr>
+</thead>
+<tbody>
+<tr><td>1 cm</td><td>0.39 in</td></tr>
+<tr><td>5 cm</td><td>1.97 in</td></tr>
+<tr><td>10 cm</td><td>3.94 in</td></tr>
+<tr><td>20 cm</td><td>7.87 in</td></tr>
+<tr><td>50 cm</td><td>19.69 in</td></tr>
+<tr><td>100 cm</td><td>39.37 in</td></tr>
+<tr><td>170 cm</td><td>66.93 in</td></tr>
+<tr><td>175 cm</td><td>68.90 in</td></tr>
+<tr><td>180 cm</td><td>70.87 in</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="font-size:15px;color:var(--navy);">Feet to Meters Chart</h3>
+<div class="table-responsive">
+<table class="content-table">
+<thead>
+<tr><th>Feet</th><th>Meters</th></tr>
+</thead>
+<tbody>
+<tr><td>1 ft</td><td>0.3048 m</td></tr>
+<tr><td>5 ft</td><td>1.524 m</td></tr>
+<tr><td>6 ft</td><td>1.8288 m</td></tr>
+<tr><td>10 ft</td><td>3.048 m</td></tr>
+<tr><td>50 ft</td><td>15.24 m</td></tr>
+<tr><td>100 ft</td><td>30.48 m</td></tr>
+<tr><td>1000 ft</td><td>304.8 m</td></tr>
+</tbody>
+</table>
+</div>
+
 <h2>Measurement Benchmark Reference Table</h2>
 <p>This table shows which length units are common in different fields:</p>
 <div class="table-responsive">
@@ -325,15 +432,26 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>One mile is 1.609344 kilometres, so a marathon of 42.195 km is 26.2 miles. A height of 5 feet 9 inches is 69 inches × 2.54 = 175.26 cm. A 10 km run is 6.21 miles. To convert, find the exact factor, multiply, then round only at the end, since rounding early compounds the error.</p>
 
 <h2>Frequently Asked Questions</h2>
-<h3>1. How are metric and imperial length units converted accurately?</h3>
-<p>The tool converts your value to meters first, then to the unit you picked.</p>
-<h3>2. What is the Cosmic Light-Speed &amp; Earth Laps Simulator feature?</h3>
-<p>The simulator shows how long light takes to travel your distance and how many times that distance wraps around Earth's equator.</p>
-<h3>3. Are my distance inputs tracked or saved externally?</h3>
-<p>No. All computations run in your browser, so your data stays private.</p>
-
-<h3>4. Is a nautical mile the same as a mile?</h3>
-<p>No. A nautical mile is 1,852 metres, about 1.15 statute miles.</p>
+<h3>1. How many cm are in 1 inch?</h3>
+<p>2.54 cm exactly. Multiply cm by 0.393701 to get inches, so 10 cm is 3.94 inches.</p>
+<h3>2. How do I convert cm to inches?</h3>
+<p>175 cm ÷ 2.54 = 68.90 inches. Divide any cm value by 2.54 to get inches.</p>
+<h3>3. How many meters are in 1 foot?</h3>
+<p>0.3048 meters exactly. Multiply feet by 0.3048, so 10 feet is 3.048 meters.</p>
+<h3>4. How tall is 5 feet 9 inches in cm?</h3>
+<p>175.26 cm. 5 feet 9 inches is 69 inches, and 69 × 2.54 = 175.26 cm.</p>
+<h3>5. How many feet are in 1 meter?</h3>
+<p>3.28084 feet. Multiply meters by 3.28084, so 10 meters is 32.81 feet.</p>
+<h3>6. How many km are in 1 mile?</h3>
+<p>1.609344 km exactly. Multiply miles by 1.609344, so 26.2 miles (a marathon) is 42.16 km.</p>
+<h3>7. How many inches are in 1 foot?</h3>
+<p>12 inches exactly. Multiply feet by 12, so 6 feet is 72 inches.</p>
+<h3>8. Is a nautical mile the same as a mile?</h3>
+<p>1,852 meters is 1 nautical mile, which is 1.15 statute miles, so no, they are not the same.</p>
+<h3>9. What is 1 Smoot in cm?</h3>
+<p>170.18 cm. 1 Smoot is 5 feet 7 inches, a unit named after Oliver Smoot at MIT.</p>
+<h3>10. What is the Cosmic Light-Speed &amp; Earth Laps Simulator feature?</h3>
+<p>299,792,458 meters per second is the speed of light. The simulator shows how long light takes to cross your distance and how many times it wraps around Earth's equator, so 40,000 km takes about 133.43 milliseconds.</p>
 
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="unit-converter.html" style="color:var(--emerald);">Universal Unit Converter</a>, <a href="time-zone-converter.html" style="color:var(--emerald);">Time Zone Converter</a>, <a href="road-trip-fuel-calculator.html" style="color:var(--emerald);">Road Trip Fuel Cost &amp; Mileage Calculator</a>, <a href="gps-dms-converter.html" style="color:var(--emerald);">GPS Coordinates DMS to Decimal Converter</a>
@@ -341,7 +459,7 @@ Other Free Tools: <a href="unit-converter.html" style="color:var(--emerald);">Un
 
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: January 2027</span>
 </div>
 </div>
 </main>
@@ -391,6 +509,21 @@ window.addEventListener('DOMContentLoaded', function() {
   simulateCosmic();
 });
 
+function updateAllUnits(meters) {
+  const format = n => n.toLocaleString(undefined, {maximumFractionDigits:6});
+  Object.keys(lengthFactors).forEach(key => {
+    document.getElementById('all-' + key).textContent = isNaN(meters) ? '-' : format(meters / lengthFactors[key]);
+  });
+  let text = '-';
+  if (!isNaN(meters)) {
+    const inches = Math.round(Math.abs(meters) / lengthFactors.in * 100) / 100;
+    const feet = Math.floor(inches / 12);
+    const sign = meters < 0 && inches > 0 ? '-' : '';
+    text = `${sign}${format(feet)} ft ${format(Math.round((inches - feet * 12) * 100) / 100)} in`;
+  }
+  document.getElementById('all-ftin').textContent = text;
+}
+
 function convertDistance() {
   const valField = document.getElementById('distanceValue');
   const fromField = document.getElementById('fromUnit');
@@ -402,6 +535,8 @@ function convertDistance() {
   const val = parseFloat(valField.value);
   const fromKey = fromField.value;
   const toKey = toField.value;
+  
+  updateAllUnits(val * lengthFactors[fromKey]);
   
   if (isNaN(val)) {
     resultDisplay.innerHTML = '<span style="color:#F87171;">Please enter a valid numeric distance value.</span>';
