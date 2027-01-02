@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Online Schema Markup Generator (JSON-LD) | ToolAndCalculators</title>
-<meta content="Create valid JSON-LD structured data markup instantly to unlock Google Rich Results with live property completeness scoring and syntax validation." name="description"/>
+<title>Free Schema Markup Generator Online - JSON-LD Creator + Schema Validator</title>
+<meta content="Create schema markup online free with this JSON-LD generator and schema validator. No sign up, runs in your browser." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/schema-markup-generator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -16,8 +16,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Free Online Schema Markup Generator (JSON-LD) | ToolAndCalculators" name="twitter:title"/>
-<meta content="Create valid JSON-LD structured data markup instantly to unlock Google Rich Results with live property completeness scoring and syntax validation." name="twitter:description"/>
+<meta content="Free Schema Markup Generator Online - JSON-LD Creator + Schema Validator" name="twitter:title"/>
+<meta content="Create schema markup online free with this JSON-LD generator and schema validator. No sign up, runs in your browser." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,8 +25,8 @@
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta content="Free Online Schema Markup Generator (JSON-LD) | ToolAndCalculators" property="og:title"/>
-<meta content="Generate valid JSON-LD structured data markup instantly to unlock Google Rich Results." property="og:description"/>
+<meta content="Free Schema Markup Generator Online - JSON-LD Creator + Schema Validator" property="og:title"/>
+<meta content="Create schema markup online free with this JSON-LD generator and schema validator. No sign up, runs in your browser." property="og:description"/>
 <meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
@@ -57,6 +57,8 @@
   "name": "Schema Markup Generator",
   "url": "https://toolandcalculators.com/tools/schema-markup-generator",
   "applicationCategory": "SEOApplication",
+  "description": "Create schema markup online free with this JSON-LD generator and schema validator. No sign up, runs in your browser.",
+  "browserRequirements": "Requires JavaScript",
   "operatingSystem": "All"
 }
 </script>
@@ -125,61 +127,119 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .tool-layout{padding:20px;margin:20px auto}
   .content-section{padding:20px;margin:30px auto}
 }
+.quick-answer{border:1px solid var(--border);border-left:4px solid var(--emerald);background:var(--soft);border-radius:0 8px 8px 0;padding:12px 16px;margin-bottom:20px;font-size:14px}
+.tool-layout,.content-section,.tool-container{min-width:0;overflow-wrap:anywhere}
+.form-group input,.form-group select,.form-group textarea{min-width:0;max-width:100%}
+.form-group textarea,.unique-box textarea{width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff;color:var(--text)}
+.pair{border-bottom:1px solid var(--border);margin-bottom:12px}
+.unique-box label{display:block;font-size:12px;font-weight:700;color:#CBD5E1;margin-bottom:6px}
+.unique-box textarea{font-family:monospace;font-size:13px;min-height:170px;resize:vertical}
+.v-msg{padding:9px 12px;border-radius:8px;margin-top:10px;font-size:13px;background:rgba(255,255,255,.06);color:#E2E8F0}
+.v-error{background:rgba(239,68,68,.18);color:#FECACA}.v-warn{background:rgba(245,158,11,.18);color:#FDE68A}.v-ok{background:rgba(16,185,129,.18);color:#A7F3D0}
+.wrap-opt{display:flex;gap:8px;align-items:center;color:#CBD5E1;font-size:13px;margin-top:10px}
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is JSON-LD Schema Markup?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "JSON-LD (JavaScript Object Notation for Linked Data) is a simple format for adding structured data to a web page for search engines."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my website URLs or data sent or stored on an external server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The markup is made in your browser and your details are not uploaded."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why are Rich Results important for SEO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rich results make your listing stand out in search with things like images, ratings and dates. They can help more people click, but nothing is guaranteed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does the unique property completeness auditor work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It checks your fields and tells you if any properties that Google requires are missing."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does valid schema markup guarantee a Google rich result?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Valid structured data can make a page eligible for supported rich results, but Google decides whether to show them. Eligibility also depends on the content, page quality, policy compliance and the structured-data type; the generator cannot guarantee display or rankings."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does schema markup improve rankings directly?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not directly. It helps search engines understand the page and can make a result more eye-catching, which may raise clicks."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is JSON-LD Schema Markup?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "JSON-LD (JavaScript Object Notation for Linked Data) is a simple format for adding structured data to a web page for search engines."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my website URLs or data sent or stored on an external server?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The markup is made in your browser and your details are not uploaded."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are Rich Results important for SEO?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Rich results make your listing stand out in search with things like images, ratings and dates. They can help more people click, but nothing is guaranteed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does the paste-your-code checker work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Paste JSON-LD with or without the script tag and it is checked as you type. It shows JSON errors, each detected type, missing required properties and warnings such as example.com URLs or empty values."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does valid schema markup guarantee a Google rich result?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Valid structured data can make a page eligible for supported rich results, but Google decides whether to show them. Eligibility also depends on the content, page quality, policy compliance and the structured-data type; the generator cannot guarantee display or rankings."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does schema markup improve rankings directly?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not directly. It helps search engines understand the page and can make a result more eye-catching, which may raise clicks."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Schema markup online free",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, you can create it here free with no sign up. Pick one of 7 types, fill the fields and copy the JSON-LD."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Schema validator",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, paste your code into the validator box on this page. It finds broken JSON and missing required properties for the 7 types, but it is not a full schema.org or Google test."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Types of schema markup",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "7 types are available here: Article, Product, LocalBusiness, FAQPage, Organization, BreadcrumbList and Service. Schema.org defines many more."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Schema markup online example",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, every type opens with example values filled in. For instance, an Article block holds \"@type\": \"Article\" with a headline, author and datePublished."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Service schema generator",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, choose Service in the dropdown. Add the service name, provider, area served, description and page URL, then copy the code."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Google Schema markup generator",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, this tool is not made by Google. It creates JSON-LD that you can test in Google's Rich Results Test, and Google decides whether to show a rich result."
+   }
+  }
+ ]
 }
 </script>
 </head>
@@ -202,43 +262,27 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>Schema Markup Generator</h1>
-<p class="subtitle">Create valid JSON-LD structured data markup in seconds to unlock Google Rich Results.</p>
+<p class="subtitle">Create free JSON-LD schema markup online for Article, Product, Local Business, FAQ, Organization, Breadcrumb and Service, then paste your existing code into the validator below to find missing properties and mistakes.</p>
+<div class="quick-answer"><strong>Quick Answer</strong><br/>7 schema types are included: choose a type, fill the fields, copy the JSON-LD into your page head, then paste any old schema code into the validator below to check it.</div>
 <div class="calc-box">
 <div class="form-group" style="margin-bottom:15px;">
 <label for="schemaType">Select Schema Type</label>
-<select id="schemaType" onchange="onSchemaTypeChange()">
-<option selected="" value="Article">Article / Blog Posting</option>
-<option value="Product">Product / E-commerce</option>
+<select id="schemaType" onchange="renderFields()">
+<option value="Article">Article / Blog Posting</option>
+<option value="Product">Product</option>
 <option value="LocalBusiness">Local Business</option>
+<option value="FAQPage">FAQPage</option>
+<option value="Organization">Organization</option>
+<option value="BreadcrumbList">BreadcrumbList</option>
+<option value="Service">Service</option>
 </select>
 </div>
-<div class="form-row">
-<div class="form-group">
-<label for="input1" id="lblField1">Headline / Name</label>
-<input id="input1" oninput="generateSchema()" placeholder="Enter title or name..." type="text" value=""/>
-</div>
-<div class="form-group">
-<label for="input2" id="lblField2">Author Name</label>
-<input id="input2" oninput="generateSchema()" placeholder="Enter author..." type="text" value=""/>
-</div>
-</div>
-<div class="form-row">
-<div class="form-group">
-<label for="input3" id="lblField3">Publisher Organization</label>
-<input id="input3" oninput="generateSchema()" placeholder="Enter publisher..." type="text" value=""/>
-</div>
-<div class="form-group">
-<label for="input4" id="lblField4">Publication Date (YYYY-MM-DD)</label>
-<input id="input4" oninput="generateSchema()" placeholder="YYYY-MM-DD" type="text" value=""/>
-</div>
-</div>
-<div class="form-group">
-<label for="input5" id="lblField5">Page URL</label>
-<input id="input5" oninput="generateSchema()" placeholder="https://..." type="text" value=""/>
-</div>
+<div id="fields"></div>
 <div class="output-card">
 <div class="output-header"><label>Generated JSON-LD Schema Code</label></div>
-<div class="output-display" id="schemaOutput">Loading...</div>
+<div class="output-display" id="schemaOutput"></div>
+<label class="wrap-opt"><input type="checkbox" id="wrapTag" onchange="generateSchema()"/> Include script tag</label>
+<div class="wrap-opt" id="copyStatus" role="status"></div>
 <div class="btn-row" style="margin-top:12px;">
 <button class="calc-btn" onclick="generateSchema()">Regenerate Schema</button>
 <button class="calc-btn btn-secondary" onclick="copySchema()">Copy JSON-LD Code</button>
@@ -246,25 +290,10 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 </div>
 </div>
 <div class="unique-box">
-<h3>Live Property Completeness &amp; Rich Results Checker</h3>
-<p>These results update as you type:</p>
-<div class="unique-stats-grid">
-<div class="unique-stat-card">
-<span>Mandatory Fields</span>
-<strong id="uniqueFieldsCount">5 / 5</strong>
-</div>
-<div class="unique-stat-card">
-<span>Rich Results Eligibility</span>
-<strong id="uniqueRichStatus">Eligible 🌟</strong>
-</div>
-<div class="unique-stat-card">
-<span>Node Depth Level</span>
-<strong id="uniqueNodeDepth">3 Nested Nodes</strong>
-</div>
-</div>
-<div class="syntax-alert" id="syntaxAlertBox">
-Auditor Status: Ready. All required schema properties compiled successfully with zero syntax errors.
-</div>
+<h3>💡 Unique Feature: Schema Validator - Paste Your Existing JSON-LD</h3>
+<label for="vInput">Paste your JSON-LD code, with or without the script tag</label>
+<textarea id="vInput" spellcheck="false" oninput="validateSchema()"></textarea>
+<div id="vResult" aria-live="polite"></div>
 </div>
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
@@ -284,17 +313,15 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 <p>Google recommends JSON-LD for structured data. It sits in its own script block in the head or body of the page, instead of being mixed into your HTML. That keeps your code cleaner and easier to maintain.</p>
 <div class="table-responsive">
 <table class="content-table">
-<thead>
-<tr>
-<th>Schema Type</th>
-<th>Primary Google Rich Result</th>
-<th>Core Mandatory Properties</th>
-</tr>
-</thead>
+<thead><tr><th>Schema Type</th><th>What it can help with</th><th>Properties the validator checks</th></tr></thead>
 <tbody>
-<tr><td>Article / Blog Posting</td><td>Top Stories carousel, Article rich snippets</td><td>headline, author, publisher, datePublished</td></tr>
-<tr><td>Product / E-commerce</td><td>Price, availability, and star rating badges</td><td>name, image, offers, description</td></tr>
-<tr><td>Local Business</td><td>Knowledge graph panel, Google Maps integration</td><td>name, address, telephone, openingHours</td></tr>
+<tr><td>Article / Blog Posting</td><td>Article details such as headline, image and date</td><td>headline, author, datePublished</td></tr>
+<tr><td>Product</td><td>Price and availability details</td><td>name, image, offers</td></tr>
+<tr><td>Local Business</td><td>Business details in Search and Maps</td><td>name, address, telephone</td></tr>
+<tr><td>FAQPage</td><td>Question and answer data; Google shows FAQ rich results very rarely</td><td>mainEntity, question, acceptedAnswer text</td></tr>
+<tr><td>Organization</td><td>Company name, logo and contact details</td><td>name, url</td></tr>
+<tr><td>BreadcrumbList</td><td>Breadcrumb trail in search results</td><td>itemListElement: position, name, item</td></tr>
+<tr><td>Service</td><td>Helps describe a service; no dedicated Google rich result</td><td>name, provider</td></tr>
 </tbody>
 </table>
 </div>
@@ -302,48 +329,54 @@ Disclaimer: This tool is for general guidance. It does not guarantee any search 
 <p>Use this table as a quick guide to the levels of structured data checking:</p>
 <div class="table-responsive">
 <table class="content-table">
-<thead>
-<tr>
-<th>Validation State</th>
-<th>Property Compliance</th>
-<th>Rich Results Impact</th>
-</tr>
-</thead>
+<thead><tr><th>Validation State</th><th>What it means</th><th>Rich result</th></tr></thead>
 <tbody>
-<tr><td>Invalid / Broken</td><td>Missing required schema keys</td><td>Ignored by Google crawlers (0% chance)</td></tr>
-<tr><td>Partial / Basic</td><td>Only base properties filled</td><td>Basic indexing without rich visual cards</td></tr>
-<tr><td>Fully Optimized</td><td>100% mandatory &amp; recommended fields</td><td>High eligibility for Google Rich Snippets</td></tr>
+<tr><td>Invalid JSON</td><td>The code cannot be parsed</td><td>Fix the syntax first</td></tr>
+<tr><td>Missing properties</td><td>The JSON parses but listed properties are absent</td><td>The page may not be eligible</td></tr>
+<tr><td>Valid markup</td><td>No missing required properties found</td><td>Can make a page eligible; Google decides whether to show it</td></tr>
 </tbody>
 </table>
 </div>
 <h2>How to Use the Schema Generator</h2>
 <p>Using it is simple:</p>
 <p><strong>Step 1:</strong> Choose the schema type from the dropdown menu.</p>
-<p><strong>Step 2:</strong> Fill in the fields, such as headline, author, publisher, date and URL.</p>
-<p><strong>Step 3:</strong> Check the generated JSON-LD and the completeness score in the results box.</p>
+<p><strong>Step 2:</strong> Fill in the fields shown for that type.</p>
+<p><strong>Step 3:</strong> Copy the generated JSON-LD, then paste it into the validator to check it.</p>
 <h2>Common Mistakes with Structured Data Implementation</h2>
 <p>A mistake I see a lot is using the wrong data type, or leaving quotation marks unescaped inside the JSON-LD. This makes the code invalid, and search engines will ignore it.</p>
 <h2>A Small JSON-LD Example</h2>
 <p>This is a complete FAQPage block with one question:</p><div class="formula-box">{<br/>  "@context": "https://schema.org",<br/>  "@type": "FAQPage",<br/>  "mainEntity": [{<br/>    "@type": "Question",<br/>    "name": "Is the tool free?",<br/>    "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free."}<br/>  }]<br/>}</div><p>It goes inside a script tag of type application/ld+json in the page head or body. The text must match what visitors can actually read on the page. After adding markup, check it with Google's Rich Results Test. Valid markup makes a page eligible for rich results, but Google decides whether to show them.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. What is JSON-LD Schema Markup?</h3>
+<h3>What is JSON-LD Schema Markup?</h3>
 <p>JSON-LD (JavaScript Object Notation for Linked Data) is a simple format for adding structured data to a web page for search engines.</p>
-<h3>2. Are my website URLs or data sent or stored on an external server?</h3>
+<h3>Are my website URLs or data sent or stored on an external server?</h3>
 <p>No. The markup is made in your browser and your details are not uploaded.</p>
-<h3>3. Why are Rich Results important for SEO?</h3>
+<h3>Why are Rich Results important for SEO?</h3>
 <p>Rich results make your listing stand out in search with things like images, ratings and dates. They can help more people click, but nothing is guaranteed.</p>
-<h3>4. How does the unique property completeness auditor work?</h3>
-<p>It checks your fields and tells you if any properties that Google requires are missing.</p>
-<h3>5. Does valid schema markup guarantee a Google rich result?</h3>
+<h3>How does the paste-your-code checker work?</h3>
+<p>Paste JSON-LD with or without the script tag and it is checked as you type. It shows JSON errors, each detected type, missing required properties and warnings such as example.com URLs or empty values.</p>
+<h3>Does valid schema markup guarantee a Google rich result?</h3>
 <p>No. Valid structured data can make a page eligible for supported rich results, but Google decides whether to show them. Eligibility also depends on the content, page quality, policy compliance and the structured-data type; the generator cannot guarantee display or rankings.</p>
-<h3>6. Does schema markup improve rankings directly?</h3>
+<h3>Does schema markup improve rankings directly?</h3>
 <p>Not directly. It helps search engines understand the page and can make a result more eye-catching, which may raise clicks.</p>
+<h3>Schema markup online free</h3>
+<p>Yes, you can create it here free with no sign up. Pick one of 7 types, fill the fields and copy the JSON-LD.</p>
+<h3>Schema validator</h3>
+<p>Yes, paste your code into the validator box on this page. It finds broken JSON and missing required properties for the 7 types, but it is not a full schema.org or Google test.</p>
+<h3>Types of schema markup</h3>
+<p>7 types are available here: Article, Product, LocalBusiness, FAQPage, Organization, BreadcrumbList and Service. Schema.org defines many more.</p>
+<h3>Schema markup online example</h3>
+<p>Yes, every type opens with example values filled in. For instance, an Article block holds "@type": "Article" with a headline, author and datePublished.</p>
+<h3>Service schema generator</h3>
+<p>Yes, choose Service in the dropdown. Add the service name, provider, area served, description and page URL, then copy the code.</p>
+<h3>Google Schema markup generator</h3>
+<p>No, this tool is not made by Google. It creates JSON-LD that you can test in Google's Rich Results Test, and Google decides whether to show a rich result.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="htaccess-redirect-generator.html" style="color:var(--emerald);">.htaccess Redirect Generator</a>, <a href="meta-tag-generator.html" style="color:var(--emerald);">Meta Tag &amp; OG Generator</a>, <a href="keyword-density-checker.html" style="color:var(--emerald);">Keyword Density Checker</a>, <a href="xml-sitemap-generator.html" style="color:var(--emerald);">XML Sitemap Generator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: January 2027</span>
 </div>
 </div>
 </main>
@@ -375,166 +408,117 @@ Other Free Tools: <a href="htaccess-redirect-generator.html" style="color:var(--
 </div>
 </footer>
 <script>
-window.addEventListener('DOMContentLoaded', () => {
-  setDefaultsForArticle();
-  generateSchema();
-});
-
-function onSchemaTypeChange() {
-  const type = document.getElementById('schemaType').value;
-  if (type === 'Article') {
-    setDefaultsForArticle();
-  } else if (type === 'Product') {
-    setDefaultsForProduct();
-  } else {
-    setDefaultsForLocal();
+const U='https://example.com/', PAGE=U+'blog/seo-guide.html';
+const FIELDS={
+Article:[['headline','Headline','Complete Technical SEO Guide'],['author','Author','Waleed Anjum'],['publisher','Publisher','ToolAndCalculators'],['date','Date Published (YYYY-MM-DD)','2027-01-02'],['url','Page URL',PAGE],['image','Image URL (optional)','']],
+Product:[['name','Product Name','Web Utility Kit'],['image','Image URL',U+'images/product.jpg'],['desc','Description','A set of handy web tools.'],['brand','Brand','ToolAndCalculators'],['price','Price','29.99'],['currency','Currency','USD'],['stock','Availability','InStock']],
+LocalBusiness:[['name','Business Name','Example Office'],['address','Address','123 Tech Street'],['phone','Telephone','+1-555-0199'],['hours','Opening Hours','Mo-Fr 09:00-17:00'],['url','Page URL',U]],
+Organization:[['name','Name','Example Company'],['url','Page URL',U],['logo','Logo URL',U+'logo.png'],['phone','Telephone','+1-555-0199'],['email','Email','hello@example.com']],
+Service:[['name','Service Name','SEO Audit'],['provider','Provider Name','Example Company'],['area','Area Served','Worldwide'],['desc','Description','A technical SEO review of your website.'],['url','Page URL',U+'services/seo-audit']],
+FAQPage:[['q','Question','Is the tool free?'],['a','Answer','Yes, it is free.']],
+BreadcrumbList:[['n','Name','Home'],['u','URL',U]]};
+const $=id=>document.getElementById(id);
+const REPEAT={FAQPage:'Add Question',BreadcrumbList:'Add Breadcrumb'};
+function makeField([key,label,value],uid){
+  const g=document.createElement('div');g.className='form-group';
+  const l=document.createElement('label');l.textContent=label;l.htmlFor='f_'+uid+key;
+  let el;
+  if(key==='stock'){el=document.createElement('select');['InStock','OutOfStock','PreOrder','BackOrder'].forEach(v=>el.add(new Option(v,v)));}
+  else{el=document.createElement('input');el.type='text';}
+  el.id=l.htmlFor;el.dataset.key=key;el.value=value;el.addEventListener('input',generateSchema);
+  g.append(l,el);return g;
+}
+let uid=0;
+function addPair(type,filled){
+  const box=document.createElement('div');box.className='pair';const n=++uid;
+  FIELDS[type].forEach(f=>box.append(makeField([f[0],f[1],filled?f[2]:''],n)));
+  const b=document.createElement('button');b.type='button';b.className='calc-btn btn-secondary';b.textContent='Remove';b.style.marginBottom='12px';
+  b.onclick=()=>{if(document.querySelectorAll('.pair').length>1){box.remove();generateSchema();}};
+  box.append(b);$('pairs').append(box);
+}
+function renderFields(){
+  const type=$('schemaType').value,wrap=$('fields');wrap.textContent='';
+  if(REPEAT[type]){
+    const list=document.createElement('div');list.id='pairs';
+    const b=document.createElement('button');b.type='button';b.className='calc-btn';b.textContent=REPEAT[type];
+    b.onclick=()=>{addPair(type,false);generateSchema();};
+    wrap.append(list,b);addPair(type,true);
+  }else{
+    const row=document.createElement('div');row.className='form-row';
+    FIELDS[type].forEach(f=>row.append(makeField(f,'')));wrap.append(row);
   }
   generateSchema();
 }
-
-function setDefaultsForArticle() {
-  document.getElementById('lblField1').textContent = "Headline / Title";
-  document.getElementById('lblField2').textContent = "Author Name";
-  document.getElementById('lblField3').textContent = "Publisher Organization";
-  document.getElementById('lblField4').textContent = "Publication Date (YYYY-MM-DD)";
-
-  document.getElementById('input1').value = "Complete Technical SEO Guide 2026";
-  document.getElementById('input2').value = "Waleed Anjum";
-  document.getElementById('input3').value = "ToolAndCalculators";
-  document.getElementById('input4').value = "2026-10-10";
-  document.getElementById('input5').value = "https://toolandcalculators.com/blog/seo-guide.html";
-}
-
-function setDefaultsForProduct() {
-  document.getElementById('lblField1').textContent = "Product Name";
-  document.getElementById('lblField2').textContent = "Brand Name";
-  document.getElementById('lblField3').textContent = "Price (USD)";
-  document.getElementById('lblField4').textContent = "SKU / Product ID";
-
-  document.getElementById('input1').value = "Professional Web Utility Kit";
-  document.getElementById('input2').value = "ToolAndCalculators";
-  document.getElementById('input3').value = "29.99";
-  document.getElementById('input4').value = "SKU-99887";
-  document.getElementById('input5').value = "https://toolandcalculators.com/tools/product.html";
-}
-
-function setDefaultsForLocal() {
-  document.getElementById('lblField1').textContent = "Business Name";
-  document.getElementById('lblField2').textContent = "Street Address";
-  document.getElementById('lblField3').textContent = "Telephone Number";
-  document.getElementById('lblField4').textContent = "Price Range ($ - $$$$)";
-
-  document.getElementById('input1').value = "ToolAndCalculators Office";
-  document.getElementById('input2').value = "123 Tech Street";
-  document.getElementById('input3').value = "+1-555-0199";
-  document.getElementById('input4').value = "$$";
-  document.getElementById('input5').value = "https://toolandcalculators.com/";
-}
-
-function generateSchema() {
-  const type = document.getElementById('schemaType').value;
-  const val1 = document.getElementById('input1').value.trim();
-  const val2 = document.getElementById('input2').value.trim();
-  const val3 = document.getElementById('input3').value.trim();
-  const val4 = document.getElementById('input4').value.trim();
-  const val5 = document.getElementById('input5').value.trim();
-  const alertBox = document.getElementById('syntaxAlertBox');
-
-  let schemaObj = {};
-
-  if (type === 'Article') {
-    schemaObj = {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": val1 || "Untitled Article",
-      "author": {
-        "@type": "Person",
-        "name": val2 || "Anonymous"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": val3 || "ToolAndCalculators"
-      },
-      "datePublished": val4 || "2026-10-24",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": val5 || "https://toolandcalculators.com/"
-      }
-    };
-  } else if (type === 'Product') {
-    schemaObj = {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": val1 || "Sample Product",
-      "brand": {
-        "@type": "Brand",
-        "name": val2 || "SmartBrand"
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "price": val3 || "29.99",
-        "availability": "https://schema.org/InStock"
-      },
-      "sku": val4 || "SKU-12345",
-      "url": val5 || "https://toolandcalculators.com/"
-    };
-  } else {
-    schemaObj = {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": val1 || "Smart Business",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": val2 || "123 Main Street"
-      },
-      "telephone": val3 || "+1-555-0199",
-      "priceRange": val4 || "$$",
-      "url": val5 || "https://toolandcalculators.com/"
-    };
+function prune(o){
+  if(Array.isArray(o))return o.map(prune).filter(v=>v!==undefined);
+  if(o&&typeof o==='object'){
+    const r={};for(const k in o){const v=prune(o[k]);if(v!==undefined)r[k]=v;}
+    return Object.keys(r).some(k=>k!=='@type')?r:undefined;
   }
-
-  const jsonString = JSON.stringify(schemaObj, null, 2);
-  document.getElementById('schemaOutput').textContent = jsonString;
-
-  let filledCount = 0;
-  if (val1) filledCount++;
-  if (val2) filledCount++;
-  if (val3) filledCount++;
-  if (val4) filledCount++;
-  if (val5) filledCount++;
-
-  document.getElementById('uniqueFieldsCount').textContent = filledCount + " / 5";
-
-  let statusText = "Eligible 🌟";
-  if (filledCount < 3) {
-    statusText = "Incomplete ⚠️";
-  } else if (filledCount === 5) {
-    statusText = "Fully Eligible ⭐";
-  }
-  document.getElementById('uniqueRichStatus').textContent = statusText;
-  document.getElementById('uniqueNodeDepth').textContent = (type === 'Article') ? "3 Nested Nodes" : "2 Nested Nodes";
-
-  if (alertBox) {
-    alertBox.innerHTML = `🟢 <strong>Schema Auditor Success:</strong> ${type} schema parsed with ${filledCount}/5 active properties. Rich results status: ${statusText}.`;
-  }
+  return o===''?undefined:o;
 }
-
-function copySchema() {
-  const output = document.getElementById('schemaOutput').textContent;
-  const alertBox = document.getElementById('syntaxAlertBox');
-
-  if (!output) {
-    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> No JSON-LD code available to copy.`;
-    return;
-  }
-
-  navigator.clipboard.writeText(output).then(() => {
-    if (alertBox) {
-      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> JSON-LD schema code successfully copied.`;
-    }
+function generateSchema(){
+  const type=$('schemaType').value,read=root=>{const v={};root.querySelectorAll('[data-key]').forEach(e=>v[e.dataset.key]=e.value.trim());return v;};
+  const v=read($('fields')),pairs=[...document.querySelectorAll('.pair')].map(read),org=name=>({'@type':'Organization',name});
+  const build={
+    Article:()=>({headline:v.headline,author:{'@type':'Person',name:v.author},publisher:org(v.publisher),datePublished:v.date,mainEntityOfPage:{'@type':'WebPage','@id':v.url},image:v.image}),
+    Product:()=>({name:v.name,image:v.image,description:v.desc,brand:{'@type':'Brand',name:v.brand},offers:{'@type':'Offer',price:v.price,priceCurrency:v.currency.toUpperCase(),availability:'https://schema.org/'+v.stock}}),
+    LocalBusiness:()=>({name:v.name,address:{'@type':'PostalAddress',streetAddress:v.address},telephone:v.phone,openingHours:v.hours,url:v.url}),
+    Organization:()=>({name:v.name,url:v.url,logo:v.logo,telephone:v.phone,email:v.email}),
+    Service:()=>({name:v.name,provider:org(v.provider),areaServed:v.area,description:v.desc,url:v.url}),
+    FAQPage:()=>({mainEntity:pairs.filter(p=>p.q||p.a).map(p=>({'@type':'Question',name:p.q,acceptedAnswer:{'@type':'Answer',text:p.a}}))}),
+    BreadcrumbList:()=>({itemListElement:pairs.filter(p=>p.n||p.u).map((p,i)=>({'@type':'ListItem',position:i+1,name:p.n,item:p.u}))})
+  };
+  let out=JSON.stringify({'@context':'https://schema.org','@type':type,...(prune(build[type]())||{})},null,2).replace(/</g,'\\u003c');
+  if($('wrapTag').checked)out='<script type="application/ld+json">\n'+out+'\n<\/script>';
+  $('schemaOutput').textContent=out;$('copyStatus').textContent='';
+}
+function copySchema(){
+  const done=m=>$('copyStatus').textContent=m,fail=()=>done('Copy failed. Select the code and copy it manually.');
+  if(!navigator.clipboard)return fail();
+  navigator.clipboard.writeText($('schemaOutput').textContent).then(()=>done('Copied.'),fail);
+}
+const REQUIRED={Article:['headline','author','datePublished'],Product:['name','image','offers'],LocalBusiness:['name','address','telephone'],FAQPage:['mainEntity'],Organization:['name','url'],BreadcrumbList:['itemListElement'],Service:['name','provider']};
+const empty=v=>v===undefined||v===null||(typeof v==='string'&&!v.trim())||(typeof v==='object'&&!Object.keys(v).length);
+function say(cls,text){const d=document.createElement('div');d.className='v-msg '+cls;d.textContent=text;$('vResult').append(d);}
+function validateSchema(){
+  const raw=$('vInput').value.trim();$('vResult').textContent='';
+  if(!raw)return;
+  const tags=[...raw.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]);
+  const nodes=[];
+  try{(tags.length?tags:[raw]).forEach(t=>[].concat(JSON.parse(t)).forEach(d=>{
+    if(d&&d['@graph'])nodes.push(...[].concat(d['@graph']));else nodes.push(d);
+  }));}catch(e){say('v-error','Invalid JSON: '+e.message);return;}
+  let problems=0,unchecked=0;const warns=new Set();
+  const miss=t=>{problems++;say('v-error','Missing: '+t);};
+  nodes.forEach((n,i)=>{
+    if(!n||typeof n!=='object'||empty(n['@type'])){problems++;say('v-error','Block '+(i+1)+': no @type found');return;}
+    const types=[].concat(n['@type']);
+    say('','Block '+(i+1)+': '+types.join(', ')+' ('+Object.keys(n).filter(k=>k[0]!=='@').length+' properties)');
+    const type=types.map(t=>/^(BlogPosting|NewsArticle)$/.test(t)?'Article':t).find(t=>Object.hasOwn(REQUIRED,t));
+    if(!type){unchecked++;say('v-warn','No required-property list for this type, so it was not checked.');return;}
+    REQUIRED[type].forEach(p=>{if(empty(n[p]))miss(type+' '+p);});
+    if(type==='FAQPage'&&!empty(n.mainEntity))[].concat(n.mainEntity).forEach((q,j)=>{
+      if(!q||q['@type']!=='Question'||empty(q.name))miss('question '+(j+1)+' (@type Question and name)');
+      if(!q||![].concat(q.acceptedAnswer||[]).some(a=>a&&!empty(a.text)))miss('acceptedAnswer text in question '+(j+1));
+    });
+    if(type==='BreadcrumbList'&&!empty(n.itemListElement))[].concat(n.itemListElement).forEach((li,j)=>
+      ['position','name','item'].forEach(p=>{if(!li||empty(li[p]))miss(p+' in breadcrumb '+(j+1));}));
   });
+  (function walk(v,k){
+    if(typeof v==='string'){
+      if(/example\.com/i.test(v))warns.add('An example.com URL or address is still inside.');
+      if(!v.trim())warns.add('Empty string value in "'+k+'".');
+    }
+    if(/^(datePublished|dateModified|dateCreated|uploadDate|priceValidUntil)$/.test(k)&&v!==''&&!/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])(T[\d:.+\-Z]+)?$/.test(v))warns.add(k+' is not in YYYY-MM-DD format.');
+    if(k==='aggregateRating')warns.add('aggregateRating present: only add ratings that are real and visible on the page.');
+    if(v&&typeof v==='object')for(const c in v)walk(v[c],Array.isArray(v)?k:c);
+  })(nodes,'');
+  warns.forEach(w=>say('v-warn','Warning: '+w));
+  if(!nodes.length)say('v-error','No schema blocks found.');
+  else if(!problems&&!warns.size&&!unchecked)say('v-ok','Valid JSON-LD. No missing required properties found.');
 }
+renderFields();
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
 </body>
