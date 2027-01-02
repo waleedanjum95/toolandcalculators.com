@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Free Online .htaccess Redirect Generator &amp; Loop Auditor | ToolAndCalculators</title>
-<meta content="Create Apache mod_rewrite rules, 301 redirects, and server security configurations instantly with live infinite loop detection and syntax auditing." name="description"/>
+<title>Free .htaccess Redirect Generator - Bulk 301 Rules + Loop Checker</title>
+<meta content="Free htaccess redirect generator and bulk 301 redirect generator with a loop checker. No sign up, runs in your browser." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://toolandcalculators.com/tools/htaccess-redirect-generator" rel="canonical"/>
 <meta content="#0F172A" name="theme-color"/>
@@ -16,8 +16,8 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Free Online .htaccess Redirect Generator &amp; Loop Auditor | ToolAndCalculators" name="twitter:title"/>
-<meta content="Create Apache mod_rewrite rules, 301 redirects, and server security configurations instantly with live infinite loop detection and syntax auditing." name="twitter:description"/>
+<meta content="Free .htaccess Redirect Generator - Bulk 301 Rules + Loop Checker" name="twitter:title"/>
+<meta content="Free htaccess redirect generator and bulk 301 redirect generator with a loop checker. No sign up, runs in your browser." name="twitter:description"/>
 <meta content="https://toolandcalculators.com/og-image.png" name="twitter:image"/>
 <link href="https://toolandcalculators.com/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://toolandcalculators.com/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,8 +25,8 @@
 <link href="https://toolandcalculators.com/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://toolandcalculators.com/site.webmanifest" rel="manifest"/>
 <!-- Open Graph / Social Meta Tags -->
-<meta content="Free Online .htaccess Redirect Generator &amp; Loop Auditor | ToolAndCalculators" property="og:title"/>
-<meta content="Create optimized Apache mod_rewrite rules and 301 redirects instantly in your browser." property="og:description"/>
+<meta content="Free .htaccess Redirect Generator - Bulk 301 Rules + Loop Checker" property="og:title"/>
+<meta content="Free htaccess redirect generator and bulk 301 redirect generator with a loop checker. No sign up, runs in your browser." property="og:description"/>
 <meta content="website" property="og:type"/>
 <script type="application/ld+json">
 {
@@ -57,7 +57,9 @@
   "name": ".htaccess Redirect Generator",
   "url": "https://toolandcalculators.com/tools/htaccess-redirect-generator",
   "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "All"
+  "operatingSystem": "All",
+  "description": "Free htaccess redirect generator and bulk 301 redirect generator with a loop checker. No sign up, runs in your browser.",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
 }
 </script>
 <style>
@@ -125,69 +127,139 @@ footer p,footer a{color:#94A3B8;font-size:13px}
   .tool-layout{padding:20px;margin:20px auto}
   .content-section{padding:20px;margin:30px auto}
 }
+[hidden]{display:none!important}
+.tabs{margin:0 0 15px}
+.quick{background:var(--soft);border-left:4px solid var(--emerald);padding:12px 16px;border-radius:0 8px 8px 0;font-size:14px;margin-bottom:20px}
+textarea{display:block;width:100%;max-width:100%;padding:11px;border:1px solid var(--border);border-radius:8px;font:13px monospace;resize:vertical}
+.tool-container,.calc-box,.form-group{min-width:0}
+.form-group{min-width:min(200px,100%)}
+.note{font-size:13px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+.warn{color:#B45309}
+.unique-box label{color:#CBD5E1!important}
+.msg{padding:9px 12px;border-radius:8px;font-size:13px;margin-top:8px;overflow-wrap:anywhere;background:rgba(255,255,255,.07)}
+.msg.red{background:#7F1D1D;color:#FECACA}
+.msg.amber{background:#78350F;color:#FDE68A}
+.msg.green{background:#064E3B;color:#A7F3D0}
+.formula-box{font:13px monospace;background:var(--soft);padding:12px;border-radius:8px;margin-bottom:14px;overflow-wrap:anywhere}
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is an .htaccess file?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "An .htaccess file is a configuration file for a folder on an Apache web server."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my server credentials or domain files transmitted to an external server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The rules are made in your browser and your URLs are not uploaded."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why is a 301 redirect preferred for SEO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A 301 redirect tells search engines that the page has moved for good, so they can pass the old page's ranking signals to the new URL."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does the loop warning fully validate my .htaccess rules?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. It checks a limited pattern in the source and destination you enter. It cannot evaluate all existing rewrite rules, server variables, directory context or Apache modules, and it does not execute the configuration. Test the result on a staging site and keep a backup before deployment."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will these generated rules work on Cloudflare Pages or Nginx?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The output is Apache .htaccess syntax. Cloudflare Pages and Netlify use their own redirect configuration, while Nginx uses server-block directives. Translate the redirect logic into the syntax supported by your hosting platform."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is this an htaccess 301 generator I can use on any host?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It creates Apache rules, so it works on Apache hosting and many shared plans. Nginx and static hosts need a different syntax."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does Google take to notice a 301 redirect?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usually from a few days to a few weeks, depending on how often your pages are crawled. Keep the redirect in place for at least a year."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Htaccess redirect generator free",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, this generator is free and needs no sign up. It creates single or bulk 301 and 302 rules in your browser."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Bulk 301 redirect generator",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open the Bulk tab and paste one old and new URL pair per line. Choose 301 and you get one Redirect line for each valid pair."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Htaccess tester",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Paste your redirect rules into the Chain and Loop Checker to find chains, loops and repeated old paths. It reads the text only, so also test the live redirects on your server."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Htaccess generator",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This htaccess generator creates redirect rules, a Force HTTPS rule and trailing slash rules. Pick a type, then copy the code."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "301 or 302: which redirect should I use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use 301 when the page has moved for good. Use 302 when the move is temporary and the old URL will come back."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do I paste the .htaccess redirect code?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Paste it into the .htaccess file in your website’s root folder, often public_html. Back up the file first, then test the old URL."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ist dieser htaccess Redirect Generator kostenlos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, dieser htaccess Redirect Generator ist komplett kostenlos und ohne Anmeldung nutzbar. Alle Regeln werden direkt in Ihrem Browser erstellt, es werden keine Daten an einen Server gesendet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is an .htaccess file?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An .htaccess file is a configuration file for a folder on an Apache web server."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my server credentials or domain files transmitted to an external server?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The rules are made in your browser and your URLs are not uploaded."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why is a 301 redirect preferred for SEO?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 301 redirect tells search engines that the page has moved for good, so they can pass the old page's ranking signals to the new URL."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the loop warning fully validate my .htaccess rules?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The checker looks for chains, loops and repeated old paths in simple rules. It cannot evaluate server variables, directory context or Apache modules, so test on a staging site and keep a backup."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will these generated rules work on Cloudflare Pages or Nginx?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The output is Apache .htaccess syntax. Cloudflare Pages and Netlify use their own redirect configuration, while Nginx uses server-block directives. Translate the redirect logic into the syntax supported by your hosting platform."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is this an htaccess 301 generator I can use on any host?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It creates Apache rules, so it works on Apache hosting and many shared plans. Nginx and static hosts need a different syntax."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does Google take to notice a 301 redirect?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually from a few days to a few weeks, depending on how often your pages are crawled. Keep the redirect in place for at least a year."
+   }
+  }
+ ]
 }
 </script>
 </head>
@@ -210,11 +282,14 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="tool-layout">
 <div class="tool-container">
 <h1>.htaccess Redirect Generator</h1>
-<p class="subtitle">Create Apache mod_rewrite rules, 301 redirects, and server security configurations in seconds.</p>
+<p class="subtitle">Create free Apache 301 and 302 redirect rules for a single page or a bulk list of old and new URLs, then check your rules for redirect chains and infinite loops before you upload.</p>
+<div class="quick"><strong>Quick Answer</strong><br/>2 URLs are enough: paste the old path and the new full URL, choose 301 for a permanent move or 302 for a temporary move, and copy the generated rule into your .htaccess file.</div>
 <div class="calc-box">
+<div class="btn-row tabs"><button type="button" class="calc-btn" id="tabSingle" onclick="setMode(false)">Single Redirect</button><button type="button" class="calc-btn btn-secondary" id="tabBulk" onclick="setMode(true)">Bulk</button></div>
+<div id="singlePane">
 <div class="form-group">
 <label for="redirectType">Redirect Configuration Type</label>
-<select id="redirectType" onchange="generateHtaccess()">
+<select id="redirectType" onchange="generate()">
 <option selected="" value="301">301 Permanent Redirect (Single URL / Page)</option>
 <option value="302">302 Temporary Redirect (Single URL / Page)</option>
 <option value="https">Force HTTPS (SSL Enforcer)</option>
@@ -225,42 +300,36 @@ footer p,footer a{color:#94A3B8;font-size:13px}
 <div class="form-row" id="urlInputsRow">
 <div class="form-group">
 <label for="oldUrl">Old URL Path (e.g., /old-page.html)</label>
-<input id="oldUrl" oninput="generateHtaccess()" placeholder="/old-page.html" type="text" value="/old-page.html"/>
+<input id="oldUrl" oninput="generate()" placeholder="/old-page.html" type="text" value="/old-page.html"/>
 </div>
 <div class="form-group">
 <label for="newUrl">New Destination URL or Path</label>
-<input id="newUrl" oninput="generateHtaccess()" placeholder="https://..." type="text" value="https://toolandcalculators.com/new-page.html"/>
+<input id="newUrl" oninput="generate()" placeholder="https://..." type="text" value="https://toolandcalculators.com/new-page.html"/>
 </div>
+</div>
+</div>
+<div id="bulkPane" hidden>
+<div class="form-group"><label for="bulkInput">Paste old and new URLs, one pair per line</label>
+<textarea id="bulkInput" rows="6" oninput="generate()" placeholder="/old-page.html, https://example.com/new-page.html&#10;/old-post/, https://example.com/new-post/"></textarea>
+<div class="note" id="bulkCount">0 rules generated, 0 lines skipped</div><div class="note warn" id="bulkWarn"></div></div>
+<div class="form-group"><label for="bulkCode">Redirect type for all rows</label><select id="bulkCode" onchange="generate()"><option value="301">301 Permanent</option><option value="302">302 Temporary</option></select></div>
 </div>
 <div class="btn-row">
-<button class="calc-btn" onclick="generateHtaccess()">Generate Rules</button>
+<button class="calc-btn" onclick="generate()">Generate Rules</button>
 <button class="calc-btn btn-secondary" onclick="copyHtaccessCode()">Copy .htaccess Code</button>
 </div>
 <div class="output-card">
 <div class="output-header"><label>Generated Apache .htaccess Code</label></div>
 <div class="output-display" id="htaccessOutput">Loading...</div>
 </div>
+<div class="note" id="status" role="status"></div>
 </div>
 <div class="unique-box">
-<h3>Live Apache Syntax &amp; Infinite Loop Detector</h3>
-<p>This tool scans your rewrite conditions for common Apache server errors, circular redirection loops, and regex syntax bugs before deployment:</p>
-<div class="unique-stats-grid">
-<div class="unique-stat-card">
-<span>Active Directives Count</span>
-<strong id="uniqueDirectivesCount">3 lines</strong>
-</div>
-<div class="unique-stat-card">
-<span>Infinite Loop Risk Index</span>
-<strong id="uniqueLoopRisk">Zero Risk 🟢</strong>
-</div>
-<div class="unique-stat-card">
-<span>Regex Escape Safety</span>
-<strong id="uniqueRegexSafety">Clean / Valid</strong>
-</div>
-</div>
-<div class="syntax-alert" id="syntaxAlertBox">
-Optimal Syntax: Single page 301 redirect rule is clean, secure, and loop free.
-</div>
+<h3>💡 Unique Feature: Redirect Chain &amp; Loop Checker</h3>
+<div class="form-group"><label for="checkInput">Paste your existing .htaccess redirect rules</label>
+<textarea id="checkInput" rows="6" oninput="check()" placeholder="Redirect 301 /a.html https://example.com/b.html"></textarea></div>
+<p>Destinations are compared by path, as if they are on your own site. The check reads Redirect, RedirectMatch and simple RewriteRule lines; it does not run Apache.</p>
+<div id="checkResult" aria-live="polite"></div>
 </div>
 <div class="security-badge">
 <span>Your privacy:</span> Everything runs in your browser. Nothing you enter is sent to our servers.
@@ -278,7 +347,7 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>When a page is deleted or moved without a redirect, visitors see a 404 error and search engines waste time on dead links. A permanent 301 redirect tells search engines the page has moved, so they can pass the old page's ranking signals to the new one.</p>
 <h2>Syntax and Loop Check</h2>
 <p>Writing Apache rewrite rules by hand is hard. One wrong pattern, or two rules that clash, can send a page into an endless redirect loop, and the browser shows an error.</p>
-<p>The page also includes a basic redirect-warning check. It compares the entered source and destination for a simple circular pattern, but it does not run Apache, parse every directive or test the rule on your server. Treat its warning as a preliminary check, not a syntax validator or a guarantee against redirect loops.</p>
+<p>The Redirect Chain &amp; Loop Checker on this page reads the rules you paste and reports chains, loops and repeated old paths. It does not run Apache or test your server, so a clean result is not a guarantee.</p>
 <h2>How Redirect Chains Affect SEO</h2>
 <p>This table lists the common redirect status codes and what they mean for SEO:</p>
 <div class="table-responsive">
@@ -287,13 +356,13 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <tr>
 <th>HTTP Status Code</th>
 <th>Redirect Type</th>
-<th>Link Equity (PageRank) Passed</th>
+<th>What It Tells Search Engines</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>301 Permanent</td><td>Permanent URL move</td><td>90% - 99% Passed to target URL</td></tr>
-<tr><td>302 Temporary</td><td>Temporary redirection</td><td>0% (Original URL retained in index)</td></tr>
-<tr><td>404 Not Found</td><td>Missing destination</td><td>Lost entirely (Requires redirection fix)</td></tr>
+<tr><td>301 Permanent</td><td>Permanent URL move</td><td>The move is permanent, so ranking signals can pass to the new URL</td></tr>
+<tr><td>302 Temporary</td><td>Temporary redirection</td><td>The move is temporary</td></tr>
+<tr><td>404 Not Found</td><td>Missing destination</td><td>The page was not found; redirect it if a replacement exists</td></tr>
 </tbody>
 </table>
 </div>
@@ -319,7 +388,7 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <p>Here is how it works:</p>
 <p><strong>Step 1:</strong> Choose the type of redirect from the dropdown menu.</p>
 <p><strong>Step 2:</strong> Enter the old path and the new destination URL.</p>
-<p><strong>Step 3:</strong> Check the loop warning and the syntax notes in the results box before you copy the code.</p>
+<p><strong>Step 3:</strong> Copy the code, then paste your full rules into the checker to look for chains and loops. For many pages, use the Bulk tab.</p>
 <h2>Common Mistakes with .htaccess Configuration</h2>
 <p>One thing people often get wrong is forgetting the <code style="background:#F1F5F9;padding:1px 6px;border-radius:4px;font-size:0.92em;">[L]</code> (Last) flag on rewrite rules. Apache then keeps processing the rules after it, which can cause errors. Always test the redirect after you upload the file, and keep a backup of your old .htaccess.</p>
 <h2>Common Redirect Rules With Examples</h2>
@@ -334,26 +403,40 @@ Disclaimer: This tool gives general estimates and is not professional advice. Pl
 <h2>Redirect 301 .htaccess Generator or Hosting Redirects?</h2>
 <p>.htaccess only works on Apache servers. Static hosts such as Cloudflare Pages and Netlify ignore it and use their own redirect settings, for example a _redirects file. If your host is not Apache, use the generator for the logic of the rule and then rewrite it in your host's format.</p>
 <h2>Frequently Asked Questions</h2>
-<h3>1. What is an .htaccess file?</h3>
+<h3>Htaccess redirect generator free</h3>
+<p>Yes, this generator is free and needs no sign up. It creates single or bulk 301 and 302 rules in your browser.</p>
+<h3>Bulk 301 redirect generator</h3>
+<p>Open the Bulk tab and paste one old and new URL pair per line. Choose 301 and you get one Redirect line for each valid pair.</p>
+<h3>Htaccess tester</h3>
+<p>Paste your redirect rules into the Chain and Loop Checker to find chains, loops and repeated old paths. It reads the text only, so also test the live redirects on your server.</p>
+<h3>Htaccess generator</h3>
+<p>This htaccess generator creates redirect rules, a Force HTTPS rule and trailing slash rules. Pick a type, then copy the code.</p>
+<h3>301 or 302: which redirect should I use?</h3>
+<p>Use 301 when the page has moved for good. Use 302 when the move is temporary and the old URL will come back.</p>
+<h3>Where do I paste the .htaccess redirect code?</h3>
+<p>Paste it into the .htaccess file in your website’s root folder, often public_html. Back up the file first, then test the old URL.</p>
+<h3>Kostenloser htaccess redirect generator</h3>
+<p lang="de"><strong>Ist dieser htaccess Redirect Generator kostenlos?</strong><br/>Ja, dieser htaccess Redirect Generator ist komplett kostenlos und ohne Anmeldung nutzbar. Alle Regeln werden direkt in Ihrem Browser erstellt, es werden keine Daten an einen Server gesendet.</p>
+<h3>What is an .htaccess file?</h3>
 <p>An .htaccess file is a configuration file for a folder on an Apache web server.</p>
-<h3>2. Are my server credentials or domain files transmitted to an external server?</h3>
+<h3>Are my server credentials or domain files transmitted to an external server?</h3>
 <p>No. The rules are made in your browser and your URLs are not uploaded.</p>
-<h3>3. Why is a 301 redirect preferred for SEO?</h3>
+<h3>Why is a 301 redirect preferred for SEO?</h3>
 <p>A 301 redirect tells search engines that the page has moved for good, so they can pass the old page's ranking signals to the new URL.</p>
-<h3>4. Does the loop warning fully validate my .htaccess rules?</h3>
-<p>No. It checks a limited pattern in the source and destination you enter. It cannot evaluate all existing rewrite rules, server variables, directory context or Apache modules, and it does not execute the configuration. Test the result on a staging site and keep a backup before deployment.</p>
-<h3>5. Will these generated rules work on Cloudflare Pages or Nginx?</h3>
+<h3>Does the loop warning fully validate my .htaccess rules?</h3>
+<p>No. The checker looks for chains, loops and repeated old paths in simple rules. It cannot evaluate server variables, directory context or Apache modules, so test on a staging site and keep a backup.</p>
+<h3>Will these generated rules work on Cloudflare Pages or Nginx?</h3>
 <p>No. The output is Apache .htaccess syntax. Cloudflare Pages and Netlify use their own redirect configuration, while Nginx uses server-block directives. Translate the redirect logic into the syntax supported by your hosting platform.</p>
-<h3>6. Is this an htaccess 301 generator I can use on any host?</h3>
+<h3>Is this an htaccess 301 generator I can use on any host?</h3>
 <p>It creates Apache rules, so it works on Apache hosting and many shared plans. Nginx and static hosts need a different syntax.</p>
-<h3>7. How long does Google take to notice a 301 redirect?</h3>
+<h3>How long does Google take to notice a 301 redirect?</h3>
 <p>Usually from a few days to a few weeks, depending on how often your pages are crawled. Keep the redirect in place for at least a year.</p>
 <p style="margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);">
 Other Free Tools: <a href="meta-tag-generator.html" style="color:var(--emerald);">Meta Tag &amp; OG Generator</a>, <a href="keyword-density-checker.html" style="color:var(--emerald);">Keyword Density Checker</a>, <a href="keyword-combiner.html" style="color:var(--emerald);">Keyword Combiner</a>, <a href="schema-markup-generator.html" style="color:var(--emerald);">Schema Markup Generator</a>
 </p>
 <div class="author-meta">
 <span>Author: Waleed Anjum</span>
-<span>Last updated: October 2026</span>
+<span>Last updated: January 2027</span>
 </div>
 </div>
 </main>
@@ -385,85 +468,112 @@ Other Free Tools: <a href="meta-tag-generator.html" style="color:var(--emerald);
 </div>
 </footer>
 <script>
-window.addEventListener('DOMContentLoaded', () => {
-  generateHtaccess();
-});
+let bulk = false;
+const $ = id => document.getElementById(id);
+window.addEventListener('DOMContentLoaded', () => { generate(); check(); });
 
-function generateHtaccess() {
-  const type = document.getElementById('redirectType').value;
-  const oldUrl = document.getElementById('oldUrl').value.trim();
-  const newUrl = document.getElementById('newUrl').value.trim();
-  const urlInputsRow = document.getElementById('urlInputsRow');
-  const outputDisplay = document.getElementById('htaccessOutput');
-  const alertBox = document.getElementById('syntaxAlertBox');
-
-  let result = "";
-  let directiveCount = 0;
-  let loopRisk = "Zero Risk 🟢";
-  let regexSafety = "Clean / Valid";
-  let alertText = "";
-
-  if (type === 'https') {
-    if(urlInputsRow) urlInputsRow.style.display = 'none';
-    result = `RewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]`;
-    directiveCount = 3;
-    alertText = "Optimal Syntax: SSL force HTTPS enforcer compiled cleanly with standard port security conditions.";
-  } else if (type === 'remove-slash') {
-    if(urlInputsRow) urlInputsRow.style.display = 'none';
-    result = `RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^(.*)/$ /$1 [R=301,L]`;
-    directiveCount = 3;
-    alertText = "Optimal Syntax: Trailing slash removal rule compiled with directory check safeguard.";
-  } else if (type === 'add-slash') {
-    if(urlInputsRow) urlInputsRow.style.display = 'none';
-    result = `RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_URI} !(.*)/$\nRewriteRule ^(.*)$ /$1/ [R=301,L]`;
-    directiveCount = 4;
-    alertText = "Optimal Syntax: Add trailing slash rule compiled with file exclusion conditions.";
-  } else {
-    if(urlInputsRow) urlInputsRow.style.display = 'flex';
-    const statusCode = type === '301' ? '301' : '302';
-    
-    // Clean old path for regex
-    let cleanOld = oldUrl.startsWith('/') ? oldUrl : '/' + oldUrl;
-    let escapedOld = cleanOld.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-
-    result = `RewriteEngine On\nRewriteCond %{REQUEST_URI} ^${escapedOld}$ [NC]\nRewriteRule ^(.*)$ ${newUrl || 'https://toolandcalculators.com/new-page.html'} [R=${statusCode},L]`;
-    directiveCount = 3;
-
-    // Check loop risk if old and new are identical or circular
-    if (oldUrl && newUrl && newUrl.includes(oldUrl)) {
-      loopRisk = "Circular Risk ⚠️";
-      alertText = "Warning: Destination URL contains source path structure. Verify destination to prevent redirect loops.";
-    } else {
-      alertText = `Optimal Syntax: Single page ${statusCode} redirect rule is clean, secure, and loop free.`;
-    }
-  }
-
-  outputDisplay.textContent = result;
-
-  // Update unique auditor metrics UI
-  document.getElementById('uniqueDirectivesCount').textContent = directiveCount + " lines";
-  document.getElementById('uniqueLoopRisk').textContent = loopRisk;
-  document.getElementById('uniqueRegexSafety').textContent = regexSafety;
-
-  if (alertBox) {
-    alertBox.innerHTML = `🟢 <strong>Apache Syntax Audit:</strong> ${alertText}`;
-  }
+function setMode(b) {
+  bulk = b;
+  $('singlePane').hidden = b;
+  $('bulkPane').hidden = !b;
+  $('tabSingle').classList.toggle('btn-secondary', b);
+  $('tabBulk').classList.toggle('btn-secondary', !b);
+  generate();
 }
-
-function copyHtaccessCode() {
-  const output = document.getElementById('htaccessOutput').textContent;
-  const alertBox = document.getElementById('syntaxAlertBox');
-
-  if (!output) {
-    if (alertBox) alertBox.innerHTML = `🟡 <strong>Warning:</strong> No .htaccess code available to copy.`;
-    return;
+function toPath(u) {
+  if (/^https?:\/\//i.test(u)) { try { const x = new URL(u); return x.pathname + x.search; } catch (e) { return ''; } }
+  u = u.replace(/ /g, '%20');
+  return u.startsWith('/') ? u : '/' + u;
+}
+function generate() {
+  $('status').textContent = '';
+  if (bulk) return generateBulk();
+  const type = $('redirectType').value;
+  const isPage = type === '301' || type === '302';
+  $('urlInputsRow').style.display = isPage ? 'flex' : 'none';
+  const fixed = {
+    'https': 'RewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]',
+    'remove-slash': 'RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^(.*)/$ /$1 [R=301,L]',
+    'add-slash': 'RewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_URI} !(.*)/$\nRewriteRule ^(.*)$ /$1/ [R=301,L]'
+  };
+  if (!isPage) { $('htaccessOutput').textContent = fixed[type]; return; }
+  const a = $('oldUrl').value.trim(), b = $('newUrl').value.trim().replace(/ /g, '%20');
+  const from = a && toPath(a);
+  $('htaccessOutput').textContent = from && b ? `Redirect ${type} ${from} ${b}` : '';
+  if (!from || !b) $('status').textContent = 'Enter both the old path and the new URL.';
+  else if (from.includes('?')) $('status').textContent = 'Warning: Redirect cannot match query strings (the part after ?).';
+  else if (toPath(b) === from) $('status').textContent = 'Warning: old and new paths match. On the same domain this will loop.';
+}
+function generateBulk() {
+  const code = $('bulkCode').value, out = [], skipped = [], seen = new Map(), dup = new Set();
+  $('bulkInput').value.split(/\r?\n/).forEach((line, i) => {
+    if (!line.trim()) return;
+    const m = line.trim().replace(/,$/, '').match(/^([^\s,]+)(?:\s*,\s*|\s+)(\S+)$/);
+    const from = m && /^(\/|https?:\/\/)/i.test(m[1]) ? toPath(m[1]) : '';
+    if (!from || from.includes('?') || !/^(\/|https?:\/\/[^\/])/i.test(m[2])) return skipped.push(i + 1);
+    if (seen.has(from) && seen.get(from) !== m[2]) dup.add(from);
+    seen.set(from, m[2]);
+    out.push(`Redirect ${code} ${from} ${m[2]}`);
+  });
+  $('htaccessOutput').textContent = out.join('\n');
+  $('bulkCount').textContent = `${out.length} rules generated, ${skipped.length} lines skipped` + (skipped.length ? ` (line ${skipped.join(', ')})` : '');
+  $('bulkWarn').textContent = [...dup].map(p => `Warning: ${p} appears twice with different destinations.`).join(' ');
+}
+function parseRule(line) {
+  const p = line.trim().split(/\s+/), cmd = (p[0] || '').toLowerCase();
+  let code, from, to;
+  if (cmd === 'redirect' || cmd === 'redirectmatch') {
+    const codes = { '301': '301', permanent: '301', '302': '302', temp: '302' };
+    const s = (p[1] || '').toLowerCase();
+    if (codes[s]) { code = codes[s]; from = p[2]; to = p[3]; }
+    else if (p.length === 3) { code = '302'; from = p[1]; to = p[2]; }
+  } else if (cmd === 'rewriterule') {
+    const f = line.match(/\[[^\]]*\bR=(301|302)\b[^\]]*\]\s*$/i);
+    if (f) { code = f[1]; from = p[1]; to = p[2]; }
   }
-
-  navigator.clipboard.writeText(output).then(() => {
-    if (alertBox) {
-      alertBox.innerHTML = `🟢 <strong>Copied to Clipboard:</strong> Apache .htaccess rules successfully copied.`;
+  if (!from || !to) return null;
+  if (cmd !== 'redirect') from = from.replace(/^\^/, '').replace(/(\/\?)?\$$/, '').replace(/\\(.)/g, '$1');
+  const simple = !/[*+()\[\]|^$%{}]/.test(from + to);
+  return { code, from: simple ? toPath(from) : from, to, simple };
+}
+function check() {
+  const box = $('checkResult');
+  box.textContent = '';
+  const show = (text, cls) => { const d = document.createElement('div'); d.className = 'msg ' + (cls || ''); d.textContent = text; box.appendChild(d); };
+  const text = $('checkInput').value;
+  if (!text.trim()) return show('Paste rules above to see results.');
+  const rules = text.split(/\r?\n/).map(parseRule).filter(Boolean);
+  if (!rules.length) return show('No redirect rules found.', 'amber');
+  show(`Total rules found: ${rules.length} | 301: ${rules.filter(r => r.code === '301').length} | 302: ${rules.filter(r => r.code === '302').length}`);
+  const map = new Map(), dup = new Set(), loops = new Set();
+  let problems = 0;
+  rules.filter(r => r.simple).forEach(r => {
+    if (map.has(r.from)) dup.add(r.from);
+    else if (r.from === toPath(r.to) && /^https?:/i.test(r.to)) { problems++; show(`Check ${r.from}: it points to the same path at ${r.to}. If that is this same site and protocol, it will loop.`, 'amber'); }
+    else map.set(r.from, r.to);
+  });
+  map.forEach((to, start) => {
+    const path = [start];
+    let cur = toPath(to), last = to;
+    while (map.has(cur) && !path.includes(cur)) { path.push(cur); last = map.get(cur); cur = toPath(last); }
+    const at = path.indexOf(cur);
+    if (at === 0) {
+      const key = [...path].sort().join(' ');
+      if (!loops.has(key)) { loops.add(key); problems++; show(`Loop found: ${[...path, start].join(' -> ')}. This will break the page.`, 'red'); }
+    } else if (at < 0 && path.length > 1) {
+      problems++;
+      show(`Chain found: ${[...path, cur].join(' -> ')}. Change ${start} to point directly to ${last}.`, 'amber');
     }
   });
+  dup.forEach(p => { problems++; show(`Duplicate old path: ${p} has more than one rule.`, 'amber'); });
+  const complex = rules.filter(r => !r.simple).length;
+  if (complex) show(`${complex} pattern rule(s) counted but not checked for chains or loops.`, 'amber');
+  if (!problems) show(`No chains or loops found. ${rules.length - complex} rules checked.`, 'green');
+}
+function copyHtaccessCode() {
+  const out = $('htaccessOutput').textContent, st = $('status');
+  if (!out) { st.textContent = 'There is no code to copy yet.'; return; }
+  navigator.clipboard.writeText(out).then(() => st.textContent = 'Copied to clipboard.', () => st.textContent = 'Copy failed. Select the code and copy it manually.');
 }
 </script>
 <script defer="" src="/assets/cookie-consent.js"></script>
